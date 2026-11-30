@@ -1,6 +1,4 @@
 # 301 редирект для напечатанных QR-кодов (работают вечно):
-/menu                     /contacts/                          301
-/menu/                    /contacts/                          301
 /en/menu                  /en/contacts/                       301
 /en/menu/                 /en/contacts/                       301
 
