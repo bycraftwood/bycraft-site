@@ -982,6 +982,698 @@ html body.page-contacts a.btn-tg-solid {
 
 <script>document.documentElement.classList.add('bc-js');</script>
 <link rel="stylesheet" href="/css/bc-hero.css?v=b71d114i">
+<style id="bc-events-v2-style">
+html body.bc-inner-nav main .ev-v2 {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 28px 80px 80px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+html body.bc-inner-nav main .ev-v2-topbar {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px 24px !important;
+  margin-bottom: 24px !important;
+}
+html body.bc-inner-nav main .ev-v2-crumbs {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  color: #625B55 !important;
+}
+html body.bc-inner-nav main .ev-v2-crumbs a {
+  color: #625B55 !important;
+  text-decoration: none !important;
+}
+html body.bc-inner-nav main .ev-v2-crumbs a:hover {
+  color: #1A1918 !important;
+}
+html body.bc-inner-nav main .ev-v2-crumbs span:last-child {
+  color: #1A1918 !important;
+  font-weight: 500 !important;
+}
+html body.bc-inner-nav main .ev-v2-live-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: rgba(182, 69, 44, 0.08) !important;
+  border: 1px solid rgba(182, 69, 44, 0.24) !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.04em !important;
+  color: #8A3F1B !important;
+}
+html body.bc-inner-nav main .ev-v2-live-dot {
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 50% !important;
+  background: #B6452C !important;
+}
+html body.bc-inner-nav main .ev-v2-head {
+  border-bottom: 1px solid #E5E2DC !important;
+  padding-bottom: 32px !important;
+  margin-bottom: 40px !important;
+}
+html body.bc-inner-nav main .ev-v2-kicker {
+  display: block !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  color: #8A3F1B !important;
+  margin: 0 0 10px !important;
+}
+html body.bc-inner-nav main .ev-v2-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: clamp(32px, 3.8vw, 50px) !important;
+  line-height: 1.08 !important;
+  color: #1A1918 !important;
+  margin: 0 0 14px !important;
+  max-width: 24ch !important;
+}
+html body.bc-inner-nav main .ev-v2-lead {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  color: #625B55 !important;
+  max-width: 64ch !important;
+  margin: 0 !important;
+}
+html body.bc-inner-nav main .ev-v2-stats {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 20px 28px !important;
+  margin-top: 28px !important;
+  padding-top: 24px !important;
+  border-top: 1px solid #EAE5DB !important;
+}
+html body.bc-inner-nav main .ev-v2-stat-num {
+  display: block !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: 32px !important;
+  line-height: 1.1 !important;
+  color: #1A1918 !important;
+}
+html body.bc-inner-nav main .ev-v2-stat-num--accent {
+  color: #8A3F1B !important;
+}
+html body.bc-inner-nav main .ev-v2-stat-lbl {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  color: #625B55 !important;
+  margin: 4px 0 0 !important;
+}
+
+/* Flagship Card (7 + 5) */
+html body.bc-inner-nav main .ev-v2-featured {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E2DC !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+  margin-bottom: 48px !important;
+  display: grid !important;
+  grid-template-columns: 7fr 5fr !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-media {
+  position: relative !important;
+  min-height: 380px !important;
+  background: #EAE5DB !important;
+  overflow: hidden !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-media picture {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-media img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.7s ease !important;
+}
+@media (hover: hover) {
+  html body.bc-inner-nav main .ev-v2-featured:hover .ev-v2-feat-media img {
+    transform: scale(1.02) !important;
+  }
+}
+html body.bc-inner-nav main .ev-v2-feat-grad {
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(to top, rgba(26, 24, 21, 0.58), rgba(26, 24, 21, 0.08) 50%, transparent) !important;
+  pointer-events: none !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-badges {
+  position: absolute !important;
+  top: 16px !important;
+  left: 16px !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-badge-dark {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 5px 10px !important;
+  background: rgba(26, 24, 21, 0.86) !important;
+  color: #F7F6F2 !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-badge-light {
+  padding: 5px 10px !important;
+  background: rgba(247, 246, 242, 0.92) !important;
+  color: #1A1918 !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-ov {
+  position: absolute !important;
+  left: 16px !important;
+  right: 16px !important;
+  bottom: 16px !important;
+  color: #F7F6F2 !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-ov-kicker {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: rgba(247, 246, 242, 0.8) !important;
+  margin: 0 0 4px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-ov-text {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 14px !important;
+  color: rgba(247, 246, 242, 0.95) !important;
+  margin: 0 !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-body {
+  padding: 32px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-date {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #8A3F1B !important;
+  margin: 0 0 10px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: clamp(26px, 2.4vw, 34px) !important;
+  line-height: 1.15 !important;
+  color: #1A1918 !important;
+  margin: 0 0 12px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-desc {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #625B55 !important;
+  margin: 0 0 20px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-meta {
+  background: #F7F6F2 !important;
+  border: 1px solid #E5E2DC !important;
+  border-radius: 2px !important;
+  padding: 14px 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 13px !important;
+  color: #625B55 !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-meta strong {
+  color: #1A1918 !important;
+  font-weight: 600 !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-meta a {
+  color: #8A3F1B !important;
+  text-decoration: underline !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-actions {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+}
+html body.bc-inner-nav main .ev-v2-btn-dark {
+  height: 44px !important;
+  padding: 0 14px !important;
+  background: #1A1918 !important;
+  color: #F7F6F2 !important;
+  -webkit-text-fill-color: #F7F6F2 !important;
+  border: 1px solid #1A1918 !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+}
+html body.bc-inner-nav main .ev-v2-btn-dark:hover {
+  background: #2A211C !important;
+}
+html body.bc-inner-nav main .ev-v2-btn-light {
+  height: 44px !important;
+  padding: 0 14px !important;
+  background: #FFFFFF !important;
+  color: #1A1918 !important;
+  border: 1px solid #D5CEC0 !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  text-decoration: none !important;
+}
+html body.bc-inner-nav main .ev-v2-btn-light:hover {
+  border-color: #1A1918 !important;
+  background: #F7F6F2 !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-foot {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin-top: 12px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-foot a {
+  color: #625B55 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+html body.bc-inner-nav main .ev-v2-feat-foot a:hover {
+  color: #B6452C !important;
+}
+
+/* Фильтры */
+html body.bc-inner-nav main .ev-v2-filterbar {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 14px 20px !important;
+  border-bottom: 1px solid #E5E2DC !important;
+  padding-bottom: 16px !important;
+  margin-bottom: 28px !important;
+}
+html body.bc-inner-nav main .ev-v2-pills {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+html body.bc-inner-nav main .ev-v2-filter-btn {
+  padding: 7px 14px !important;
+  border-radius: 999px !important;
+  background: #FFFFFF !important;
+  border: 1px solid #E5E2DC !important;
+  color: #625B55 !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+html body.bc-inner-nav main .ev-v2-filter-btn:hover {
+  border-color: #1A1918 !important;
+  color: #1A1918 !important;
+}
+html body.bc-inner-nav main .ev-v2-filter-btn.is-active {
+  background: #1A1918 !important;
+  border-color: #1A1918 !important;
+  color: #F7F6F2 !important;
+}
+html body.bc-inner-nav main .ev-v2-city-wrap {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  color: #625B55 !important;
+}
+html body.bc-inner-nav main .ev-v2-city-select {
+  background: #FFFFFF !important;
+  border: 1px solid #D5CEC0 !important;
+  border-radius: 2px !important;
+  padding: 6px 10px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  color: #1A1918 !important;
+}
+
+/* Сетка карточек (3 колонки) */
+html body.bc-inner-nav main .ev-v2-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  margin-bottom: 56px !important;
+}
+html body.bc-inner-nav main .ev-v2-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E2DC !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+html body.bc-inner-nav main .ev-v2-card:hover {
+  border-color: #BEB5A8 !important;
+  box-shadow: 0 10px 26px rgba(26, 25, 24, 0.06) !important;
+}
+html body.bc-inner-nav main .ev-v2-card-media {
+  position: relative !important;
+  height: 210px !important;
+  background: #EAE5DB !important;
+  overflow: hidden !important;
+}
+html body.bc-inner-nav main .ev-v2-card-media picture {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+html body.bc-inner-nav main .ev-v2-card-media img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.55s ease !important;
+}
+@media (hover: hover) {
+  html body.bc-inner-nav main .ev-v2-card:hover .ev-v2-card-media img {
+    transform: scale(1.04) !important;
+  }
+}
+html body.bc-inner-nav main .ev-v2-card-tag {
+  position: absolute !important;
+  top: 12px !important;
+  left: 12px !important;
+  padding: 4px 8px !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: #1A1918 !important;
+}
+html body.bc-inner-nav main .ev-v2-card-tag--award {
+  color: #8A3F1B !important;
+  border: 1px solid rgba(182, 69, 44, 0.25) !important;
+}
+html body.bc-inner-nav main .ev-v2-card-tag--archive {
+  background: rgba(26, 24, 21, 0.82) !important;
+  color: #F7F6F2 !important;
+}
+html body.bc-inner-nav main .ev-v2-card-body {
+  padding: 20px !important;
+}
+html body.bc-inner-nav main .ev-v2-card-date {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  color: #8A3F1B !important;
+  margin: 0 0 8px !important;
+}
+html body.bc-inner-nav main .ev-v2-card-city {
+  color: #625B55 !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+}
+html body.bc-inner-nav main .ev-v2-card-title {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  color: #1A1918 !important;
+  margin: 0 0 8px !important;
+}
+html body.bc-inner-nav main .ev-v2-card-desc {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  color: #625B55 !important;
+  margin: 0 0 12px !important;
+}
+html body.bc-inner-nav main .ev-v2-card-place {
+  border-top: 1px solid #F0EDE6 !important;
+  padding-top: 10px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  color: #625B55 !important;
+  margin: 0 !important;
+}
+html body.bc-inner-nav main .ev-v2-card-foot {
+  padding: 0 20px 20px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+html body.bc-inner-nav main .ev-v2-card-foot .ev-v2-btn-light {
+  flex: 1 1 0 !important;
+  height: 38px !important;
+  background: #F7F6F2 !important;
+}
+html body.bc-inner-nav main .ev-v2-ics-icon-btn {
+  width: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  background: #FFFFFF !important;
+  border: 1px solid #D5CEC0 !important;
+  border-radius: 2px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  color: #8A3F1B !important;
+  flex-shrink: 0 !important;
+}
+html body.bc-inner-nav main .ev-v2-ics-icon-btn:hover {
+  border-color: #1A1918 !important;
+}
+
+/* Тёмный блок визита в мастерскую */
+html body.bc-inner-nav main .ev-v2-studio {
+  background: #1A1815 !important;
+  color: #F7F6F2 !important;
+  border-radius: 4px !important;
+  padding: 40px !important;
+  margin-bottom: 48px !important;
+  display: grid !important;
+  grid-template-columns: 8fr 4fr !important;
+  gap: 32px !important;
+  align-items: center !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-kicker {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  color: #B6452C !important;
+  margin: 0 0 10px !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: clamp(26px, 2.8vw, 36px) !important;
+  line-height: 1.15 !important;
+  color: #F7F6F2 !important;
+  -webkit-text-fill-color: #F7F6F2 !important;
+  margin: 0 0 12px !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-text {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: rgba(247, 246, 242, 0.78) !important;
+  -webkit-text-fill-color: rgba(247, 246, 242, 0.78) !important;
+  max-width: 58ch !important;
+  margin: 0 0 24px !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-pts {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+  padding-top: 18px !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-pt {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.45 !important;
+  color: rgba(247, 246, 242, 0.86) !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-num {
+  color: #B6452C !important;
+  font-weight: 700 !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-box {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 4px !important;
+  padding: 24px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-box-title {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  color: #F7F6F2 !important;
+  -webkit-text-fill-color: #F7F6F2 !important;
+  margin: 0 !important;
+}
+html body.bc-inner-nav main .ev-v2-studio-box-sub {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  color: rgba(247, 246, 242, 0.72) !important;
+  -webkit-text-fill-color: rgba(247, 246, 242, 0.72) !important;
+  margin: 0 0 4px !important;
+}
+html body.bc-inner-nav main button.ev-v2-studio-cta {
+  width: 100% !important;
+  height: 44px !important;
+  background: #B6452C !important;
+  color: #F7F6F2 !important;
+  -webkit-text-fill-color: #F7F6F2 !important;
+  border: none !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+html body.bc-inner-nav main button.ev-v2-studio-cta:hover {
+  background: #9E3822 !important;
+}
+html body.bc-inner-nav main a.ev-v2-studio-tg {
+  width: 100% !important;
+  height: 42px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid rgba(247, 246, 242, 0.35) !important;
+  color: #F7F6F2 !important;
+  -webkit-text-fill-color: #F7F6F2 !important;
+  border-radius: 2px !important;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+}
+html body.bc-inner-nav main a.ev-v2-studio-tg:hover {
+  border-color: #F7F6F2 !important;
+}
+
+/* Блок для кураторов и прессы */
+html body.bc-inner-nav main .ev-v2-curators {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E2DC !important;
+  border-radius: 4px !important;
+  padding: 28px 32px !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px 32px !important;
+}
+html body.bc-inner-nav main .ev-v2-curators-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: 26px !important;
+  color: #1A1918 !important;
+  margin: 0 0 6px !important;
+}
+html body.bc-inner-nav main .ev-v2-curators-text {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 14px !important;
+  color: #625B55 !important;
+  max-width: 62ch !important;
+  margin: 0 !important;
+}
+html body.bc-inner-nav main .ev-v2-curators-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+}
+
+@media (max-width: 1080px) {
+  html body.bc-inner-nav main .ev-v2-featured,
+  html body.bc-inner-nav main .ev-v2-studio {
+    grid-template-columns: 1fr !important;
+  }
+  html body.bc-inner-nav main .ev-v2-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 899px) {
+  html body.bc-inner-nav main .ev-v2 {
+    padding: 20px 22px 56px !important;
+  }
+  html body.bc-inner-nav main .ev-v2-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  html body.bc-inner-nav main .ev-v2-grid,
+  html body.bc-inner-nav main .ev-v2-studio-pts,
+  html body.bc-inner-nav main .ev-v2-feat-actions {
+    grid-template-columns: 1fr !important;
+  }
+  html body.bc-inner-nav main .ev-v2-feat-body,
+  html body.bc-inner-nav main .ev-v2-studio,
+  html body.bc-inner-nav main .ev-v2-curators {
+    padding: 24px 20px !important;
+  }
+}
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav">
@@ -1001,130 +1693,358 @@ html body.page-contacts a.btn-tg-solid {
 </header>
 
     <main>
-    <div class="container" style="margin-top: 40px; margin-bottom: 50px;">
-<h1 class="page-h1">События. Анонсы. Истории</h1>
-      <p class="lead-text" style="max-width:100%; width:100%;">
-        Наша история пишется не только в мастерской. Здесь мы собираем ключевые моменты, когда BYCRAFT становится частью больших выставок, публикаций и проектов
-      </p>
-      <h2 class="events-live-title">Увидеть работы вживую</h2>
+    <div class="ev-v2">
+  <div class="ev-v2-topbar">
+    <nav class="ev-v2-crumbs" aria-label="Навигация">
+      <a href="/">Главная</a>
+      <span aria-hidden="true">/</span>
+      <span>События и выставки</span>
+    </nav>
+    <span class="ev-v2-live-pill"><span class="ev-v2-live-dot" aria-hidden="true"></span>Сезон 2026 · 2 ближайших показа</span>
+  </div>
 
-    </div>
+  <div class="ev-v2-head">
+    <span class="ev-v2-kicker">Выставочная программа и история</span>
+    <h1 class="ev-v2-title">События. Анонсы. Истории</h1>
+    <p class="ev-v2-lead">Наша история пишется не только в мастерской. Здесь собраны выставки, фестивали и ключевые моменты, когда скульптуры BYCRAFT выходят к зрителю.</p>
 
-    <!-- Последние события: 3 карточки -->
-    <section class="container events-level">
-      <div class="events-flow-grid">
-
-        <!-- 1. ArtFlection -->
-        <div class="flow-card" data-modal="true" data-slug="artflection"
-          data-title="ArtFlection"
-          data-date="26–27 декабря 2026<br>Москва, AMBER PLAZA<br>Ул. Краснопролетарская, 36 (метро Новослободская)<br><a href='https://artflection.ru/' target='_blank' rel='noopener noreferrer' style='text-decoration:underline;color:inherit;'>Сайт выставки: https://artflection.ru/</a>"
-          data-desc="Главная тема фестиваля — «Глаза».">
-          <div class="flow-card-img"><img src="../images/events/event-artflection.jpg" alt="ArtFlection" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace(/\.jpg$/i,'.JPG')"></div>
-          <p class="event-date">26–27 декабря 2026</p>
-          <h3 class="event-name">ArtFlection, Москва</h3>
-        </div>
-
-        <!-- 2. Чароўны Млын зима -->
-        <div class="flow-card" data-modal="true" data-slug="чароуны-млын-зима"
-          data-title="Выставка изделий ручной работы «Чароўны Млын»"
-          data-date="10–13 декабря 2026<br>Минск, пр. Победителей, 14<br><a href='https://mill.by/' target='_blank' rel='noopener noreferrer' style='text-decoration:underline;color:inherit;'>Сайт выставки: https://mill.by/</a>"
-          data-desc="Это особая атмосфера душевности и разнообразие направлений творчества. Свою историю выставка начала в 2010 году и на протяжении 15 лет собирает талантливых мастеров и дизайнеров со всей Беларуси! Выставка «Чароўны Млын» проводится несколько раз в год:&#10;&#10;• Осенний Млын в канун Дня матери радует богатством коллекций авторских украшений, одежды, керамики и предметов интерьера.&#10;• Зимний Млын проходит накануне любимых праздников – Нового года и Рождества, создавая неповторимую атмосферу волшебства и тепла. Для многих минчан и гостей столицы стало доброй традицией выбирать здесь новогодние подарки ручной работы.&#10;• Весенний Млын, приуроченный к 8 марта, вдохновляет свежими дизайнерскими идеями и предлагает оригинальные, самобытные подарки для самых дорогих людей.&#10;&#10;Приходите за подарками для себя и своих близких!">
-          <div class="flow-card-img"><img src="../images/events/event-mlyn-december.jpg" alt="Чароўны Млын" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace(/\.jpg$/i,'.JPG')"></div>
-          <p class="event-date">10–13 декабря 2026</p>
-          <h3 class="event-name">«Чароўны Млын», Минск</h3>
-        </div>
-
-        <!-- 3. Ceramania зима -->
-        <div class="flow-card" data-modal="true" data-slug="ceramania-winter"
-          data-title="Фестиваль-маркет «Ceramania»"
-          data-date="21–22 ноября 2026<br>Москва, ЦСИ Винзавод, Цех Красного и Цех Белого<br><a href='https://ceramania.ru/' target='_blank' rel='noopener noreferrer' style='text-decoration:underline;color:inherit;'>Сайт выставки: https://ceramania.ru/</a>"
-          data-desc="Главная тема фестиваля — «Новогодняя». Вход на фестиваль свободный.">
-          <div class="flow-card-img"><img src="../images/events/event-ceramania-november.jpg" alt="Ceramania" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace(/\.jpg$/i,'.JPG')"></div>
-          <p class="event-date">21–22 ноября 2026</p>
-          <h3 class="event-name">«Ceramania», Москва</h3>
-        </div>
-
-        <!-- 4. Трын*Трава -->
-        <div class="flow-card" data-modal="true" data-slug="9-я-выставка-трын-трава"
-          data-title="9-я выставка «Трын*Трава. Современный русский стиль»"
-          data-date="8–25 октября 2026<br>Москва, Музей-усадьба Муравьёвых-Апостолов<br><a href='https://tryntrava.com/' target='_blank' rel='noopener noreferrer' style='text-decoration:underline;color:inherit;'>Сайт выставки: https://tryntrava.com/</a>"
-          data-desc="9-я выставка «Трын*Трава. Современный русский стиль» пройдет с 8 по 25 октября в Музее-усадьбе Муравьёвых-Апостолов. Экспозиция объединит предметы интерьера, живопись, скульптуру, текстиль, керамику и декоративные изделия. В этом году в выставке участвуют более 80 авторов — как признанные художники, дизайнеры и мастера традиционных производств, так и начинающие креаторы. В том числе дети и молодые люди в возрасте от 9 до 21 года. Их работы можно будет не только увидеть, но и купить.&#10;&#10;Кураторы и организаторы выставки — Элина Туктамишева, Ирина Батькова и Светлана Попова">
-          <div class="flow-card-img"><img src="../images/events/event-01.webp" alt="Трын*Трава" loading="lazy" onerror="this.onerror=null;this.src=\'../images/events/event-01.jpg\'"></div>
-          <p class="event-date">8–25 октября 2026</p>
-          <h3 class="event-name">«Трын*Трава», Москва</h3>
-        </div>
-
-        <!-- 5. Чароўны Млын осень -->
-        <div class="flow-card" data-modal="true" data-slug="чароуны-млын-осень"
-          data-title="Выставка изделий ручной работы «Чароўны Млын»"
-          data-date="25–27 сентября 2026<br>Минск, пр. Победителей, 14<br><a href='https://mill.by/' target='_blank' rel='noopener noreferrer' style='text-decoration:underline;color:inherit;'>Сайт выставки: https://mill.by/</a>"
-          data-desc="Это особая атмосфера душевности и разнообразие направлений творчества. Свою историю выставка начала в 2010 году и на протяжении 15 лет собирает талантливых мастеров и дизайнеров со всей Беларуси! Выставка «Чароўны Млын» проводится несколько раз в год:&#10;&#10;• Осенний Млын в канун Дня матери радует богатством коллекций авторских украшений, одежды, керамики и предметов интерьера.&#10;• Зимний Млын проходит накануне любимых праздников – Нового года и Рождества, создавая неповторимую атмосферу волшебства и тепла. Для многих минчан и гостей столицы стало доброй традицией выбирать здесь новогодние подарки ручной работы.&#10;• Весенний Млын, приуроченный к 8 марта, вдохновляет свежими дизайнерскими идеями и предлагает оригинальные, самобытные подарки для самых дорогих людей.&#10;&#10;Приходите за подарками для себя и своих близких!">
-          <div class="flow-card-img"><img src="../images/events/event-mlyn-september.jpg" alt="Чароўны Млын" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace(/\.jpg$/i,'.JPG')"></div>
-          <p class="event-date">25–27 сентября 2026</p>
-          <h3 class="event-name">«Чароўны Млын», Минск</h3>
-        </div>
-
-        <!-- 6. Ceramania осень -->
-        <div class="flow-card" data-modal="true" data-slug="ceramania-autumn"
-          data-title="Фестиваль-маркет «Ceramania»"
-          data-date="19–20 сентября 2026<br>Москва, ЦСИ Винзавод, Зелёный Ангар<br><a href='https://ceramania.ru/' target='_blank' rel='noopener noreferrer' style='text-decoration:underline;color:inherit;'>Сайт выставки: https://ceramania.ru/</a>"
-          data-desc="Главная тема фестиваля — «Чёрно-белое». Отсутствие цвета позволит сосредоточиться на форме, фактуре и характере материалов. 19 и 20 сентября 2026 года в Центре современного искусства Винзавод пройдет фестиваль-маркет «Ceramania». Более 130 участников представят посуду, предметы интерьера, украшения и подарки из керамики, стекла, дерева и металла. Мастер-классы для взрослых и детей: ручная лепка, работа на гончарном круге, мозаика, создание витражей в стиле Тиффани и изготовление игрушек. Участники смогут попробовать разные техники и поработать с материалами под руководством профессиональных мастеров. Вход на фестиваль свободный.">
-          <div class="flow-card-img"><img src="../images/events/event-ceramania-september.jpg" alt="Ceramania" loading="lazy" onerror="this.onerror=null;this.src=this.src.replace(/\.jpg$/i,'.JPG')"></div>
-          <p class="event-date">19–20 сентября 2026</p>
-          <h3 class="event-name">«Ceramania», Москва</h3>
-        </div>
-
+    <div class="ev-v2-stats">
+      <div>
+        <span class="ev-v2-stat-num">2</span>
+        <p class="ev-v2-stat-lbl">Ближайших выставки в Минске и Москве</p>
       </div>
-    </section>
-
-    <!-- ЗНАЧИМЫЕ СОБЫТИЯ: ТОЧНЫЙ ПОРЯДОК 1, 2, 3, 4 -->
-    <section class="container events-level" style="margin-bottom: 90px;">
-      <h2 class="section-title-32">Значимые события</h2>
-      <div class="significant-events-grid">
-        <!-- 1: UNITED BY ART -->
-        <div class="sig-event-card" data-title="Международная выставка-конкурс современного искусства «UNITED BY ART" data-page="/events/united-by-art/"» data-date="Август 2026 · " data-desc="Международная выставка-конкурс современного искусства «UNITED BY ART» в Москве объединила художников из разных стран (включая Россию, Мексику и др.).&#10;&#10;Работа «Исповедь» заняла 3 место в номинации «Человек и его мир», раздел: скульптура." data-page="/events/united-by-art/">
-          <div class="sig-event-img"><picture><source srcset="../images/events/sig-event-02.webp" type="image/webp"><img src="../images/events/sig-event-02.jpg" alt="Международная выставка-конкурс современного искусства «UNITED BY ART"» loading="lazy"></picture></div>
-          <p class="event-date">Август 2026</p>
-          <h3 class="event-name" style="margin-bottom: 4px;">Международная выставка-конкурс современного искусства «UNITED BY ART»</h3>
-          <p class="lead-text"></p>
-        </div>
-
-        <!-- 2: XXVII Международный фестиваль культуры и искусств -->
-        <div class="sig-event-card" data-page="/events/istanbul-festival/" data-title="XXVII Международный фестиваль культуры и искусств" data-date="Июль 2026 · Турция, Стамбул" data-desc="XXVII Международный фестиваль культуры и искусств в Стамбуле (2026) в 12-й раз подряд был признан международными организациями (CIOFF при ЮНЕСКО и FIDAF) лучшим фестивалем культуры и искусств в мире.&#10;&#10;Масштабное международное культурное событие, объединившее представителей 62 стран мира и 650 деятелей культуры и искусства. Фестиваль вновь стал пространством, где через музыку, танец и национальное искусство народы разных стран знакомятся друг с другом и представляют миру богатство своей культуры.&#10;&#10;Мы стали частью истории.&#10;Гордимся и вдохновляемся.">
-          <div class="sig-event-img"><picture><source srcset="../images/events/sig-event-01.webp" type="image/webp"><img src="../images/events/sig-event-01.jpg" alt="XXVII Международный фестиваль культуры и искусств" loading="lazy"></picture></div>
-          <p class="event-date">Июль 2026</p>
-          <h3 class="event-name" style="margin-bottom: 4px;">XXVII Международный фестиваль культуры и искусств</h3>
-          <p class="lead-text">Турция, Стамбул</p>
-        </div>
-
-        <!-- 3: OFF MUSEUM -->
-        <div class="sig-event-card" data-title="OFF MUSEUM ART FAIR: искусство идет домой" data-page="/events/off-museum/" data-date="30–31 мая 2026 · Минск, Арт Фабрика" data-desc="30 и 31 мая на Свердлова, 2 открывается OFF MUSEUM ART FAIR — ярмарка современного искусства, где между вами и работой нет ни куратора с указкой, ни таблички «руками не трогать», ни ощущения, что вы пришли не туда. Только художник и его работы.&#10;&#10;Формат, который давно существует в Москве, Берлине, Варшаве добрался до Минска в правильном исполнении. OFF MUSEUM не пытается сделать искусство «попсовым» — кураторский отбор здесь серьёзный. Но они убрали всё то, что обычно отпугивает: дистанцию, непонятность, ощущение, что покупать неловко. Авторы сами стоят рядом со своими работами. Можно спросить всё что угодно. Можно уйти с холстом и новыми знаниями про искусство и художественный процесс.&#10;Два дня, лекции, дискуссии, кураторские прогулки — и живой разговор о том, зачем искусство вообще нужно в городе, дома, в офисе.&#10;&#10;Два дня в галерее Арт-Фабрика работы более 35 художников представят свои произведения, которые можно будет не только увидеть, но и приобрести, а так же пообщаться лично с каждым автором." data-page="/events/off-museum/">
-          <div class="sig-event-img"><img src="../images/events/sig-event-03.JPG" alt="OFF MUSEUM" loading="lazy"></div>
-          <p class="event-date">Май 2026</p>
-          <h3 class="event-name" style="margin-bottom: 4px;">OFF MUSEUM</h3>
-          <p class="lead-text">Минск, Арт Фабрика</p>
-        </div>
-
-        <!-- 4: Московская неделя интерьера и дизайна -->
-        <div class="sig-event-card" data-title="VI Московская неделя интерьера и дизайна" data-page="/events/moscow-design-week/" data-date="22–25 мая 2025 · Москва, ЦВЗ «Манеж"» data-desc="VI Московская неделя интерьера и дизайна — это крупнейшее городское событие для всех, кто работает с пространством или просто любит красивый, осмысленный интерьер. Ежегодно в ЦВЗ «Манеж» собираются сотни брендов, дизайнеров, производителей, чтобы показать, как развивается интерьерная культура в России и за её пределами.&#10;&#10;Центральной темой выставки станет «Природа дизайна».&#10;С 22 по 25 мая 2025 года ЦВЗ «Манеж» превратится в интерьерный мегаполис — с жилыми зонами, летними верандами, зелёными декорациями, сотнями брендов." data-page="/events/moscow-design-week/" data-page="/events/moscow-design-week/">
-          <div class="sig-event-img"><picture><source srcset="../images/events/sig-event-04.webp" type="image/webp"><img src="../images/events/sig-event-04.jpg" alt="Московская неделя интерьера и дизайна" loading="lazy"></picture></div>
-          <p class="event-date">Май 2025</p>
-          <h3 class="event-name" style="margin-bottom: 4px;">Московская неделя интерьера и дизайна</h3>
-          <p class="lead-text">Москва, ЦВЗ «Манеж»</p>
-        </div>
+      <div>
+        <span class="ev-v2-stat-num">10</span>
+        <p class="ev-v2-stat-lbl">Выставок, фестивалей и маркетов</p>
       </div>
-
-      </section>
-
-    <!-- Поп-ап модалка -->
-    <div class="modal-overlay" id="eventModal">
-      <div class="modal-box">
-        <button class="modal-close" id="modalClose" aria-label="Закрыть изображение">&times;</button>
-        <p class="event-date" id="modalDate" style="margin-bottom: 8px; font-weight: 500;"></p>
-        <h3 class="section-title" id="modalTitle" style="font-size: 20px; margin-bottom: 16px; text-transform: none;"></h3>
-        <p class="lead-text" id="modalBody" style="line-height: 1.7;"></p>
+      <div>
+        <span class="ev-v2-stat-num ev-v2-stat-num--accent">3-е место</span>
+        <p class="ev-v2-stat-lbl">Премия «UNITED BY ART» (Москва, 2026)</p>
+      </div>
+      <div>
+        <span class="ev-v2-stat-num">62 страны</span>
+        <p class="ev-v2-stat-lbl">XXVII Международный фестиваль в Стамбуле</p>
       </div>
     </div>
+  </div>
+
+  <!-- Ближайшая флагманская выставка -->
+  <section class="ev-v2-featured" aria-label="Ближайшее событие">
+    <div class="ev-v2-feat-media">
+      <picture>
+        <source srcset="/images/events/event-mlyn-december.webp" type="image/webp">
+        <img src="/images/events/event-mlyn-december.jpg" alt="Выставка изделий ручной работы «Чароўны Млын», Минск" loading="eager">
+      </picture>
+      <div class="ev-v2-feat-grad" aria-hidden="true"></div>
+      <div class="ev-v2-feat-badges">
+        <span class="ev-v2-feat-badge-dark"><span class="ev-v2-live-dot" aria-hidden="true"></span>Ближайшая выставка</span>
+        <span class="ev-v2-feat-badge-light">Минск · БелЭкспо</span>
+      </div>
+      <div class="ev-v2-feat-ov">
+        <span class="ev-v2-feat-ov-kicker">10–13 декабря 2026</span>
+        <p class="ev-v2-feat-ov-text">Увидеть скульптуры BYCRAFT вживую и познакомиться с автором.</p>
+      </div>
+    </div>
+
+    <div class="ev-v2-feat-body">
+      <div>
+        <p class="ev-v2-feat-date">10–13 декабря 2026 · Минск</p>
+        <h2 class="ev-v2-feat-title">Выставка изделий ручной работы «Чароўны Млын»</h2>
+        <p class="ev-v2-feat-desc">Зимний «Чароўны Млын» — крупнейшая минская выставка-ярмарка авторских предметов интерьера, скульптуры и ремёсел накануне праздников. На стенде BYCRAFT можно рассмотреть фактуру сувеля при живом освещении.</p>
+
+        <div class="ev-v2-feat-meta">
+          <div><strong>Площадка:</strong> БелЭкспо, Минск, пр. Победителей, 14</div>
+          <div><strong>Часы работы:</strong> 10 дек: 12:00–19:00 · 11–12 дек: 11:00–19:30 · 13 дек: 11:00–18:00</div>
+          <div><strong>Сайт выставки:</strong> <a href="https://mill.by/" target="_blank" rel="noopener noreferrer">mill.by</a></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="ev-v2-feat-actions">
+          <button type="button" class="ev-v2-btn-dark ev-v2-open-modal"
+            data-title="Выставка изделий ручной работы «Чароўны Млын»"
+            data-date="10–13 декабря 2026 · Минск, пр. Победителей, 14"
+            data-desc="Зимний Млын проходит накануне любимых праздников — Нового года и Рождества, собирая талантливых мастеров и дизайнеров со всей Беларуси. 10 дек: 12:00–19:00 · 11, 12 дек: 11:00–19:30 · 13 дек: 11:00–18:00. Сайт: https://mill.by/">Подробнее о выставке</button>
+          <button type="button" class="ev-v2-btn-light ev-v2-ics-btn"
+            data-ics-file="bycraft-mlyn-2026.ics"
+            data-ics-title="BYCRAFT на выставке «Чароўны Млын»"
+            data-ics-start="20261210T120000"
+            data-ics-end="20261213T180000"
+            data-ics-loc="БелЭкспо, пр. Победителей, 14, Минск"
+            data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Валентин Атрош).">В календарь (.ics)</button>
+        </div>
+        <div class="ev-v2-feat-foot">
+          <a href="/works/?status=available">Смотреть работы, которые можно увидеть →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Фильтры -->
+  <div class="ev-v2-filterbar" role="region" aria-label="Фильтр событий">
+    <div class="ev-v2-pills">
+      <button type="button" class="ev-v2-filter-btn is-active" data-cat="all">Все события (9)</button>
+      <button type="button" class="ev-v2-filter-btn" data-cat="upcoming">Ближайшие (1)</button>
+      <button type="button" class="ev-v2-filter-btn" data-cat="significant">Значимые и награды (4)</button>
+      <button type="button" class="ev-v2-filter-btn" data-cat="archive">Архив (4)</button>
+    </div>
+
+    <div class="ev-v2-city-wrap">
+      <label for="ev-v2-city">Город:</label>
+      <select id="ev-v2-city" class="ev-v2-city-select">
+        <option value="all">Все локации</option>
+        <option value="minsk">Минск</option>
+        <option value="moscow">Москва</option>
+        <option value="istanbul">Стамбул</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Сетка 9 событий -->
+  <div class="ev-v2-grid" id="ev-v2-grid">
+
+    <!-- 1. ArtFlection -->
+    <article class="ev-v2-card" data-cat="upcoming" data-city="moscow">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/event-artflection.webp" type="image/webp"><img src="/images/events/event-artflection.jpg" alt="ArtFlection Москва" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--award">Скоро · Фестиваль</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>26–27 декабря 2026</span><span class="ev-v2-card-city">Москва</span></p>
+          <h3 class="ev-v2-card-title">ArtFlection</h3>
+          <p class="ev-v2-card-desc">Всероссийский фестиваль искусств &amp; ремёсел. Главная тема зимнего выпуска — «Глаза».</p>
+          <p class="ev-v2-card-place">Амбер Плаза, ул. Краснопролетарская, 36 · 12:00–20:00</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
+          data-title="ArtFlection — Всероссийский фестиваль искусств &amp; ремёсел"
+          data-date="26–27 декабря 2026 · Москва, Амбер Плаза (ул. Краснопролетарская, 36)"
+          data-desc="Главная тема фестиваля — «Глаза». Часы работы: 12:00–20:00. Сайт: https://artflection.ru/">Подробнее</button>
+        <button type="button" class="ev-v2-ics-icon-btn ev-v2-ics-btn" title="Добавить в календарь (.ics)" aria-label="Добавить в календарь"
+          data-ics-file="bycraft-artflection-2026.ics"
+          data-ics-title="BYCRAFT на фестивале ArtFlection"
+          data-ics-start="20261226T120000"
+          data-ics-end="20261227T200000"
+          data-ics-loc="Амбер Плаза, ул. Краснопролетарская, 36, Москва"
+          data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Валентин Атрош).">
+          <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+        </button>
+      </div>
+    </article>
+
+    <!-- 2. UNITED BY ART -->
+    <article class="ev-v2-card" data-cat="significant" data-city="moscow">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/sig-event-02.webp" type="image/webp"><img src="/images/events/sig-event-02.jpg" alt="UNITED BY ART" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--award">3-е место · Награда</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>Август 2026</span><span class="ev-v2-card-city">Москва</span></p>
+          <h3 class="ev-v2-card-title">Выставка-конкурс «UNITED BY ART»</h3>
+          <p class="ev-v2-card-desc">Работа «Исповедь» заняла 3-е место в номинации «Человек и его мир», раздел: скульптура.</p>
+          <p class="ev-v2-card-place">Москва, «Гоголь Арт»</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <a href="/events/united-by-art/" class="ev-v2-btn-light">Подробнее о событии →</a>
+      </div>
+    </article>
+
+    <!-- 3. Стамбул -->
+    <article class="ev-v2-card" data-cat="significant" data-city="istanbul">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/sig-event-01.webp" type="image/webp"><img src="/images/events/sig-event-01.jpg" alt="XXVII Международный фестиваль культуры и искусств" loading="lazy"></picture>
+          <span class="ev-v2-card-tag">Диплом участника</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>Июль 2026</span><span class="ev-v2-card-city">Стамбул</span></p>
+          <h3 class="ev-v2-card-title">XXVII Международный фестиваль культуры и искусств</h3>
+          <p class="ev-v2-card-desc">Международное культурное событие, объединившее 62 страны и 650 деятелей искусства.</p>
+          <p class="ev-v2-card-place">Турция, Стамбул · Караван-сарай Куршунлухан</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <a href="/events/istanbul-festival/" class="ev-v2-btn-light">Подробнее о событии →</a>
+      </div>
+    </article>
+
+    <!-- 4. OFF MUSEUM -->
+    <article class="ev-v2-card" data-cat="significant" data-city="minsk">
+      <div>
+        <div class="ev-v2-card-media">
+          <img src="/images/events/sig-event-03.jpg?v=4" alt="OFF MUSEUM" loading="lazy">
+          <span class="ev-v2-card-tag">Арт-ярмарка</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>30–31 мая 2026</span><span class="ev-v2-card-city">Минск</span></p>
+          <h3 class="ev-v2-card-title">OFF MUSEUM ART FAIR</h3>
+          <p class="ev-v2-card-desc">Ярмарка современного искусства без дистанции между художниками и зрителями: более 35 авторов.</p>
+          <p class="ev-v2-card-place">Минск, Арт Фабрика, ул. Свердлова, 2</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <a href="/events/off-museum/" class="ev-v2-btn-light">Подробнее о событии →</a>
+      </div>
+    </article>
+
+    <!-- 5. Трын*Трава -->
+    <article class="ev-v2-card" data-cat="archive" data-city="moscow">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/event-01.webp" type="image/webp"><img src="/images/events/event-01.JPG" alt="Трын*Трава" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--archive">Архив · Октябрь 2026</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>8–25 октября 2026</span><span class="ev-v2-card-city">Москва</span></p>
+          <h3 class="ev-v2-card-title">9-я выставка «Трын*Трава. Современный русский стиль»</h3>
+          <p class="ev-v2-card-desc">В основной экспозиции представлены 3 скульптуры BYCRAFT среди работ более чем 80 авторов.</p>
+          <p class="ev-v2-card-place">Москва, Музей-усадьба Муравьёвых-Апостолов</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <a href="/events/tryn-trava/" class="ev-v2-btn-light">Подробнее о выставке →</a>
+      </div>
+    </article>
+
+    <!-- 6. Ceramania ноябрь -->
+    <article class="ev-v2-card" data-cat="archive" data-city="moscow">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/event-ceramania-november.webp" type="image/webp"><img src="/images/events/event-ceramania-november.jpg" alt="Ceramania" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--archive">Архив · Ноябрь 2026</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>21–22 ноября 2026</span><span class="ev-v2-card-city">Москва</span></p>
+          <h3 class="ev-v2-card-title">Фестиваль «Ceramania»</h3>
+          <p class="ev-v2-card-desc">Зимний выпуск в ЦСИ Винзавод. Крупнейший в России фестиваль керамики и ремёсел ручной работы.</p>
+          <p class="ev-v2-card-place">Москва, ЦСИ Винзавод, Цех Красного и Цех Белого</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
+          data-title="Фестиваль-маркет «Ceramania»"
+          data-date="21–22 ноября 2026 · Москва, ЦСИ Винзавод"
+          data-desc="Главная тема выпуска — «Новогодняя». Вход на фестиваль свободный. Сайт: https://ceramania.ru/">Подробнее</button>
+      </div>
+    </article>
+
+    <!-- 7. Чароўны Млын сентябрь -->
+    <article class="ev-v2-card" data-cat="archive" data-city="minsk">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/event-mlyn-september.webp" type="image/webp"><img src="/images/events/event-mlyn-september.jpg" alt="Чароўны Млын осень" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--archive">Архив · Сентябрь 2026</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>25–27 сентября 2026</span><span class="ev-v2-card-city">Минск</span></p>
+          <h3 class="ev-v2-card-title">«Чароўны Млын» (осенний выпуск)</h3>
+          <p class="ev-v2-card-desc">Осенняя выставка-ярмарка авторских предметов интерьера и декоративно-прикладного искусства.</p>
+          <p class="ev-v2-card-place">Минск, БелЭкспо, пр. Победителей, 14</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
+          data-title="Выставка «Чароўны Млын» (осенний выпуск)"
+          data-date="25–27 сентября 2026 · Минск, пр. Победителей, 14"
+          data-desc="Осенний Млын собирает мастеров и дизайнеров со всей Беларуси. Сайт: https://mill.by/">Подробнее</button>
+      </div>
+    </article>
+
+    <!-- 8. Ceramania сентябрь -->
+    <article class="ev-v2-card" data-cat="archive" data-city="moscow">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/event-ceramania-september.webp" type="image/webp"><img src="/images/events/event-ceramania-september.jpg" alt="Ceramania сентябрь" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--archive">Архив · Сентябрь 2026</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>19–20 сентября 2026</span><span class="ev-v2-card-city">Москва</span></p>
+          <h3 class="ev-v2-card-title">«Ceramania» — «Чёрно-белое»</h3>
+          <p class="ev-v2-card-desc">Более 130 участников; тема выпуска — акцент на форме, фактуре и характере натуральных материалов.</p>
+          <p class="ev-v2-card-place">Москва, ЦСИ Винзавод, Зелёный Ангар</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <a href="/events/ceramania-autumn/" class="ev-v2-btn-light">Подробнее о событии →</a>
+      </div>
+    </article>
+
+    <!-- 9. Московская неделя интерьера и дизайна -->
+    <article class="ev-v2-card" data-cat="significant" data-city="moscow">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/sig-event-04.webp" type="image/webp"><img src="/images/events/sig-event-04.jpg" alt="Московская неделя интерьера и дизайна" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--archive">2025 · Дизайн</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>22–25 мая 2025</span><span class="ev-v2-card-city">Москва</span></p>
+          <h3 class="ev-v2-card-title">VI Московская неделя интерьера и дизайна</h3>
+          <p class="ev-v2-card-desc">Крупнейшая интерьерная выставка в ЦВЗ «Манеж», центральная тема — «Природа дизайна».</p>
+          <p class="ev-v2-card-place">Москва, ЦВЗ «Манеж»</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <a href="/events/moscow-design-week/" class="ev-v2-btn-light">Подробнее о событии →</a>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- Тёмный блок визита в мастерскую -->
+  <section class="ev-v2-studio" aria-label="Визит в мастерскую">
+    <div>
+      <p class="ev-v2-studio-kicker">Визит в мастерскую · Минск</p>
+      <h2 class="ev-v2-studio-title">Индивидуальный визит в мастерскую и знакомство с автором</h2>
+      <p class="ev-v2-studio-text">Приглашаем в мастерскую под Минском: вы сможете увидеть процесс создания скульптур, прикоснуться к материалу, оценить переливы сувеля при живом освещении и выбрать работу лично.</p>
+
+      <div class="ev-v2-studio-pts">
+        <div class="ev-v2-studio-pt"><span class="ev-v2-studio-num">01</span><span>Личная встреча с Валентином Атрошем по записи</span></div>
+        <div class="ev-v2-studio-pt"><span class="ev-v2-studio-num">02</span><span>Просмотр всех доступных работ при живом свете</span></div>
+        <div class="ev-v2-studio-pt"><span class="ev-v2-studio-num">03</span><span>Подбор объекта для частного или проектного интерьера</span></div>
+      </div>
+    </div>
+
+    <div class="ev-v2-studio-box">
+      <h3 class="ev-v2-studio-box-title">Согласовать время визита</h3>
+      <p class="ev-v2-studio-box-sub">Оставьте заявку — мы свяжемся в течение рабочего дня для выбора удобной даты.</p>
+      <button type="button" class="ev-v2-studio-cta"
+        data-form-title="Записаться на визит в мастерскую"
+        data-form-sub=""
+        onclick="window.openBycraftModal && window.openBycraftModal(event); return false;">Записаться на визит</button>
+      <a href="https://t.me/bycraft_by" target="_blank" rel="noopener" class="ev-v2-studio-tg">Написать в Telegram ↗</a>
+    </div>
+  </section>
+
+  <!-- Блок для кураторов и прессы -->
+  <section class="ev-v2-curators" aria-label="Для кураторов и прессы">
+    <div>
+      <span class="ev-v2-kicker" style="margin-bottom:4px !important;">Для кураторов, галерей и прессы</span>
+      <h2 class="ev-v2-curators-title">Сотрудничество и участие в выставках</h2>
+      <p class="ev-v2-curators-text">Предоставляем скульптуры BYCRAFT для кураторских экспозиций, фотоматериалы и описания работ для публикаций.</p>
+    </div>
+    <div class="ev-v2-curators-actions">
+      <a href="/curators/" class="ev-v2-btn-light" style="padding:0 18px !important;">Раздел для кураторов →</a>
+      <button type="button" class="ev-v2-btn-dark" style="padding:0 18px !important;"
+        data-form-title="Запрос для кураторов и прессы"
+        data-form-sub="Выставочные проекты, публикации и коллаборации"
+        onclick="window.openBycraftModal && window.openBycraftModal(event); return false;">Запрос на участие в выставке</button>
+    </div>
+  </section>
+</div>
+
+<!-- Поп-ап модалка подробностей события -->
+<div class="modal-overlay" id="eventModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть окно">&times;</button>
+    <p class="event-date" id="modalDate" style="margin-bottom: 8px; font-weight: 500;"></p>
+    <h3 class="section-title" id="modalTitle" style="font-size: 20px; margin-bottom: 16px; text-transform: none;"></h3>
+    <p class="lead-text" id="modalBody" style="line-height: 1.7;"></p>
+  </div>
+</div>
   </main>
 
                         <footer class="site-footer">
@@ -1814,5 +2734,108 @@ html body.page-contacts a.btn-tg-solid {
 </script>
 
 <script src="/js/bc-nav.js?v=1" defer></script>
+<script id="bc-events-v2-js">
+(function () {
+  var grid = document.getElementById('ev-v2-grid');
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.ev-v2-filter-btn'));
+  var citySel = document.getElementById('ev-v2-city');
+  var curCat = 'all';
+  var curCity = 'all';
+
+  function applyFilter() {
+    if (!grid) return;
+    var cards = grid.querySelectorAll('.ev-v2-card');
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      var okCat = (curCat === 'all') || (c.getAttribute('data-cat') === curCat);
+      var okCity = (curCity === 'all') || (c.getAttribute('data-city') === curCity);
+      c.style.display = (okCat && okCity) ? '' : 'none';
+    }
+  }
+
+  pills.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      curCat = btn.getAttribute('data-cat') || 'all';
+      pills.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+      applyFilter();
+    });
+  });
+
+  if (citySel) {
+    citySel.addEventListener('change', function () {
+      curCity = citySel.value || 'all';
+      applyFilter();
+    });
+  }
+
+  // Детальная модалка события
+  var modal = document.getElementById('eventModal');
+  var mTitle = document.getElementById('modalTitle');
+  var mDate = document.getElementById('modalDate');
+  var mBody = document.getElementById('modalBody');
+  var mClose = document.getElementById('modalClose');
+
+  function closeEventModal() {
+    if (modal) modal.classList.remove('is-open');
+    if (modal) modal.style.display = '';
+  }
+
+  document.addEventListener('click', function (e) {
+    var openBtn = e.target && e.target.closest ? e.target.closest('.ev-v2-open-modal') : null;
+    if (openBtn && modal) {
+      if (mTitle) mTitle.textContent = openBtn.getAttribute('data-title') || '';
+      if (mDate) mDate.innerHTML = openBtn.getAttribute('data-date') || '';
+      if (mBody) mBody.textContent = openBtn.getAttribute('data-desc') || '';
+      modal.classList.add('is-open');
+      modal.style.display = 'flex';
+      return;
+    }
+
+    var icsBtn = e.target && e.target.closest ? e.target.closest('.ev-v2-ics-btn') : null;
+    if (icsBtn) {
+      var title = icsBtn.getAttribute('data-ics-title') || 'BYCRAFT';
+      var start = icsBtn.getAttribute('data-ics-start') || '';
+      var end = icsBtn.getAttribute('data-ics-end') || '';
+      var loc = icsBtn.getAttribute('data-ics-loc') || '';
+      var desc = icsBtn.getAttribute('data-ics-desc') || '';
+      var fname = icsBtn.getAttribute('data-ics-file') || 'bycraft-event.ics';
+      var ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//BYCRAFT//Events//RU',
+        'BEGIN:VEVENT',
+        'UID:' + fname + '@bycraft.by',
+        'DTSTART:' + start,
+        'DTEND:' + end,
+        'SUMMARY:' + title,
+        'LOCATION:' + loc,
+        'DESCRIPTION:' + desc,
+        'URL:https://bycraft.by/events/',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+      var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = fname;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      if (icsBtn.textContent.trim()) {
+        var orig = icsBtn.getAttribute('data-orig') || icsBtn.textContent;
+        icsBtn.setAttribute('data-orig', orig);
+        icsBtn.textContent = 'Скачано ✓';
+        setTimeout(function () { icsBtn.textContent = orig; }, 2200);
+      }
+    }
+  });
+
+  if (mClose) mClose.addEventListener('click', closeEventModal);
+  if (modal) modal.addEventListener('click', function (e) { if (e.target === modal) closeEventModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeEventModal(); });
+})();
+</script>
 </body>
 </html>
