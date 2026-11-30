@@ -2432,456 +2432,531 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-    .bc-contacts-wrap {
-      background-color: #F7F6F2;
-      color: #1A1918;
-      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      line-height: 1.5;
+    /* Полная изоляция контента страницы контактов от глобальных стилей сайта */
+    #bc-contacts-root {
+      display: block !important;
+      position: relative !important;
+      width: 100% !important;
+      min-height: auto !important;
+      height: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background-color: #F7F6F2 !important;
+      color: #1A1918 !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 16px !important;
+      line-height: 1.5 !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: none !important;
+      overflow: visible !important;
     }
-    .bc-contacts-wrap,
-    .bc-contacts-wrap *,
+    #bc-contacts-root *,
+    #bc-contacts-root *::before,
+    #bc-contacts-root *::after,
     .bc-modal-backdrop,
     .bc-modal-backdrop *,
     .bc-toast,
     .bc-toast * {
       box-sizing: border-box;
     }
-    .bc-contacts-wrap section {
+    #bc-contacts-root div,
+    #bc-contacts-root h1,
+    #bc-contacts-root h2,
+    #bc-contacts-root h3,
+    #bc-contacts-root p,
+    #bc-contacts-root span,
+    #bc-contacts-root strong,
+    #bc-contacts-root label,
+    #bc-contacts-root a,
+    #bc-contacts-root button,
+    #bc-contacts-root input,
+    #bc-contacts-root textarea {
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: none !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    #bc-contacts-root h1,
+    #bc-contacts-root h2,
+    #bc-contacts-root h3,
+    #bc-contacts-root p {
+      margin: 0;
       padding: 0;
-      margin: 0;
-      background: transparent;
-      border: 0;
     }
-    .bc-contacts-wrap h1,
-    .bc-contacts-wrap h2,
-    .bc-contacts-wrap h3,
-    .bc-contacts-wrap p {
-      margin: 0;
-    }
-    .bc-contacts-wrap a {
-      color: inherit;
+    #bc-contacts-root a {
       text-decoration: none;
     }
-    .bc-container {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 2rem 1rem 5rem;
+    #bc-contacts-root svg {
+      flex-shrink: 0;
+      max-width: 100%;
+    }
+    #bc-contacts-root .bc-svg-20 {
+      width: 20px !important;
+      height: 20px !important;
+      display: block;
+    }
+    #bc-contacts-root .bc-svg-16 {
+      width: 16px !important;
+      height: 16px !important;
+      display: block;
+    }
+
+    #bc-contacts-root .bc-container {
+      max-width: 1280px !important;
+      margin: 0 auto !important;
+      padding: 2.75rem 1rem 5rem !important;
     }
     @media (min-width: 640px) {
-      .bc-container { padding: 3rem 1.5rem 5rem; }
+      #bc-contacts-root .bc-container { padding: 3.25rem 1.5rem 5rem !important; }
     }
     @media (min-width: 1024px) {
-      .bc-container { padding: 3rem 2rem 5rem; }
+      #bc-contacts-root .bc-container { padding: 3.5rem 2rem 5rem !important; }
     }
 
     /* Breadcrumbs & Status */
-    .bc-top-bar {
-      display: flex;
+    #bc-contacts-root .bc-top-bar {
+      display: flex !important;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.5rem !important;
     }
-    .bc-breadcrumbs {
-      display: flex;
+    #bc-contacts-root .bc-breadcrumbs {
+      display: flex !important;
       align-items: center;
       gap: 0.5rem;
-      font-size: 0.75rem;
-      color: #6E6B65;
+      font-size: 0.75rem !important;
+      color: #6E6B65 !important;
     }
-    .bc-breadcrumbs a:hover { color: #1A1918; }
-    .bc-breadcrumbs .bc-sep { color: rgba(26, 25, 24, 0.25); }
-    .bc-breadcrumbs .bc-current { color: #1A1918; font-weight: 500; }
+    #bc-contacts-root .bc-breadcrumbs a { color: #6E6B65 !important; }
+    #bc-contacts-root .bc-breadcrumbs a:hover { color: #1A1918 !important; }
+    #bc-contacts-root .bc-breadcrumbs .bc-sep { color: rgba(26, 25, 24, 0.25) !important; }
+    #bc-contacts-root .bc-breadcrumbs .bc-current { color: #1A1918 !important; font-weight: 500; }
 
-    .bc-badge-live {
-      display: inline-flex;
+    #bc-contacts-root .bc-badge-live {
+      display: inline-flex !important;
       align-items: center;
       gap: 0.4rem;
-      padding: 0.3rem 0.75rem;
+      padding: 0.3rem 0.75rem !important;
       border-radius: 9999px;
-      font-size: 11px;
+      font-size: 11px !important;
       font-weight: 500;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      background-color: rgba(16, 185, 129, 0.08);
-      color: #065F46;
-      border: 1px solid rgba(16, 185, 129, 0.25);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      background-color: rgba(16, 185, 129, 0.08) !important;
+      color: #065F46 !important;
+      border: 1px solid rgba(16, 185, 129, 0.25) !important;
     }
-    .bc-live-dot {
-      width: 6px;
-      height: 6px;
+    #bc-contacts-root .bc-live-dot {
+      width: 6px !important;
+      height: 6px !important;
       border-radius: 9999px;
-      background-color: #059669;
+      background-color: #059669 !important;
       display: inline-block;
     }
 
     /* Hero Title */
-    .bc-hero {
-      border-bottom: 1px solid rgba(26, 25, 24, 0.1);
-      padding-bottom: 2rem;
-      margin-bottom: 3rem;
+    #bc-contacts-root .bc-hero {
+      border-bottom: 1px solid rgba(26, 25, 24, 0.1) !important;
+      padding-bottom: 2rem !important;
+      margin-bottom: 3rem !important;
     }
-    .bc-hero-inner { max-width: 56rem; }
-    .bc-eyebrow {
-      display: block;
-      font-size: 11px;
+    #bc-contacts-root .bc-hero-inner { max-width: 56rem; }
+    #bc-contacts-root .bc-eyebrow,
+    .bc-modal-card .bc-eyebrow {
+      display: block !important;
+      font-size: 11px !important;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: #8A3F1B;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
+      color: #8A3F1B !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      font-weight: 600 !important;
+      margin-bottom: 0.5rem !important;
     }
-    .bc-hero h1 {
-      font-size: 1.875rem;
-      font-weight: 300;
+    #bc-contacts-root .bc-hero h1 {
+      font-size: 1.875rem !important;
+      font-weight: 300 !important;
       letter-spacing: -0.025em;
-      color: #1A1918;
-      line-height: 1.15;
-      margin-bottom: 1rem;
+      color: #1A1918 !important;
+      line-height: 1.15 !important;
+      margin-bottom: 1rem !important;
     }
     @media (min-width: 640px) {
-      .bc-hero h1 { font-size: 3rem; }
+      #bc-contacts-root .bc-hero h1 { font-size: 3rem !important; }
     }
-    .bc-hero p {
-      font-size: 1rem;
-      color: #6E6B65;
-      line-height: 1.65;
-      font-weight: 300;
+    #bc-contacts-root .bc-hero p {
+      font-size: 1rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.65 !important;
+      font-weight: 300 !important;
     }
     @media (min-width: 640px) {
-      .bc-hero p { font-size: 1.125rem; }
+      #bc-contacts-root .bc-hero p { font-size: 1.125rem !important; }
     }
 
     /* Section Header */
-    .bc-sec-head {
-      display: flex;
+    #bc-contacts-root .bc-sec-head {
+      display: flex !important;
       flex-direction: column;
       gap: 0.75rem;
-      border-bottom: 1px solid rgba(26, 25, 24, 0.1);
-      padding-bottom: 1rem;
-      margin-bottom: 2rem;
+      border-bottom: 1px solid rgba(26, 25, 24, 0.1) !important;
+      padding-bottom: 1rem !important;
+      margin-bottom: 2rem !important;
     }
     @media (min-width: 640px) {
-      .bc-sec-head {
+      #bc-contacts-root .bc-sec-head {
         flex-direction: row;
         align-items: flex-end;
         justify-content: space-between;
       }
     }
-    .bc-sec-head h2 {
-      font-size: 1.5rem;
-      font-weight: 300;
-      color: #1A1918;
-      line-height: 1.25;
+    #bc-contacts-root .bc-sec-head h2 {
+      font-size: 1.5rem !important;
+      font-weight: 300 !important;
+      color: #1A1918 !important;
+      line-height: 1.25 !important;
     }
     @media (min-width: 640px) {
-      .bc-sec-head h2 { font-size: 1.875rem; }
+      #bc-contacts-root .bc-sec-head h2 { font-size: 1.875rem !important; }
     }
-    .bc-sec-meta {
-      font-size: 0.75rem;
-      color: #6E6B65;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    #bc-contacts-root .bc-sec-meta {
+      font-size: 0.75rem !important;
+      color: #6E6B65 !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
     }
-    .bc-sec-note {
-      font-size: 0.75rem;
-      color: #6E6B65;
+    #bc-contacts-root .bc-sec-note {
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
       max-width: 28rem;
-      font-weight: 300;
-      line-height: 1.5;
+      font-weight: 300 !important;
+      line-height: 1.5 !important;
     }
 
-    /* Grids */
-    .bc-section-gap { margin-bottom: 3.75rem !important; }
-    .bc-grid-3 {
-      display: grid;
+    /* Blocks & Grids */
+    #bc-contacts-root .bc-block {
+      display: block !important;
+      padding: 0 !important;
+      margin: 0 0 3.75rem 0 !important;
+      background: transparent !important;
+      border: 0 !important;
+      min-height: 0 !important;
+      height: auto !important;
+    }
+    #bc-contacts-root .bc-grid-3 {
+      display: grid !important;
       grid-template-columns: 1fr;
       gap: 1.5rem;
     }
     @media (min-width: 768px) {
-      .bc-grid-3 { grid-template-columns: repeat(3, 1fr); }
+      #bc-contacts-root .bc-grid-3 { grid-template-columns: repeat(3, 1fr) !important; }
     }
-    .bc-grid-12 {
-      display: grid;
+    #bc-contacts-root .bc-grid-12 {
+      display: grid !important;
       grid-template-columns: 1fr;
       gap: 2rem;
     }
     @media (min-width: 1024px) {
-      .bc-grid-12 { grid-template-columns: repeat(12, 1fr); }
-      .bc-col-7 { grid-column: span 7; }
-      .bc-col-5 { grid-column: span 5; }
+      #bc-contacts-root .bc-grid-12 { grid-template-columns: repeat(12, 1fr) !important; }
+      #bc-contacts-root .bc-col-7 { grid-column: span 7 !important; }
+      #bc-contacts-root .bc-col-5 { grid-column: span 5 !important; }
     }
-    .bc-grid-2 {
-      display: grid;
+    #bc-contacts-root .bc-grid-2,
+    .bc-modal-card .bc-grid-2 {
+      display: grid !important;
       grid-template-columns: 1fr;
       gap: 0.75rem;
     }
     @media (min-width: 640px) {
-      .bc-grid-2 { grid-template-columns: repeat(2, 1fr); }
+      #bc-contacts-root .bc-grid-2,
+      .bc-modal-card .bc-grid-2 { grid-template-columns: repeat(2, 1fr) !important; }
     }
 
     /* Cards */
-    .bc-card {
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.1);
-      border-radius: 0.5rem;
-      padding: 1.5rem;
-      display: flex;
+    #bc-contacts-root .bc-card {
+      background-color: #FFFFFF !important;
+      color: #1A1918 !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
+      display: flex !important;
       flex-direction: column;
       justify-content: space-between;
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
       box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
     }
-    .bc-card-hover:hover { border-color: #8A3F1B; }
-    .bc-icon-circle {
-      width: 2.5rem;
-      height: 2.5rem;
+    #bc-contacts-root .bc-card-hover:hover { border-color: #8A3F1B !important; }
+    #bc-contacts-root .bc-icon-circle {
+      width: 2.5rem !important;
+      height: 2.5rem !important;
       border-radius: 9999px;
-      display: flex;
+      display: flex !important;
       align-items: center;
       justify-content: center;
-      margin-bottom: 1rem;
+      margin-bottom: 1rem !important;
     }
-    .bc-icon-terracotta {
-      background-color: rgba(138, 63, 27, 0.1);
-      color: #8A3F1B;
+    #bc-contacts-root .bc-icon-terracotta {
+      background-color: rgba(138, 63, 27, 0.1) !important;
+      color: #8A3F1B !important;
     }
-    .bc-icon-neutral {
-      background-color: rgba(26, 25, 24, 0.05);
-      color: #1A1918;
+    #bc-contacts-root .bc-icon-neutral {
+      background-color: rgba(26, 25, 24, 0.05) !important;
+      color: #1A1918 !important;
     }
-    .bc-card-kicker {
-      display: block;
-      font-size: 11px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    #bc-contacts-root .bc-card-kicker {
+      display: block !important;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      font-weight: 600;
-      margin-bottom: 0.25rem;
-      color: #6E6B65;
+      font-weight: 600 !important;
+      margin-bottom: 0.25rem !important;
+      color: #6E6B65 !important;
     }
-    .bc-card-kicker.bc-accent { color: #8A3F1B; }
-    .bc-card h3 {
-      font-size: 1.125rem;
-      font-weight: 500;
-      color: #1A1918;
-      margin-bottom: 0.5rem;
+    #bc-contacts-root .bc-card-kicker.bc-accent { color: #8A3F1B !important; }
+    #bc-contacts-root .bc-card h3 {
+      font-size: 1.125rem !important;
+      font-weight: 500 !important;
+      color: #1A1918 !important;
+      margin-bottom: 0.5rem !important;
+      line-height: 1.35 !important;
     }
-    .bc-card-text {
-      font-size: 0.78rem;
-      color: #6E6B65;
-      line-height: 1.6;
-      font-weight: 300;
-      margin-bottom: 1rem;
+    #bc-contacts-root .bc-card-text {
+      font-size: 0.8rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.6 !important;
+      font-weight: 300 !important;
+      margin-bottom: 1rem !important;
     }
-    .bc-card-actions {
-      padding-top: 0.75rem;
-      border-top: 1px solid rgba(26, 25, 24, 0.08);
-      display: flex;
+    #bc-contacts-root .bc-card-text strong {
+      color: #1A1918 !important;
+      font-weight: 500 !important;
+    }
+    #bc-contacts-root .bc-card-actions {
+      padding-top: 0.75rem !important;
+      border-top: 1px solid rgba(26, 25, 24, 0.08) !important;
+      display: flex !important;
       flex-direction: column;
       gap: 0.5rem;
     }
-    .bc-btn-row-2 {
-      display: grid;
+    #bc-contacts-root .bc-btn-row-2,
+    .bc-modal-card .bc-btn-row-2 {
+      display: grid !important;
       grid-template-columns: repeat(2, 1fr);
       gap: 0.5rem;
     }
-    .bc-btn-row-3 {
-      display: grid;
+    #bc-contacts-root .bc-btn-row-3 {
+      display: grid !important;
       grid-template-columns: 1fr;
       gap: 0.5rem;
     }
     @media (min-width: 640px) {
-      .bc-btn-row-3 { grid-template-columns: repeat(3, 1fr); }
+      #bc-contacts-root .bc-btn-row-3 { grid-template-columns: repeat(3, 1fr) !important; }
     }
 
     /* Buttons */
-    .bc-btn {
-      display: inline-flex;
+    #bc-contacts-root .bc-btn,
+    .bc-modal-card .bc-btn {
+      display: inline-flex !important;
       align-items: center;
       justify-content: center;
       gap: 0.5rem;
       width: 100%;
-      padding: 0.58rem 0.75rem;
-      border-radius: 0.375rem;
-      font-size: 0.75rem;
-      font-weight: 500;
+      height: auto !important;
+      min-height: 0 !important;
+      padding: 0.6rem 0.75rem !important;
+      border-radius: 0.375rem !important;
+      font-size: 0.78rem !important;
+      line-height: 1.35 !important;
+      font-weight: 500 !important;
       font-family: inherit;
       cursor: pointer;
       transition: background-color 0.2s ease, border-color 0.2s ease;
       text-align: center;
-      border: 1px solid transparent;
+      text-transform: none !important;
+      letter-spacing: normal !important;
     }
-    .bc-btn-dark {
-      background-color: #1A1918;
+    #bc-contacts-root .bc-btn-dark,
+    .bc-modal-card .bc-btn-dark {
+      background-color: #1A1918 !important;
       color: #FFFFFF !important;
+      border: 1px solid #1A1918 !important;
     }
-    .bc-btn-dark:hover { background-color: #2C2A29; }
-    .bc-btn-terracotta {
-      background-color: #8A3F1B;
+    #bc-contacts-root .bc-btn-dark:hover,
+    .bc-modal-card .bc-btn-dark:hover { background-color: #2C2A29 !important; }
+    #bc-contacts-root .bc-btn-dark span,
+    .bc-modal-card .bc-btn-dark span { color: #FFFFFF !important; }
+    #bc-contacts-root .bc-btn-terracotta,
+    .bc-modal-card .bc-btn-terracotta {
+      background-color: #8A3F1B !important;
       color: #FFFFFF !important;
+      border: 1px solid #8A3F1B !important;
     }
-    .bc-btn-terracotta:hover { background-color: #9B4820; }
-    .bc-btn-outline {
-      background-color: #FFFFFF;
+    #bc-contacts-root .bc-btn-terracotta:hover,
+    .bc-modal-card .bc-btn-terracotta:hover { background-color: #9B4820 !important; }
+    #bc-contacts-root .bc-btn-outline {
+      background-color: #FFFFFF !important;
       color: #1A1918 !important;
-      border-color: rgba(26, 25, 24, 0.15);
+      border: 1px solid rgba(26, 25, 24, 0.16) !important;
     }
-    .bc-btn-outline:hover { background-color: #F2EFE9; }
-    .bc-btn-soft {
-      background-color: #F7F6F2;
+    #bc-contacts-root .bc-btn-outline:hover { background-color: #F2EFE9 !important; }
+    #bc-contacts-root .bc-btn-soft {
+      background-color: #F7F6F2 !important;
       color: #1A1918 !important;
-      border-color: rgba(26, 25, 24, 0.1);
+      border: 1px solid rgba(26, 25, 24, 0.12) !important;
     }
-    .bc-btn-soft:hover { background-color: #EBE7DF; }
-    .bc-btn-split {
-      justify-content: space-between;
+    #bc-contacts-root .bc-btn-soft:hover { background-color: #EBE7DF !important; }
+    #bc-contacts-root .bc-btn-split {
+      justify-content: space-between !important;
     }
-    .bc-muted-mono {
-      color: #6E6B65;
-      font-size: 11px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    #bc-contacts-root .bc-muted-mono {
+      color: #6E6B65 !important;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
     }
-    .bc-white-mono {
-      color: rgba(255, 255, 255, 0.65);
-      font-size: 10px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    #bc-contacts-root .bc-white-mono {
+      color: rgba(255, 255, 255, 0.7) !important;
+      font-size: 10px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
     }
 
     /* Workshop Location Card */
-    .bc-workshop-card {
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.1);
-      border-radius: 0.5rem;
-      overflow: hidden;
-      display: flex;
+    #bc-contacts-root .bc-workshop-card {
+      background-color: #FFFFFF !important;
+      color: #1A1918 !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      overflow: hidden !important;
+      display: flex !important;
       flex-direction: column;
       justify-content: space-between;
       box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
     }
-    .bc-workshop-media {
+    #bc-contacts-root .bc-workshop-media {
       position: relative;
-      height: 17rem;
-      background-color: #EBE7DF;
+      height: 17rem !important;
+      background-color: #EBE7DF !important;
       overflow: hidden;
     }
-    .bc-workshop-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+    #bc-contacts-root .bc-workshop-media img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      display: block !important;
     }
-    .bc-workshop-grad {
+    #bc-contacts-root .bc-workshop-grad {
       position: absolute;
       inset: 0;
       background: linear-gradient(to top, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.15), transparent);
     }
-    .bc-workshop-badge {
+    #bc-contacts-root .bc-workshop-badge {
       position: absolute;
       top: 1rem;
       left: 1rem;
-      background-color: rgba(255, 255, 255, 0.95);
-      color: #8A3F1B;
-      border: 1px solid rgba(138, 63, 27, 0.25);
-      padding: 0.25rem 0.65rem;
+      background-color: rgba(255, 255, 255, 0.96) !important;
+      color: #8A3F1B !important;
+      border: 1px solid rgba(138, 63, 27, 0.25) !important;
+      padding: 0.25rem 0.65rem !important;
       border-radius: 0.25rem;
-      font-size: 11px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      font-weight: 600;
+      font-weight: 600 !important;
     }
-    .bc-workshop-caption {
+    #bc-contacts-root .bc-workshop-caption {
       position: absolute;
       bottom: 1rem;
       left: 1rem;
       right: 1rem;
-      color: #FFFFFF;
     }
-    .bc-workshop-caption h3 {
-      font-size: 1.25rem;
-      font-weight: 300;
-      color: #FFFFFF;
-      margin-bottom: 0.2rem;
+    #bc-contacts-root .bc-workshop-caption h3 {
+      font-size: 1.25rem !important;
+      font-weight: 300 !important;
+      color: #FFFFFF !important;
+      margin-bottom: 0.2rem !important;
     }
-    .bc-workshop-caption p {
-      font-size: 0.78rem;
-      color: rgba(255, 255, 255, 0.85);
-      font-weight: 300;
+    #bc-contacts-root .bc-workshop-caption p {
+      font-size: 0.78rem !important;
+      color: rgba(255, 255, 255, 0.88) !important;
+      font-weight: 300 !important;
     }
-    .bc-workshop-body {
-      padding: 1.5rem;
-      display: flex;
+    #bc-contacts-root .bc-workshop-body {
+      padding: 1.5rem !important;
+      display: flex !important;
       flex-direction: column;
       gap: 1rem;
     }
-    .bc-info-label {
-      display: block;
-      font-size: 10px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    #bc-contacts-root .bc-info-label {
+      display: block !important;
+      font-size: 10px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
       text-transform: uppercase;
-      color: #8A3F1B;
-      margin-bottom: 0.2rem;
+      color: #8A3F1B !important;
+      margin-bottom: 0.2rem !important;
     }
-    .bc-info-val {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: #1A1918;
-      margin-bottom: 0.25rem;
+    #bc-contacts-root .bc-info-val {
+      display: block !important;
+      font-size: 0.8rem !important;
+      font-weight: 500 !important;
+      color: #1A1918 !important;
+      margin-bottom: 0.25rem !important;
     }
-    .bc-info-desc {
-      font-size: 0.78rem;
-      color: #6E6B65;
-      line-height: 1.55;
-      font-weight: 300;
+    #bc-contacts-root .bc-info-desc {
+      display: block !important;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.55 !important;
+      font-weight: 300 !important;
     }
-    .bc-highlight-bar {
-      background-color: #F7F6F2;
-      border: 1px solid rgba(26, 25, 24, 0.08);
+    #bc-contacts-root .bc-highlight-bar {
+      background-color: #F7F6F2 !important;
+      border: 1px solid rgba(26, 25, 24, 0.08) !important;
       border-radius: 0.375rem;
-      padding: 0.9rem 1rem;
-      font-size: 0.78rem;
-      color: #6E6B65;
-      display: flex;
+      padding: 0.9rem 1rem !important;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
+      display: flex !important;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
     }
-    .bc-workshop-foot {
-      padding: 0 1.5rem 1.5rem;
+    #bc-contacts-root .bc-highlight-bar strong { color: #1A1918 !important; }
+    #bc-contacts-root .bc-workshop-foot {
+      padding: 0 1.5rem 1.5rem !important;
     }
 
     /* Right stacked column */
-    .bc-stack {
-      display: flex;
+    #bc-contacts-root .bc-stack {
+      display: flex !important;
       flex-direction: column;
       justify-content: space-between;
       gap: 1.5rem;
     }
-    .bc-links-inline {
-      border-top: 1px solid rgba(26, 25, 24, 0.08);
-      padding-top: 1rem;
-      display: flex;
+    #bc-contacts-root .bc-links-inline {
+      border-top: 1px solid rgba(26, 25, 24, 0.08) !important;
+      padding-top: 1rem !important;
+      display: flex !important;
       flex-wrap: wrap;
       align-items: center;
       gap: 0.65rem;
-      font-size: 0.78rem;
-      font-weight: 500;
+      font-size: 0.78rem !important;
+      font-weight: 500 !important;
+      color: #1A1918 !important;
     }
-    .bc-links-inline a:hover { color: #8A3F1B; text-decoration: underline; }
-    .bc-dark-card {
-      background-color: #1A1918;
-      color: #F7F6F2;
-      border-radius: 0.5rem;
-      padding: 1.5rem;
+    #bc-contacts-root .bc-links-inline a { color: #1A1918 !important; }
+    #bc-contacts-root .bc-links-inline a:hover { color: #8A3F1B !important; text-decoration: underline !important; }
+    #bc-contacts-root .bc-dark-card {
+      background-color: #1A1918 !important;
+      color: #F7F6F2 !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
       position: relative;
       overflow: hidden;
       box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
     }
-    .bc-dark-glow {
+    #bc-contacts-root .bc-dark-glow {
       position: absolute;
       right: -3rem;
       bottom: -3rem;
@@ -2892,156 +2967,169 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       filter: blur(36px);
       pointer-events: none;
     }
-    .bc-dark-card h3 {
-      color: #FFFFFF;
-      font-size: 1rem;
-      font-weight: 500;
-      margin-bottom: 0.5rem;
+    #bc-contacts-root .bc-dark-card h3 {
+      color: #FFFFFF !important;
+      font-size: 1rem !important;
+      font-weight: 500 !important;
+      margin-bottom: 0.5rem !important;
     }
-    .bc-dark-card p {
-      color: #D6D3CD;
-      font-size: 0.78rem;
-      font-weight: 300;
-      line-height: 1.6;
-      margin-bottom: 1rem;
+    #bc-contacts-root .bc-dark-card p {
+      color: #D6D3CD !important;
+      font-size: 0.78rem !important;
+      font-weight: 300 !important;
+      line-height: 1.6 !important;
+      margin-bottom: 1rem !important;
     }
 
     /* Inquiry Form Section */
-    .bc-inquiry-panel {
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.1);
-      border-radius: 0.5rem;
-      padding: 1.5rem;
+    #bc-contacts-root .bc-inquiry-panel {
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
       box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
     }
     @media (min-width: 640px) {
-      .bc-inquiry-panel { padding: 2.5rem; }
+      #bc-contacts-root .bc-inquiry-panel { padding: 2.5rem !important; }
     }
-    .bc-inquiry-left h2 {
-      font-size: 1.5rem;
-      font-weight: 300;
-      color: #1A1918;
-      margin-bottom: 0.75rem;
-      line-height: 1.25;
+    #bc-contacts-root .bc-inquiry-left h2 {
+      font-size: 1.5rem !important;
+      font-weight: 300 !important;
+      color: #1A1918 !important;
+      margin-bottom: 0.75rem !important;
+      line-height: 1.25 !important;
     }
     @media (min-width: 640px) {
-      .bc-inquiry-left h2 { font-size: 1.875rem; }
+      #bc-contacts-root .bc-inquiry-left h2 { font-size: 1.875rem !important; }
     }
-    .bc-check-list {
-      border-top: 1px solid rgba(26, 25, 24, 0.08);
-      padding-top: 1rem;
-      margin-top: 1rem;
-      display: flex;
+    #bc-contacts-root .bc-check-list {
+      border-top: 1px solid rgba(26, 25, 24, 0.08) !important;
+      padding-top: 1rem !important;
+      margin-top: 1rem !important;
+      display: flex !important;
       flex-direction: column;
       gap: 0.75rem;
-      font-size: 0.78rem;
-      color: #6E6B65;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
     }
-    .bc-check-item {
-      display: flex;
+    #bc-contacts-root .bc-check-item {
+      display: flex !important;
       align-items: flex-start;
       gap: 0.6rem;
+      color: #6E6B65 !important;
     }
-    .bc-form-box {
-      background-color: #F7F6F2;
-      border: 1px solid rgba(26, 25, 24, 0.1);
-      border-radius: 0.5rem;
-      padding: 1.5rem;
+    #bc-contacts-root .bc-form-box {
+      background-color: #F7F6F2 !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
     }
     @media (min-width: 640px) {
-      .bc-form-box { padding: 2rem; }
+      #bc-contacts-root .bc-form-box { padding: 2rem !important; }
     }
-    .bc-field-label {
-      display: block;
-      font-size: 11px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    #bc-contacts-root .bc-field-label,
+    .bc-modal-card .bc-field-label {
+      display: block !important;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
       text-transform: uppercase;
-      color: #6E6B65;
-      margin-bottom: 0.35rem;
-      font-weight: 500;
+      color: #6E6B65 !important;
+      margin-bottom: 0.35rem !important;
+      font-weight: 500 !important;
     }
-    .bc-radio-pill {
-      display: flex;
+    #bc-contacts-root .bc-radio-pill {
+      display: flex !important;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.6rem 0.75rem;
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.15);
+      padding: 0.6rem 0.75rem !important;
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.15) !important;
       border-radius: 0.375rem;
-      font-size: 0.78rem;
-      color: #1A1918;
+      font-size: 0.78rem !important;
+      color: #1A1918 !important;
       cursor: pointer;
     }
-    .bc-radio-pill:hover { border-color: #8A3F1B; }
-    .bc-radio-pill input { accent-color: #8A3F1B; margin: 0; }
-    .bc-input,
-    .bc-textarea {
-      width: 100%;
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.15);
-      border-radius: 0.375rem;
-      padding: 0.55rem 0.75rem;
-      font-size: 0.78rem;
-      font-family: inherit;
-      color: #1A1918;
+    #bc-contacts-root .bc-radio-pill:hover { border-color: #8A3F1B !important; }
+    #bc-contacts-root .bc-radio-pill input { accent-color: #8A3F1B; margin: 0; }
+    #bc-contacts-root .bc-input,
+    #bc-contacts-root .bc-textarea,
+    .bc-modal-card .bc-input,
+    .bc-modal-card .bc-textarea {
+      width: 100% !important;
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.16) !important;
+      border-radius: 0.375rem !important;
+      padding: 0.55rem 0.75rem !important;
+      font-size: 0.8rem !important;
+      font-family: inherit !important;
+      color: #1A1918 !important;
       outline: none;
     }
-    .bc-input:focus,
-    .bc-textarea:focus { border-color: #8A3F1B; }
-    .bc-form-stack {
-      display: flex;
+    #bc-contacts-root .bc-input:focus,
+    #bc-contacts-root .bc-textarea:focus,
+    .bc-modal-card .bc-input:focus { border-color: #8A3F1B !important; }
+    #bc-contacts-root .bc-form-stack,
+    .bc-modal-card .bc-form-stack {
+      display: flex !important;
       flex-direction: column;
       gap: 1rem;
     }
-    .bc-result-box {
+    #bc-contacts-root .bc-result-box {
       border-radius: 0.5rem;
-      border: 1px solid rgba(138, 63, 27, 0.32);
-      background-color: #FFFFFF;
-      padding: 1rem;
-      display: flex;
+      border: 1px solid rgba(138, 63, 27, 0.32) !important;
+      background-color: #FFFFFF !important;
+      padding: 1rem !important;
+      display: flex !important;
       flex-direction: column;
       gap: 0.75rem;
     }
-    .bc-hidden { display: none !important; }
-    .bc-privacy-note {
-      font-size: 11px;
+    #bc-contacts-root .bc-hidden,
+    .bc-modal-card .bc-hidden { display: none !important; }
+    #bc-contacts-root .bc-privacy-note {
+      font-size: 11px !important;
       text-align: center;
-      color: #6E6B65;
+      color: #6E6B65 !important;
     }
-    .bc-privacy-note a { text-decoration: underline; }
+    #bc-contacts-root .bc-privacy-note a {
+      color: #6E6B65 !important;
+      text-decoration: underline !important;
+    }
 
     /* Legal box */
-    .bc-legal-wrap {
-      border-top: 1px solid rgba(26, 25, 24, 0.1);
-      padding-top: 2rem;
+    #bc-contacts-root .bc-legal-wrap {
+      border-top: 1px solid rgba(26, 25, 24, 0.1) !important;
+      padding-top: 2rem !important;
+      margin-bottom: 0 !important;
     }
-    .bc-legal-box {
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.1);
-      border-radius: 0.5rem;
-      padding: 1.5rem;
-      font-size: 0.78rem;
-      color: #6E6B65;
+    #bc-contacts-root .bc-legal-box {
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
     }
-    .bc-legal-head {
-      display: flex;
+    #bc-contacts-root .bc-legal-head {
+      display: flex !important;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 0.5rem;
-      border-bottom: 1px solid rgba(26, 25, 24, 0.08);
-      padding-bottom: 0.75rem;
-      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(26, 25, 24, 0.08) !important;
+      padding-bottom: 0.75rem !important;
+      margin-bottom: 1rem !important;
     }
-    .bc-legal-grid {
-      display: grid;
+    #bc-contacts-root .bc-legal-grid {
+      display: grid !important;
       grid-template-columns: 1fr;
       gap: 1rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      font-size: 11px !important;
+      color: #6E6B65 !important;
     }
     @media (min-width: 768px) {
-      .bc-legal-grid { grid-template-columns: repeat(3, 1fr); }
+      #bc-contacts-root .bc-legal-grid { grid-template-columns: repeat(3, 1fr) !important; }
     }
+    #bc-contacts-root .bc-legal-grid strong { color: #1A1918 !important; }
 
     /* Modals & Toast */
     .bc-modal-backdrop {
@@ -3057,57 +3145,57 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     .bc-modal-backdrop.bc-open { display: flex; }
     .bc-modal-card {
-      background-color: #FFFFFF;
-      border: 1px solid rgba(26, 25, 24, 0.15);
-      border-radius: 0.5rem;
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.15) !important;
+      border-radius: 0.5rem !important;
       max-width: 32rem;
       width: 100%;
-      padding: 1.75rem;
+      padding: 1.75rem !important;
       position: relative;
       box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
-      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: #1A1918;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      color: #1A1918 !important;
     }
     .bc-modal-close {
       position: absolute;
       top: 1rem;
       right: 1rem;
-      background: transparent;
-      border: 0;
-      color: #6E6B65;
+      background: transparent !important;
+      border: 0 !important;
+      color: #6E6B65 !important;
       cursor: pointer;
       padding: 0.25rem;
     }
-    .bc-modal-close:hover { color: #1A1918; }
+    .bc-modal-close:hover { color: #1A1918 !important; }
     .bc-modal-card h3 {
-      margin: 0 0 0.5rem;
-      font-size: 1.25rem;
-      font-weight: 300;
-      color: #1A1918;
+      margin: 0 0 0.5rem !important;
+      font-size: 1.25rem !important;
+      font-weight: 300 !important;
+      color: #1A1918 !important;
     }
     .bc-modal-card p {
-      margin: 0 0 1.25rem;
-      font-size: 0.78rem;
-      color: #6E6B65;
-      line-height: 1.55;
-      font-weight: 300;
+      margin: 0 0 1.25rem !important;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.55 !important;
+      font-weight: 300 !important;
     }
-    .bc-modal-input {
-      background-color: #F7F6F2;
+    .bc-modal-card .bc-modal-input {
+      background-color: #F7F6F2 !important;
     }
     .bc-toast {
       position: fixed;
       bottom: 1.5rem;
       right: 1.5rem;
       z-index: 9999;
-      background-color: #1A1918;
-      color: #FFFFFF;
-      padding: 0.75rem 1rem;
+      background-color: #1A1918 !important;
+      color: #FFFFFF !important;
+      padding: 0.75rem 1rem !important;
       border-radius: 0.5rem;
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
-      font-size: 0.78rem;
-      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.78rem !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
       display: flex;
       align-items: center;
       gap: 0.6rem;
@@ -3142,7 +3230,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   </nav>
 </header>
 
-  <main class="bc-contacts-wrap">
+  <main id="bc-contacts-root" class="bc-contacts-wrap">
     <div class="bc-container">
 
       <!-- Хлебные крошки и статус -->
@@ -3171,14 +3259,14 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       </div>
 
       <!-- 01. Быстрые каналы связи -->
-      <section class="bc-section-gap">
+      <div class="bc-block">
         <div class="bc-grid-3">
 
           <!-- Карточка 1: Елена Атрош -->
           <div class="bc-card bc-card-hover">
             <div>
               <div class="bc-icon-circle bc-icon-terracotta">
-                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+                <svg class="bc-svg-20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
               </div>
               <span class="bc-card-kicker bc-accent">Покупка, доставка и заказы</span>
               <h3>Атрош Елена</h3>
@@ -3202,7 +3290,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           <div class="bc-card bc-card-hover">
             <div>
               <div class="bc-icon-circle bc-icon-neutral">
-                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                <svg class="bc-svg-20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
               </div>
               <span class="bc-card-kicker">Скульптор · основатель мастерской</span>
               <h3>Атрош Валентин</h3>
@@ -3226,13 +3314,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           <div class="bc-card bc-card-hover">
             <div>
               <div class="bc-icon-circle bc-icon-neutral">
-                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                <svg class="bc-svg-20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
               </div>
               <span class="bc-card-kicker">Каналы галереи и почта</span>
               <h3>Онлайн-витрина и email</h3>
               <div class="bc-card-text" style="display:flex;flex-direction:column;gap:0.45rem;">
-                <div><strong style="color:#1A1918;font-weight:500;">t.me/bycraft</strong> — актуальные работы в наличии, цены и видеообзоры</div>
-                <div><strong style="color:#1A1918;font-weight:500;">info@bycraft.by</strong> — заказы, индивидуальные проекты, запросы кураторов (CV и PDF)</div>
+                <div><strong>t.me/bycraft</strong> — актуальные работы в наличии, цены и видеообзоры</div>
+                <div><strong>info@bycraft.by</strong> — заказы, индивидуальные проекты, запросы кураторов (CV и PDF)</div>
               </div>
             </div>
             <div class="bc-card-actions">
@@ -3249,10 +3337,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </div>
 
         </div>
-      </section>
+      </div>
 
       <!-- 02. Мастерская и форматы знакомства -->
-      <section class="bc-section-gap">
+      <div class="bc-block">
         <div class="bc-sec-head">
           <div>
             <span class="bc-eyebrow">Визит и живое знакомство</span>
@@ -3291,14 +3379,14 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
                 </div>
 
                 <div class="bc-highlight-bar">
-                  <span>В каждом объекте — более <strong style="color:#1A1918;">50 часов ручной работы</strong></span>
-                  <span style="color:#8A3F1B;font-family:ui-monospace,monospace;font-size:11px;font-weight:500;">Индивидуальная встреча</span>
+                  <span>В каждом объекте — более <strong>50 часов ручной работы</strong></span>
+                  <span style="color:#8A3F1B !important;font-family:ui-monospace,monospace;font-size:11px;font-weight:500;">Индивидуальная встреча</span>
                 </div>
               </div>
             </div>
 
             <div class="bc-workshop-foot">
-              <button type="button" onclick="bcOpenModal('bcVisitModal')" class="bc-btn bc-btn-dark" style="padding:0.7rem 1rem;">
+              <button type="button" onclick="bcOpenModal('bcVisitModal')" class="bc-btn bc-btn-dark" style="padding:0.7rem 1rem !important;">
                 Согласовать время визита в мастерскую
               </button>
             </div>
@@ -3316,7 +3404,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
                 </p>
               </div>
               <div class="bc-links-inline">
-                <a href="/events/" style="color:#8A3F1B;">События и выставки →</a>
+                <a href="/events/" style="color:#8A3F1B !important;">События и выставки →</a>
                 <span style="color:rgba(26,25,24,0.2);">·</span>
                 <a href="/curators/">Кураторам →</a>
                 <span style="color:rgba(26,25,24,0.2);">·</span>
@@ -3326,22 +3414,22 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
             <div class="bc-dark-card">
               <div class="bc-dark-glow"></div>
-              <span class="bc-eyebrow" style="color:#E09B78;">Для любого города и страны</span>
+              <span class="bc-eyebrow" style="color:#E09B78 !important;">Для любого города и страны</span>
               <h3>Видеообзор скульптуры и подбор в интерьер</h3>
               <p>
                 Если вы сомневаетесь, подойдёт ли форма по размеру или рисунку волокон — мы снимем видеообзор объекта со всех ракурсов при разном освещении и поможем оценить масштаб по фото вашего интерьера.
               </p>
-              <button type="button" onclick="bcOpenModal('bcFittingModal')" class="bc-btn bc-btn-terracotta" style="padding:0.65rem 1rem;">
+              <button type="button" onclick="bcOpenModal('bcFittingModal')" class="bc-btn bc-btn-terracotta" style="padding:0.65rem 1rem !important;">
                 Запросить видеообзор или подбор
               </button>
             </div>
 
           </div>
         </div>
-      </section>
+      </div>
 
       <!-- 03. Форма прямого обращения -->
-      <section class="bc-section-gap bc-inquiry-panel">
+      <div class="bc-block bc-inquiry-panel">
         <div class="bc-grid-12">
 
           <div class="bc-col-5 bc-inquiry-left">
@@ -3353,15 +3441,15 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
             <div class="bc-check-list">
               <div class="bc-check-item">
-                <svg width="16" height="16" style="color:#8A3F1B;flex-shrink:0;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <svg class="bc-svg-16" style="color:#8A3F1B;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span>Каждая скульптура маркируется индивидуальным номером, клеймом и подписью мастера</span>
               </div>
               <div class="bc-check-item">
-                <svg width="16" height="16" style="color:#8A3F1B;flex-shrink:0;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <svg class="bc-svg-16" style="color:#8A3F1B;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span>Индивидуальный расчёт стоимости и сроков доставки в любую страну мира</span>
               </div>
               <div class="bc-check-item">
-                <svg width="16" height="16" style="color:#8A3F1B;flex-shrink:0;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <svg class="bc-svg-16" style="color:#8A3F1B;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span>Для выставок и кураторов: Artist Statement, CV и портфолио по запросу</span>
               </div>
             </div>
@@ -3413,13 +3501,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
                 <textarea id="bcInqMessage" rows="3" placeholder="Укажите номер работы (например, № 200, № 197) или опишите задачу..." class="bc-textarea"></textarea>
               </div>
 
-              <button type="submit" class="bc-btn bc-btn-dark" style="padding:0.7rem 1rem;">
+              <button type="submit" class="bc-btn bc-btn-dark" style="padding:0.7rem 1rem !important;">
                 Сформировать и отправить запрос
               </button>
 
               <div id="bcInquiryResultBox" class="bc-result-box bc-hidden">
-                <div style="font-size:0.78rem;color:#1A1918;">
-                  <strong style="color:#8A3F1B;font-weight:600;">Текст запроса скопирован в буфер обмена.</strong>
+                <div style="font-size:0.78rem;color:#1A1918 !important;">
+                  <strong style="color:#8A3F1B !important;font-weight:600;">Текст запроса скопирован в буфер обмена.</strong>
                   Выберите удобный канал, чтобы сразу передать сообщение:
                 </div>
                 <div class="bc-btn-row-3">
@@ -3436,10 +3524,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </div>
 
         </div>
-      </section>
+      </div>
 
       <!-- 04. География и доставка -->
-      <section class="bc-section-gap">
+      <div class="bc-block">
         <div class="bc-sec-head">
           <div>
             <span class="bc-eyebrow">География работ · 4 континента · 24 страны</span>
@@ -3460,8 +3548,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
               </p>
             </div>
             <div class="bc-card-actions" style="flex-direction:row;justify-content:space-between;font-family:ui-monospace,monospace;font-size:0.75rem;">
-              <span style="color:#6E6B65;">Контакт:</span>
-              <strong style="color:#1A1918;">+375 (29) 681-55-76</strong>
+              <span style="color:#6E6B65 !important;">Контакт:</span>
+              <strong style="color:#1A1918 !important;">+375 (29) 681-55-76</strong>
             </div>
           </div>
 
@@ -3474,8 +3562,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
               </p>
             </div>
             <div class="bc-card-actions" style="flex-direction:row;justify-content:space-between;font-family:ui-monospace,monospace;font-size:0.75rem;">
-              <span style="color:#6E6B65;">Номер РФ:</span>
-              <strong style="color:#1A1918;">+7 (952) 531-12-70</strong>
+              <span style="color:#6E6B65 !important;">Номер РФ:</span>
+              <strong style="color:#1A1918 !important;">+7 (952) 531-12-70</strong>
             </div>
           </div>
 
@@ -3488,39 +3576,39 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
               </p>
             </div>
             <div class="bc-card-actions" style="flex-direction:row;justify-content:space-between;font-family:ui-monospace,monospace;font-size:0.75rem;">
-              <span style="color:#6E6B65;">Запрос:</span>
-              <strong style="color:#1A1918;">info@bycraft.by</strong>
+              <span style="color:#6E6B65 !important;">Запрос:</span>
+              <strong style="color:#1A1918 !important;">info@bycraft.by</strong>
             </div>
           </div>
         </div>
-      </section>
+      </div>
 
       <!-- 05. Юридическая информация -->
-      <section class="bc-legal-wrap">
+      <div class="bc-block bc-legal-wrap">
         <div class="bc-legal-box">
           <div class="bc-legal-head">
-            <span class="bc-eyebrow" style="margin:0;">Сведения об авторах и правовая информация</span>
-            <span style="font-size:11px;color:#6E6B65;">Сайт носит информационный характер и служит виртуальной галереей автора</span>
+            <span class="bc-eyebrow" style="margin:0 !important;">Сведения об авторах и правовая информация</span>
+            <span style="font-size:11px;color:#6E6B65 !important;">Сайт носит информационный характер и служит виртуальной галереей автора</span>
           </div>
           <div class="bc-legal-grid">
             <div>
-              <strong style="color:#1A1918;display:block;font-weight:600;">Автор и скульптор:</strong>
+              <strong style="display:block;font-weight:600;">Автор и скульптор:</strong>
               <span>Ремесленник Атрош Валентин Владимирович</span>
               <span style="display:block;">УНП: KA0278799</span>
             </div>
             <div>
-              <strong style="color:#1A1918;display:block;font-weight:600;">Приобретение и координация:</strong>
+              <strong style="display:block;font-weight:600;">Приобретение и координация:</strong>
               <span>Ремесленник Атрош Елена Михайловна</span>
               <span style="display:block;">УНП: АВ5940993</span>
             </div>
             <div>
-              <strong style="color:#1A1918;display:block;font-weight:600;">Адрес и корреспонденция:</strong>
+              <strong style="display:block;font-weight:600;">Адрес и корреспонденция:</strong>
               <span>Минская обл., Минский р-н, с/т Рябиновка, РБ</span>
               <span style="display:block;">Заказы: info@bycraft.by · ПД: bycraftwood@mail.ru</span>
             </div>
           </div>
         </div>
-      </section>
+      </div>
 
     </div>
   </main>
@@ -3549,7 +3637,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             <input name="details" type="text" placeholder="Например: суббота, 14:00" class="bc-input bc-modal-input">
           </div>
         </div>
-        <button type="submit" class="bc-btn bc-btn-terracotta" style="padding:0.7rem 1rem;">Согласовать время визита</button>
+        <button type="submit" class="bc-btn bc-btn-terracotta" style="padding:0.7rem 1rem !important;">Согласовать время визита</button>
         <div id="bcVisitModalActions" class="bc-btn-row-2 bc-hidden"></div>
       </form>
     </div>
@@ -3577,7 +3665,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           <label class="bc-field-label">Номера работ или описание места в интерьере</label>
           <input name="details" type="text" placeholder="Например: № 192, № 188 для консоли" class="bc-input bc-modal-input">
         </div>
-        <button type="submit" class="bc-btn bc-btn-dark" style="padding:0.7rem 1rem;">Запросить видеообзор</button>
+        <button type="submit" class="bc-btn bc-btn-dark" style="padding:0.7rem 1rem !important;">Запросить видеообзор</button>
         <div id="bcFittingModalActions" class="bc-btn-row-2 bc-hidden"></div>
       </form>
     </div>
@@ -4160,6 +4248,22 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
 
   <script>
+    function bcAdjustHeaderOffset() {
+      var hdr = document.querySelector('header');
+      var root = document.getElementById('bc-contacts-root');
+      if (!hdr || !root) return;
+      var pos = window.getComputedStyle(hdr).position;
+      if (pos === 'fixed' || pos === 'absolute') {
+        root.style.setProperty('padding-top', hdr.offsetHeight + 'px', 'important');
+      } else {
+        root.style.setProperty('padding-top', '0px', 'important');
+      }
+    }
+    bcAdjustHeaderOffset();
+    document.addEventListener('DOMContentLoaded', bcAdjustHeaderOffset);
+    window.addEventListener('load', bcAdjustHeaderOffset);
+    window.addEventListener('resize', bcAdjustHeaderOffset);
+
     function bcOpenModal(id) {
       var modal = document.getElementById(id);
       if (modal) {
