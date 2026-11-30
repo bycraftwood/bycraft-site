@@ -1331,121 +1331,631 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     #bc-workshop-root {
       display: block !important;
+      position: relative !important;
       width: 100% !important;
+      min-height: auto !important;
+      height: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
       background-color: #F7F6F2 !important;
       color: #1A1918 !important;
-      font-family: 'Manrope', system-ui, -apple-system, sans-serif !important;
-      line-height: 1.55 !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 16px !important;
+      line-height: 1.5 !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: none !important;
+      overflow: visible !important;
     }
-    #bc-workshop-root *, .bc-modal-backdrop *, .bc-toast * { box-sizing: border-box; }
-    #bc-workshop-root h1, #bc-workshop-root h2, #bc-workshop-root h3, #bc-workshop-root p, #bc-workshop-root blockquote { margin: 0; padding: 0; }
+    #bc-workshop-root *,
+    #bc-workshop-root *::before,
+    #bc-workshop-root *::after,
+    .bc-modal-backdrop,
+    .bc-modal-backdrop *,
+    .bc-toast,
+    .bc-toast * {
+      box-sizing: border-box;
+    }
+    #bc-workshop-root div,
+    #bc-workshop-root h1,
+    #bc-workshop-root h2,
+    #bc-workshop-root h3,
+    #bc-workshop-root p,
+    #bc-workshop-root span,
+    #bc-workshop-root strong,
+    #bc-workshop-root blockquote,
+    #bc-workshop-root label,
+    #bc-workshop-root a,
+    #bc-workshop-root button,
+    #bc-workshop-root input,
+    #bc-workshop-root textarea {
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: none !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    #bc-workshop-root h1,
+    #bc-workshop-root h2,
+    #bc-workshop-root h3,
+    #bc-workshop-root p,
+    #bc-workshop-root blockquote {
+      margin: 0;
+      padding: 0;
+    }
     #bc-workshop-root a { text-decoration: none; }
-    #bc-workshop-root .bc-container { padding-bottom: 72px !important; }
+    #bc-workshop-root svg { flex-shrink: 0; max-width: 100%; }
 
-    #bc-workshop-root .bc-top-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
-    #bc-workshop-root .bc-breadcrumbs { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #625B55; }
-    #bc-workshop-root .bc-breadcrumbs a { color: #625B55; }
-    #bc-workshop-root .bc-breadcrumbs a:hover { color: #1A1918; }
-    #bc-workshop-root .bc-breadcrumbs .bc-current { color: #1A1918; font-weight: 500; }
-    #bc-workshop-root .bc-status-line { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A3F1B; font-weight: 600; }
-
-    #bc-workshop-root .bc-page-intro { border-bottom: 1px solid #E5E2DC; padding-bottom: 28px; margin-bottom: 36px; }
-    #bc-workshop-root .bc-eyebrow, .bc-modal-card .bc-eyebrow { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #8A3F1B; font-weight: 600; margin-bottom: 8px; }
-    #bc-workshop-root .bc-page-intro h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(32px, 3.8vw, 48px); font-weight: 500; line-height: 1.08; color: #1A1918; margin-bottom: 14px; max-width: 24ch; }
-    #bc-workshop-root .bc-page-intro p { font-size: 16px; color: #625B55; line-height: 1.65; max-width: 64ch; }
-
-    #bc-workshop-root .bc-block { margin-bottom: 56px; }
-    #bc-workshop-root .bc-block:last-child { margin-bottom: 0; }
-    #bc-workshop-root .bc-sec-head { display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #E5E2DC; padding-bottom: 14px; margin-bottom: 28px; }
-    @media (min-width: 640px) { #bc-workshop-root .bc-sec-head { flex-direction: row; align-items: flex-end; justify-content: space-between; } }
-    #bc-workshop-root .bc-sec-head h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(26px, 2.8vw, 36px); font-weight: 500; line-height: 1.15; color: #1A1918; }
-    #bc-workshop-root .bc-sec-note { font-size: 13px; color: #625B55; max-width: 42ch; line-height: 1.5; }
-
-    #bc-workshop-root .bc-grid-12 { display: grid; grid-template-columns: 1fr; gap: 32px; }
-    @media (min-width: 1024px) {
-      #bc-workshop-root .bc-grid-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-      #bc-workshop-root .bc-col-7 { grid-column: span 7; }
-      #bc-workshop-root .bc-col-6 { grid-column: span 6; }
-      #bc-workshop-root .bc-col-5 { grid-column: span 5; }
+    #bc-workshop-root .bc-container {
+      width: 100% !important;
+      max-width: 100% !important !important;
+      margin: 0 auto !important;
+      padding-top: 2rem !important;
+      padding-bottom: 4.5rem !important;
+      padding-left: clamp(1.25rem, 4vw, 3rem) !important;
+      padding-right: clamp(1.25rem, 4vw, 3rem) !important;
     }
-    #bc-workshop-root .bc-grid-4 { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    @media (min-width: 640px) { #bc-workshop-root .bc-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (min-width: 1024px) { #bc-workshop-root .bc-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; } }
-    #bc-workshop-root .bc-grid-3 { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    @media (min-width: 768px) { #bc-workshop-root .bc-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-    #bc-workshop-root .bc-grid-2, .bc-modal-card .bc-grid-2 { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    @media (min-width: 640px) { #bc-workshop-root .bc-grid-2, .bc-modal-card .bc-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-    #bc-workshop-root .bc-media-box { background: #EAE5DB; overflow: hidden; }
-    #bc-workshop-root .bc-media-caption { padding-top: 10px; font-size: 12px; color: #625B55; display: flex; justify-content: space-between; gap: 12px; }
+    /* Breadcrumbs & Badge */
+    #bc-workshop-root .bc-top-bar {
+      display: flex !important;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem !important;
+    }
+    #bc-workshop-root .bc-breadcrumbs {
+      display: flex !important;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem !important;
+      color: #6E6B65 !important;
+    }
+    #bc-workshop-root .bc-breadcrumbs a { color: #6E6B65 !important; }
+    #bc-workshop-root .bc-breadcrumbs a:hover { color: #1A1918 !important; }
+    #bc-workshop-root .bc-breadcrumbs .bc-sep { color: rgba(26, 25, 24, 0.25) !important; }
+    #bc-workshop-root .bc-breadcrumbs .bc-current { color: #1A1918 !important; font-weight: 500; }
 
+    #bc-workshop-root .bc-badge-soft {
+      display: inline-flex !important;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.3rem 0.75rem !important;
+      border-radius: 9999px;
+      font-size: 11px !important;
+      font-weight: 500;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      background-color: rgba(138, 63, 27, 0.08) !important;
+      color: #8A3F1B !important;
+      border: 1px solid rgba(138, 63, 27, 0.22) !important;
+    }
+
+    /* Intro */
+    #bc-workshop-root .bc-page-intro {
+      border-bottom: 1px solid rgba(26, 25, 24, 0.1) !important;
+      padding-bottom: 1.5rem !important;
+      margin-bottom: 2rem !important;
+    }
+    #bc-workshop-root .bc-eyebrow,
+    .bc-modal-card .bc-eyebrow {
+      display: block !important;
+      font-size: 11px !important;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #8A3F1B !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      font-weight: 600 !important;
+      margin-bottom: 0.5rem !important;
+    }
+    #bc-workshop-root .bc-page-intro h1 {
+      font-size: 1.875rem !important;
+      font-weight: 300 !important;
+      letter-spacing: -0.025em;
+      color: #1A1918 !important;
+      line-height: 1.15 !important;
+      margin-bottom: 0.9rem !important;
+      max-width: 56rem;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-page-intro h1 { font-size: 2.85rem !important; }
+    }
+    #bc-workshop-root .bc-page-intro p {
+      font-size: 0.98rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.65 !important;
+      font-weight: 300 !important;
+      max-width: 54rem;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-page-intro p { font-size: 1.0625rem !important; }
+    }
+
+    /* Layout Helpers */
+    #bc-workshop-root .bc-block {
+      display: block !important;
+      padding: 0 !important;
+      margin: 0 0 3rem 0 !important;
+      background: transparent !important;
+      border: 0 !important;
+    }
+    #bc-workshop-root .bc-block:last-child { margin-bottom: 0 !important; }
+
+    #bc-workshop-root .bc-sec-head {
+      display: flex !important;
+      flex-direction: column;
+      gap: 0.75rem;
+      border-bottom: 1px solid rgba(26, 25, 24, 0.1) !important;
+      padding-bottom: 1rem !important;
+      margin-bottom: 1.75rem !important;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-sec-head {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+    #bc-workshop-root .bc-sec-head h2 {
+      font-size: 1.5rem !important;
+      font-weight: 300 !important;
+      color: #1A1918 !important;
+      line-height: 1.25 !important;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-sec-head h2 { font-size: 1.875rem !important; }
+    }
+    #bc-workshop-root .bc-sec-note {
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
+      max-width: 28rem;
+      font-weight: 300 !important;
+      line-height: 1.5 !important;
+    }
+
+    #bc-workshop-root .bc-grid-12 {
+      display: grid !important;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    @media (min-width: 1024px) {
+      #bc-workshop-root .bc-grid-12 { grid-template-columns: repeat(12, 1fr) !important; }
+      #bc-workshop-root .bc-col-7 { grid-column: span 7 !important; }
+      #bc-workshop-root .bc-col-6 { grid-column: span 6 !important; }
+      #bc-workshop-root .bc-col-5 { grid-column: span 5 !important; }
+    }
+    #bc-workshop-root .bc-grid-4 {
+      display: grid !important;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-grid-4 { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+    @media (min-width: 1024px) {
+      #bc-workshop-root .bc-grid-4 { grid-template-columns: repeat(4, 1fr) !important; }
+    }
+    #bc-workshop-root .bc-grid-3 {
+      display: grid !important;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media (min-width: 768px) {
+      #bc-workshop-root .bc-grid-3 { grid-template-columns: repeat(3, 1fr) !important; }
+    }
+    #bc-workshop-root .bc-grid-2,
+    .bc-modal-card .bc-grid-2 {
+      display: grid !important;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-grid-2,
+      .bc-modal-card .bc-grid-2 { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+
+    /* Feature Hero Split */
+    #bc-workshop-root .bc-media-card {
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      overflow: hidden !important;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    #bc-workshop-root .bc-media-box {
+      position: relative;
+      height: 18rem;
+      background-color: #EBE7DF !important;
+      overflow: hidden;
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-media-box { height: 24rem; }
+    }
+    #bc-workshop-root .bc-media-box img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      display: block !important;
+    }
+    #bc-workshop-root .bc-media-caption {
+      padding: 1rem 1.25rem !important;
+      border-top: 1px solid rgba(26, 25, 24, 0.08) !important;
+      display: flex !important;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.75rem !important;
+      color: #6E6B65 !important;
+    }
+
+    #bc-workshop-root .bc-card {
+      background-color: #FFFFFF !important;
+      color: #1A1918 !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
+      display: flex !important;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+    }
+    #bc-workshop-root .bc-card-hover:hover { border-color: #8A3F1B !important; }
     #bc-workshop-root .bc-dark-card {
-      background: #1A1815; color: #F7F6F2; padding: 32px; border-radius: 2px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
+      background-color: #1A1918 !important;
+      color: #F7F6F2 !important;
+      border-radius: 0.5rem !important;
+      padding: 1.75rem !important;
+      position: relative;
+      overflow: hidden;
+      display: flex !important;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    #bc-workshop-root .bc-dark-glow {
+      position: absolute;
+      right: -3rem;
+      bottom: -3rem;
+      width: 14rem;
+      height: 14rem;
+      border-radius: 9999px;
+      background: rgba(138, 63, 27, 0.28);
+      filter: blur(40px);
+      pointer-events: none;
     }
     #bc-workshop-root .bc-quote {
-      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; line-height: 1.35; font-weight: 400;
-      color: #F7F6F2; border-left: 2px solid #8A3F1B; padding-left: 16px; margin: 12px 0 16px;
+      font-size: 1.15rem !important;
+      font-weight: 300 !important;
+      line-height: 1.5 !important;
+      color: #FFFFFF !important;
+      border-left: 2px solid #8A3F1B !important;
+      padding-left: 1rem !important;
+      margin: 0.75rem 0 1.25rem !important;
     }
-    #bc-workshop-root .bc-metrics-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 18px; }
-    #bc-workshop-root .bc-metric-num { display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; color: #F7F6F2; line-height: 1.1; }
-    #bc-workshop-root .bc-metric-lbl { display: block; font-size: 12px; color: rgba(247,246,242,0.72); margin-top: 4px; }
+    #bc-workshop-root .bc-metrics-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+      padding-top: 1rem !important;
+    }
+    #bc-workshop-root .bc-metric-num {
+      display: block !important;
+      font-size: 1.35rem !important;
+      font-weight: 300 !important;
+      color: #FFFFFF !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+    }
+    #bc-workshop-root .bc-metric-lbl {
+      display: block !important;
+      font-size: 11px !important;
+      color: #D6D3CD !important;
+      font-weight: 300 !important;
+    }
 
-    /* Облегчённые этапы: верхняя линия + воздух */
-    #bc-workshop-root .bc-step-block { border-top: 1px solid #1A1918; padding-top: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
-    #bc-workshop-root .bc-step-num { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A3F1B; font-weight: 600; display: block; margin-bottom: 6px; }
-    #bc-workshop-root .bc-step-block h3 { font-size: 18px; font-weight: 600; color: #1A1918; margin-bottom: 8px; }
-    #bc-workshop-root .bc-card-text { font-size: 14px; color: #625B55; line-height: 1.6; }
-    #bc-workshop-root .bc-step-meta { padding-top: 10px; border-top: 1px solid #E5E2DC; font-size: 12px; color: #625B55; }
+    /* Step Cards */
+    #bc-workshop-root .bc-step-num {
+      display: inline-block !important;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      font-weight: 700 !important;
+      color: #8A3F1B !important;
+      background-color: rgba(138, 63, 27, 0.08) !important;
+      border: 1px solid rgba(138, 63, 27, 0.2) !important;
+      padding: 0.2rem 0.55rem !important;
+      border-radius: 0.25rem;
+      margin-bottom: 0.9rem !important;
+    }
+    #bc-workshop-root .bc-card h3 {
+      font-size: 1.05rem !important;
+      font-weight: 500 !important;
+      color: #1A1918 !important;
+      margin-bottom: 0.5rem !important;
+      line-height: 1.35 !important;
+    }
+    #bc-workshop-root .bc-card-text {
+      font-size: 0.8rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.6 !important;
+      font-weight: 300 !important;
+    }
+    #bc-workshop-root .bc-step-meta {
+      margin-top: 1rem !important;
+      padding-top: 0.75rem !important;
+      border-top: 1px solid rgba(26, 25, 24, 0.08) !important;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      color: #6E6B65 !important;
+    }
 
-    #bc-workshop-root .bc-photo-card { cursor: pointer; }
-    #bc-workshop-root .bc-photo-thumb { background: #EAE5DB; overflow: hidden; }
-    #bc-workshop-root .bc-photo-cap { padding-top: 10px; font-size: 13px; color: #625B55; }
+    /* Process Photo Gallery */
+    #bc-workshop-root .bc-photo-card {
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      overflow: hidden !important;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    #bc-workshop-root .bc-photo-card:hover { border-color: #8A3F1B !important; }
+    #bc-workshop-root .bc-photo-thumb {
+      height: 14rem;
+      background-color: #EBE7DF !important;
+      overflow: hidden;
+    }
+    #bc-workshop-root .bc-photo-thumb img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      display: block !important;
+    }
+    #bc-workshop-root .bc-photo-cap {
+      padding: 0.85rem 1rem !important;
+      font-size: 0.76rem !important;
+      color: #6E6B65 !important;
+      font-weight: 300 !important;
+      border-top: 1px solid rgba(26, 25, 24, 0.06) !important;
+    }
 
-    #bc-workshop-root .bc-author-panel { border-top: 1px solid #E5E2DC; padding-top: 36px; }
-    #bc-workshop-root .bc-portrait-box { background: #EAE5DB; overflow: hidden; }
-    #bc-workshop-root .bc-bio-list { margin-top: 16px; padding-top: 16px; border-top: 1px solid #E5E2DC; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #625B55; }
-    #bc-workshop-root .bc-bio-list strong { color: #1A1918; font-weight: 600; }
+    /* Author Portrait & Bio */
+    #bc-workshop-root .bc-author-panel {
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.5rem !important;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+    }
+    @media (min-width: 640px) {
+      #bc-workshop-root .bc-author-panel { padding: 2rem !important; }
+    }
+    #bc-workshop-root .bc-portrait-box {
+      border-radius: 0.5rem !important;
+      overflow: hidden !important;
+      background-color: #EBE7DF !important;
+      height: 20rem;
+    }
+    @media (min-width: 1024px) {
+      #bc-workshop-root .bc-portrait-box { height: 100%; min-height: 22rem; }
+    }
+    #bc-workshop-root .bc-portrait-box img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      display: block !important;
+    }
+    #bc-workshop-root .bc-bio-list {
+      margin-top: 1rem !important;
+      padding-top: 1rem !important;
+      border-top: 1px solid rgba(26, 25, 24, 0.08) !important;
+      display: flex !important;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
+    }
+    #bc-workshop-root .bc-bio-list strong {
+      color: #1A1918 !important;
+      font-weight: 500 !important;
+    }
 
+    /* CTA Visit Banner */
     #bc-workshop-root .bc-visit-banner {
-      border-top: 1px solid #1A1918; padding-top: 32px;
-      display: flex; flex-direction: column; gap: 20px; justify-content: space-between;
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.1) !important;
+      border-radius: 0.5rem !important;
+      padding: 1.75rem !important;
+      display: flex !important;
+      flex-direction: column;
+      gap: 1.25rem;
+      justify-content: space-between;
     }
-    @media (min-width: 1024px) { #bc-workshop-root .bc-visit-banner { flex-direction: row; align-items: center; } }
-    #bc-workshop-root .bc-visit-actions { display: flex; flex-wrap: wrap; gap: 10px; flex-shrink: 0; }
-
-    #bc-workshop-root .bc-btn, .bc-modal-card .bc-btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 20px; font-size: 13px; font-weight: 500; font-family: inherit;
-      cursor: pointer; border-radius: 2px; border: 1px solid transparent; transition: 0.2s;
+    @media (min-width: 1024px) {
+      #bc-workshop-root .bc-visit-banner {
+        flex-direction: row;
+        align-items: center;
+        padding: 2.25rem !important;
+      }
     }
-    #bc-workshop-root .bc-btn-dark, .bc-modal-card .bc-btn-dark { background: #1A1918; color: #F7F6F2 !important; border-color: #1A1918; }
-    #bc-workshop-root .bc-btn-terracotta, .bc-modal-card .bc-btn-terracotta { background: #8A3F1B; color: #F7F6F2 !important; border-color: #8A3F1B; }
-    #bc-workshop-root .bc-btn-outline { background: transparent; color: #1A1918 !important; border-color: #1A1918; }
+    #bc-workshop-root .bc-visit-actions {
+      display: flex !important;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
 
-    .bc-modal-backdrop { position: fixed; inset: 0; z-index: 9990; background: rgba(26,24,21,0.58); display: none; align-items: center; justify-content: center; padding: 16px; }
+    /* Buttons */
+    #bc-workshop-root .bc-btn,
+    .bc-modal-card .bc-btn {
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      height: auto !important;
+      min-height: 0 !important;
+      padding: 0.65rem 1.15rem !important;
+      border-radius: 0.375rem !important;
+      font-size: 0.78rem !important;
+      line-height: 1.35 !important;
+      font-weight: 500 !important;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+      text-align: center;
+      text-transform: none !important;
+      letter-spacing: normal !important;
+    }
+    #bc-workshop-root .bc-btn-dark,
+    .bc-modal-card .bc-btn-dark {
+      background-color: #1A1918 !important;
+      color: #FFFFFF !important;
+      border: 1px solid #1A1918 !important;
+    }
+    #bc-workshop-root .bc-btn-dark:hover,
+    .bc-modal-card .bc-btn-dark:hover { background-color: #2C2A29 !important; }
+    #bc-workshop-root .bc-btn-terracotta,
+    .bc-modal-card .bc-btn-terracotta {
+      background-color: #8A3F1B !important;
+      color: #FFFFFF !important;
+      border: 1px solid #8A3F1B !important;
+    }
+    #bc-workshop-root .bc-btn-terracotta:hover,
+    .bc-modal-card .bc-btn-terracotta:hover { background-color: #9B4820 !important; }
+    #bc-workshop-root .bc-btn-outline {
+      background-color: #FFFFFF !important;
+      color: #1A1918 !important;
+      border: 1px solid rgba(26, 25, 24, 0.16) !important;
+    }
+    #bc-workshop-root .bc-btn-outline:hover { background-color: #F2EFE9 !important; }
+
+    /* Modals & Lightbox & Toast */
+    .bc-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9990;
+      background-color: rgba(0, 0, 0, 0.58);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
     .bc-modal-backdrop.bc-open { display: flex; }
-    .bc-modal-card { background: #FFFFFF; border: 1px solid #E5E2DC; border-radius: 2px; max-width: 480px; width: 100%; padding: 28px; position: relative; font-family: 'Manrope', sans-serif; color: #1A1918; }
-    .bc-modal-close { position: absolute; top: 14px; right: 14px; background: none; border: 0; color: #625B55; cursor: pointer; padding: 4px; }
-    .bc-modal-card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 500; margin: 0 0 8px; }
-    .bc-modal-card p { font-size: 13px; color: #625B55; line-height: 1.55; margin: 0 0 18px; }
-    .bc-field-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #625B55; margin-bottom: 6px; font-weight: 600; }
-    .bc-input { width: 100%; background: #F7F6F2; border: 1px solid #D5CEC0; border-radius: 2px; padding: 10px 12px; font-size: 14px; font-family: inherit; color: #1A1918; }
-    .bc-form-stack { display: flex; flex-direction: column; gap: 14px; }
-    .bc-btn-row-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .bc-modal-card {
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 25, 24, 0.15) !important;
+      border-radius: 0.5rem !important;
+      max-width: 32rem;
+      width: 100%;
+      padding: 1.75rem !important;
+      position: relative;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      color: #1A1918 !important;
+    }
+    .bc-modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: transparent !important;
+      border: 0 !important;
+      color: #6E6B65 !important;
+      cursor: pointer;
+      padding: 0.25rem;
+    }
+    .bc-modal-close:hover { color: #1A1918 !important; }
+    .bc-modal-card h3 {
+      margin: 0 0 0.5rem !important;
+      font-size: 1.25rem !important;
+      font-weight: 300 !important;
+      color: #1A1918 !important;
+    }
+    .bc-modal-card p {
+      margin: 0 0 1.25rem !important;
+      font-size: 0.78rem !important;
+      color: #6E6B65 !important;
+      line-height: 1.55 !important;
+      font-weight: 300 !important;
+    }
+    .bc-field-label {
+      display: block !important;
+      font-size: 11px !important;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+      text-transform: uppercase;
+      color: #6E6B65 !important;
+      margin-bottom: 0.35rem !important;
+      font-weight: 500 !important;
+    }
+    .bc-input {
+      width: 100% !important;
+      background-color: #F7F6F2 !important;
+      border: 1px solid rgba(26, 25, 24, 0.16) !important;
+      border-radius: 0.375rem !important;
+      padding: 0.55rem 0.75rem !important;
+      font-size: 0.8rem !important;
+      font-family: inherit !important;
+      color: #1A1918 !important;
+      outline: none;
+    }
+    .bc-input:focus { border-color: #8A3F1B !important; }
+    .bc-form-stack { display: flex !important; flex-direction: column; gap: 1rem; }
+    .bc-btn-row-2 { display: grid !important; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
     .bc-hidden { display: none !important; }
-    .bc-lightbox-box { max-width: 920px; width: 100%; background: #1A1815; position: relative; border-radius: 2px; overflow: hidden; }
-    .bc-lightbox-cap { padding: 12px 18px; color: #F7F6F2; font-size: 13px; display: flex; justify-content: space-between; }
-    .bc-toast { position: fixed; bottom: 24px; right: 24px; z-index: 9999; background: #1A1918; color: #F7F6F2; padding: 12px 16px; border-radius: 2px; font-size: 13px; transform: translateY(120px); opacity: 0; transition: 0.25s; pointer-events: none; }
+
+    .bc-lightbox-box {
+      max-width: 58rem;
+      width: 100%;
+      background-color: #1A1918 !important;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .bc-lightbox-box img {
+      width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      display: block;
+      background-color: #1A1918;
+    }
+    .bc-lightbox-cap {
+      padding: 0.85rem 1.25rem;
+      color: #F7F6F2;
+      font-size: 0.8rem;
+      font-weight: 300;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .bc-toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 9999;
+      background-color: #1A1918 !important;
+      color: #FFFFFF !important;
+      padding: 0.75rem 1rem !important;
+      border-radius: 0.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+      font-size: 0.78rem !important;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      transform: translateY(120px);
+      opacity: 0;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      pointer-events: none;
+    }
     .bc-toast.bc-show { transform: translateY(0); opacity: 1; }
   </style>
 
-
-  <link rel="stylesheet" href="/css/bc-unified.css?v=20261130">
 </head>
 <body class="bc-inner-nav">
 
@@ -1475,7 +1985,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
           <span class="bc-sep">/</span>
           <span class="bc-current">Мастерская</span>
         </div>
-        <span class="bc-status-line">Сувель берёзы · Обжиг огнём · 1/1</span>
+        <span class="bc-badge-soft">Сувель берёзы · Обжиг огнём · 1/1</span>
       </div>
 
       <!-- Заголовок -->
@@ -1546,7 +2056,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
         </div>
 
         <div class="bc-grid-4">
-          <div class="bc-step-block">
+          <div class="bc-card bc-card-hover">
             <div>
               <span class="bc-step-num">ЭТАП 01</span>
               <h3>Выбор сувеля</h3>
@@ -1557,7 +2067,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
             <div class="bc-step-meta">Натуральное сырьё · РБ</div>
           </div>
 
-          <div class="bc-step-block">
+          <div class="bc-card bc-card-hover">
             <div>
               <span class="bc-step-num">ЭТАП 02</span>
               <h3>Варка в солевом растворе</h3>
@@ -1568,7 +2078,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
             <div class="bc-step-meta">8 часов · Без химии</div>
           </div>
 
-          <div class="bc-step-block">
+          <div class="bc-card bc-card-hover">
             <div>
               <span class="bc-step-num">ЭТАП 03</span>
               <h3>Ручная резьба и шлифовка</h3>
@@ -1579,7 +2089,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
             <div class="bc-step-meta">Свыше 50 часов на объект</div>
           </div>
 
-          <div class="bc-step-block">
+          <div class="bc-card bc-card-hover">
             <div>
               <span class="bc-step-num">ЭТАП 04</span>
               <h3>Обжиг огнём и защита</h3>
@@ -2443,6 +2953,22 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
 
   <script>
+    function bcAdjustLayoutToSite() {
+      var hdr = document.querySelector('header');
+      var root = document.getElementById('bc-workshop-root');
+      if (!hdr || !root) return;
+      var pos = window.getComputedStyle(hdr).position;
+      if (pos === 'fixed' || pos === 'absolute') {
+        root.style.setProperty('padding-top', hdr.offsetHeight + 'px', 'important');
+      } else {
+        root.style.setProperty('padding-top', '0px', 'important');
+      }
+    }
+    bcAdjustLayoutToSite();
+    document.addEventListener('DOMContentLoaded', bcAdjustLayoutToSite);
+    window.addEventListener('load', bcAdjustLayoutToSite);
+    window.addEventListener('resize', bcAdjustLayoutToSite);
+
     function bcOpenModal(id) {
       var modal = document.getElementById(id);
       if (modal) {
