@@ -2450,7 +2450,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   html body.page-home main section.bc-visit-band .bc-visit-inner {
     display: grid !important;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) !important;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr) !important;
     align-items: center !important;
     column-gap: clamp(28px, 4vw, 64px) !important;
     row-gap: 32px !important;
@@ -2459,17 +2459,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   html body.page-home main section.bc-visit-band .bc-visit-copy {
     min-width: 0 !important;
-  }
-  html body.page-home main section.bc-visit-band .bc-visit-kicker {
-    display: block !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 500 !important;
-    letter-spacing: 0.1em !important;
-    text-transform: uppercase !important;
-    color: rgba(244, 241, 236, 0.65) !important;
-    -webkit-text-fill-color: rgba(244, 241, 236, 0.65) !important;
-    margin: 0 0 12px !important;
   }
   html body.page-home main section.bc-visit-band .bc-visit-title {
     margin: 0 0 14px !important;
@@ -2483,26 +2472,19 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     flex-wrap: wrap !important;
     align-items: center !important;
     justify-self: start !important;
-    gap: 12px 16px !important;
-    width: 100% !important;
+    width: auto !important;
   }
-  html body.page-home main section.bc-visit-band .bc-visit-link {
-    display: inline-flex !important;
-    align-items: center !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 500 !important;
+  html body.page-home main section.bc-visit-band .bc-visit-btn--outline {
+    flex: 0 0 auto !important;
+    min-width: 210px !important;
+    background: transparent !important;
     color: #F4F1EC !important;
     -webkit-text-fill-color: #F4F1EC !important;
-    text-decoration: none !important;
-    border-bottom: 1px solid rgba(244, 241, 236, 0.45) !important;
-    padding: 4px 0 !important;
-    margin-left: 4px !important;
-    transition: border-color 0.2s ease, opacity 0.2s ease !important;
+    border: 1px solid rgba(244, 241, 236, 0.6) !important;
   }
-  html body.page-home main section.bc-visit-band .bc-visit-link:hover {
-    border-bottom-color: #F4F1EC !important;
-    opacity: 0.85 !important;
+  html body.page-home main section.bc-visit-band .bc-visit-btn--outline:hover {
+    border-color: #F4F1EC !important;
+    background: rgba(244, 241, 236, 0.1) !important;
   }
   html body.page-home main section.bc-visit-band .bc-visit-media {
     display: grid !important;
@@ -2525,6 +2507,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     object-fit: cover !important;
     object-position: center !important;
   }
+  html body.page-home .recog-selected-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin: 0 0 18px !important;
+  }
   @media (max-width: 960px) {
     html body.page-home main section.bc-visit-band .bc-visit-inner {
       grid-template-columns: 1fr !important;
@@ -2541,8 +2529,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     html body.page-home main section.bc-visit-band .bc-visit-actions {
       width: 100% !important;
     }
-    html body.page-home main section.bc-visit-band .bc-visit-btn {
-      flex: 1 1 180px !important;
+    html body.page-home main section.bc-visit-band .bc-visit-btn--outline {
+      width: 100% !important;
+      flex: 1 1 100% !important;
     }
   }
 </style>
@@ -2634,7 +2623,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   <div class="bc-context-inner">
     <div class="bc-context-top">
       <div class="bc-context-kicker">
-        <span>02 / ИЗ НАРОСТА - В СКУЛЬПТУРУ</span>
+        <span>01 · ИЗ НАРОСТА - В СКУЛЬПТУРУ</span>
         <i class="bc-context-dot" aria-hidden="true"></i>
         <span class="bc-context-subkicker">До 6 месяцев работы над одной формой</span>
       </div>
@@ -2713,8 +2702,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         <div class="bc-expo-head g12-span-12">
       <div class="bc-expo-head-left">
         <div class="bc-expo-kicker-row">
-          <span class="bc-expo-kicker">01 / СКУЛЬПТУРНЫЕ ФОРМЫ</span>
-          <span class="bc-expo-pill"><i class="bc-expo-pill-dot" aria-hidden="true"></i>4 объекта готовы к отправке</span>
+          <span class="bc-expo-kicker">02 · СКУЛЬПТУРНЫЕ ФОРМЫ</span>
+          <span class="bc-expo-pill"><i class="bc-expo-pill-dot" aria-hidden="true"></i>1 объект готов к отправке</span>
         </div>
       </div>
       <div class="bc-curr-bar bc-curr-bar--expo">
@@ -2807,8 +2796,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   <div class="g12">
     <div class="recog-v2 g12-span-12">
       <div class="recog-v2-head">
-        <h2 class="recog-section-label">Ближайшие события</h2>
-        <a href="/events/" class="recog-all-link">Все события <span class="lookbook-arrow" aria-hidden="true">→</span></a>
+        <h2 class="recog-section-label">03 · БЛИЖАЙШИЕ СОБЫТИЯ</h2>
       </div>
 
       <div class="recog-upcoming-grid">
@@ -2855,7 +2843,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       </figure>
 
       <div class="recog-selected">
-        <h2 class="recog-section-label">События. Выставки. Истории</h2>
+        <a href="/events/" class="recog-all-link recog-selected-link">Все события <span class="lookbook-arrow" aria-hidden="true">→</span></a>
         <div class="recog-table">
           <a href="/events/tryn-trava/" class="recog-table-row">
             <span class="recog-col-year">2026</span>
@@ -2889,16 +2877,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 <section class="bc-visit-band" id="workshop-visit" aria-labelledby="bc-visit-heading">
   <span id="material" aria-hidden="true"></span>
   <div class="bc-visit-inner">
-    <div class="bc-visit-copy">
-      <span class="bc-visit-kicker">Из нароста — в скульптуру · до 6 месяцев работы над одной формой</span>
-      <h2 id="bc-visit-heading" class="bc-visit-title">Визит в мастерскую</h2>
-      <p class="bc-visit-text">Приглашаем в мастерскую под Минском: увидеть процесс работы с сувелем, посмотреть работы в естественном свете и познакомиться с автором лично.<br>Визит по предварительной записи.</p>
-      <div class="bc-visit-actions">
-        <button type="button" class="bc-visit-btn bc-visit-btn--light" data-form-title="Записаться на визит в мастерскую" data-form-sub="" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться</button>
-        <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="bc-visit-btn bc-visit-btn--outline">Написать в Telegram</a>
-        <a href="/workshop/" class="bc-visit-link">В мастерскую →</a>
-      </div>
-    </div>
     <div class="bc-visit-media">
       <figure class="bc-visit-photo">
         <img src="/images/workshop/process-02.jpg?v=6" alt="Вываривание сувеля в котле на открытом огне, мастерская на улице." loading="lazy" onerror="this.onerror=null;this.src='/images/home/grid-02.jpg'">
@@ -2906,6 +2884,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       <figure class="bc-visit-photo">
         <img src="/images/workshop/process-03.jpg?v=6" alt="Ручная обработка сувеля инструментом, крупный план рук мастера." loading="lazy" onerror="this.onerror=null;this.src='/images/home/grid-03.jpg'">
       </figure>
+    </div>
+    <div class="bc-visit-copy">
+      <h2 id="bc-visit-heading" class="bc-visit-title">Визит в мастерскую</h2>
+      <p class="bc-visit-text">Приглашаем в мастерскую под Минском: увидеть процесс работы с сувелем, посмотреть работы в естественном свете и познакомиться с автором лично.<br>Визит по предварительной записи.</p>
+      <div class="bc-visit-actions">
+        <button type="button" class="bc-visit-btn bc-visit-btn--outline" data-form-title="Записаться на визит в мастерскую" data-form-sub="" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться</button>
+      </div>
     </div>
   </div>
 </section>
