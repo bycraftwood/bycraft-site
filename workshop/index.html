@@ -1442,36 +1442,13 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       width: 100%;
       background: #1A1815;
       color: #F7F6F2;
-      padding: 64px 0 72px;
+      padding: 64px 0 68px;
     }
     @media (max-width: 899px) {
       #bc-workshop-v2 .ws-dark-triptych-band {
-        padding: 40px 0 48px;
+        padding: 40px 0 44px;
       }
     }
-    #bc-workshop-v2 .ws-band-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px 24px;
-      margin-bottom: 28px;
-    }
-    #bc-workshop-v2 .ws-band-kicker {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: rgba(247, 246, 242, 0.62);
-    }
-    #bc-workshop-v2 .ws-band-link {
-      font-size: 13px;
-      font-weight: 500;
-      color: #F7F6F2 !important;
-      border-bottom: 1px solid rgba(247, 246, 242, 0.45);
-      padding-bottom: 2px;
-    }
-    #bc-workshop-v2 .ws-band-link:hover { border-color: #F7F6F2; }
 
     #bc-workshop-v2 .ws-triptych {
       display: grid;
@@ -1485,18 +1462,25 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       }
     }
     #bc-workshop-v2 .ws-step-photo {
+      position: relative;
       width: 100%;
       aspect-ratio: 4 / 5;
       background: #241C18;
       overflow: hidden;
       margin-bottom: 14px;
     }
-    #bc-workshop-v2 .ws-step-photo img {
+    #bc-workshop-v2 .ws-step-photo picture {
       display: block;
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center;
+    }
+    #bc-workshop-v2 .ws-step-photo img {
+      display: block !important;
+      width: 100% !important;
+      height: 100% !important;
+      aspect-ratio: 4 / 5 !important;
+      object-fit: cover !important;
+      object-position: center !important;
     }
     #bc-workshop-v2 .ws-step-title {
       font-size: 12px;
@@ -1513,7 +1497,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       max-width: 34ch;
     }
 
-    /* 3. Ниже: журнальный разворот из 3 колонок (Видео 9:16 + Портрет 4:5 + Цитата) */
+    /* 3. Второй блок: Видео (без полос) + Цитата (2 колонки: 5 + 7) */
     #bc-workshop-v2 .ws-section {
       padding: 72px 0;
       border-bottom: 1px solid #E5E2DC;
@@ -1525,53 +1509,45 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       #bc-workshop-v2 .ws-section { padding: 48px 0; }
     }
 
-    #bc-workshop-v2 .ws-monograph-grid {
+    #bc-workshop-v2 .ws-video-spread {
       display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 32px 36px;
-      align-items: start;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 32px 64px;
+      align-items: center;
     }
-    #bc-workshop-v2 .ws-col-video { grid-column: span 4; }
-    #bc-workshop-v2 .ws-col-portrait { grid-column: span 4; margin-top: 44px; }
-    #bc-workshop-v2 .ws-col-story { grid-column: span 4; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding-top: 8px; }
-
-    @media (max-width: 1024px) {
-      #bc-workshop-v2 .ws-monograph-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      #bc-workshop-v2 .ws-col-video { grid-column: span 1; }
-      #bc-workshop-v2 .ws-col-portrait { grid-column: span 1; margin-top: 0; }
-      #bc-workshop-v2 .ws-col-story { grid-column: span 2; }
-    }
-    @media (max-width: 720px) {
-      #bc-workshop-v2 .ws-monograph-grid {
+    @media (max-width: 899px) {
+      #bc-workshop-v2 .ws-video-spread {
         grid-template-columns: 1fr;
         gap: 28px;
       }
-      #bc-workshop-v2 .ws-col-video,
-      #bc-workshop-v2 .ws-col-portrait,
-      #bc-workshop-v2 .ws-col-story {
-        grid-column: span 1;
-        margin-top: 0;
-      }
     }
 
-    /* Видео 9:16 ровно в ширину своей колонки, без чёрных полос */
+    /* Кадр 4:5 + абсолютное заполнение cover: убирает чёрные полосы сверху и снизу */
     #bc-workshop-v2 .ws-reel-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 9 / 16;
-      background: #1A1815;
-      overflow: hidden;
+      position: relative !important;
+      width: 100% !important;
+      max-width: 440px !important;
+      aspect-ratio: 4 / 5 !important;
+      background: #1A1815 !important;
+      overflow: hidden !important;
+    }
+    @media (max-width: 899px) {
+      #bc-workshop-v2 .ws-reel-frame {
+        max-width: 100% !important;
+      }
     }
     #bc-workshop-v2 .ws-reel-frame video,
     #bc-workshop-v2 .ws-reel-frame iframe {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      border: 0;
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-width: none !important;
+      max-height: none !important;
+      object-fit: cover !important;
+      object-position: center center !important;
+      display: block !important;
+      border: 0 !important;
       cursor: pointer;
     }
     #bc-workshop-v2 .ws-reel-ui {
@@ -1604,41 +1580,29 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       background: #1A1918;
       border-color: #F7F6F2;
     }
-    #bc-workshop-v2 .ws-media-cap {
-      padding-top: 10px;
-      font-size: 12px;
-      color: #625B55;
-    }
 
-    #bc-workshop-v2 .ws-author-photo {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      background: #EAE5DB;
-      overflow: hidden;
+    #bc-workshop-v2 .ws-col-story {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 22px;
     }
-    #bc-workshop-v2 .ws-author-photo img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-    }
-
     #bc-workshop-v2 .ws-quote {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-weight: 400;
       font-style: italic;
-      font-size: clamp(24px, 2.2vw, 32px);
-      line-height: 1.28;
+      font-size: clamp(26px, 2.8vw, 38px);
+      line-height: 1.25;
       color: #1A1918;
-      margin: 8px 0 18px;
+      max-width: 28ch;
     }
     #bc-workshop-v2 .ws-author-meta {
-      font-size: 13px;
+      font-size: 14px;
       line-height: 1.65;
       color: #625B55;
-      padding-top: 16px;
+      padding-top: 18px;
       border-top: 1px solid #E5E2DC;
+      max-width: 52ch;
     }
     #bc-workshop-v2 .ws-link-quiet {
       display: inline-block;
@@ -1749,15 +1713,10 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     <!-- 2. Тёмный блок: 3 фото процесса на всю ширину -->
     <section class="ws-dark-triptych-band" aria-label="Этапы создания скульптуры">
       <div class="ws-container">
-        <div class="ws-band-head">
-          <span class="ws-band-kicker">01 · Процесс в мастерской</span>
-          <a href="/works/" class="ws-band-link">Работы в наличии →</a>
-        </div>
-
         <div class="ws-triptych">
           <article>
             <div class="ws-step-photo">
-              <img src="/images/workshop/process-01.jpg" alt="Природный берёзовый сувель до обработки" loading="lazy">
+              <picture><source srcset="/images/workshop/process-01.webp?v=7" type="image/webp"><img src="/images/workshop/process-01.jpg?v=7" alt="Природный берёзовый сувель до обработки" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-01.jpg?v=3'"></picture>
             </div>
             <h2 class="ws-step-title">01 · Отбор материала</h2>
             <p class="ws-step-desc">Поиск редкого нароста с плотным мраморным переплетением волокон.</p>
@@ -1765,7 +1724,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
           <article>
             <div class="ws-step-photo">
-              <img src="/images/workshop/process-02.jpg" alt="Вываривание сувеля в солевом растворе" loading="lazy">
+              <picture><source srcset="/images/workshop/process-02.webp?v=7" type="image/webp"><img src="/images/workshop/process-02.jpg?v=7" alt="Вываривание сувеля в солевом растворе" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-02.jpg?v=3'"></picture>
             </div>
             <h2 class="ws-step-title">02 · Вываривание</h2>
             <p class="ws-step-desc">8 часов в солевом растворе и месяцы сушки для каменной стабильности формы.</p>
@@ -1773,7 +1732,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
           <article>
             <div class="ws-step-photo">
-              <img src="/images/workshop/process-03.jpg" alt="Ручная резьба, шлифовка и обжиг огнём" loading="lazy">
+              <picture><source srcset="/images/workshop/process-03.webp?v=7" type="image/webp"><img src="/images/workshop/process-03.jpg?v=7" alt="Ручная резьба, шлифовка и обжиг огнём" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-03.jpg?v=3'"></picture>
             </div>
             <h2 class="ws-step-title">03 · Резьба и обжиг</h2>
             <p class="ws-step-desc">Восемь этапов шлифовки и финальный обжиг огнём без грамма краски.</p>
@@ -1782,12 +1741,12 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       </div>
     </section>
 
-    <!-- 3. Журнальный разворот ниже: Видео 9:16 + Портрет 4:5 + Цитата -->
+    <!-- 3. Второй блок: Видео без полос + Цитата -->
     <section class="ws-section">
       <div class="ws-container">
-        <div class="ws-monograph-grid">
+        <div class="ws-video-spread">
 
-          <div class="ws-col-video">
+          <div>
             <div class="ws-reel-frame" id="wsReelFrame">
   <video id="wsHeroVideo" autoplay muted loop playsinline preload="metadata">
     <source src="/images/workshop/process-video.mp4#t=0.05" type="video/mp4">
@@ -1797,26 +1756,15 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     <button type="button" class="ws-reel-btn" id="wsPlayBtn" aria-label="Пауза или воспроизведение">Пауза</button>
   </div>
 </div>
-            <p class="ws-media-cap">02 · Живой процесс в мастерской под Минском</p>
-          </div>
-
-          <div class="ws-col-portrait">
-            <div class="ws-author-photo">
-              <img src="/images/hero/hero-valentin.jpg" alt="Валентин Атрош — скульптор, основатель мастерской BYCRAFT" loading="lazy">
-            </div>
-            <p class="ws-media-cap">Валентин Атрош · основатель BYCRAFT</p>
           </div>
 
           <div class="ws-col-story">
-            <div>
-              <span class="ws-kicker">03 · Скульптор</span>
-              <blockquote class="ws-quote">
-                «Я узнаю в природной форме то, чего там буквально нет. Работаю так, как чувствует сердце — в диалоге с живым деревом»
-              </blockquote>
-              <p class="ws-author-meta">
-                Член Белорусского союза мастеров (с 2022) и Евразийского Художественного Союза (с 2026). Работы живут в частных коллекциях 24 стран мира.
-              </p>
-            </div>
+            <blockquote class="ws-quote">
+              «Я узнаю в природной форме то, чего там буквально нет. Работаю так, как чувствует сердце — в диалоге с живым деревом»
+            </blockquote>
+            <p class="ws-author-meta">
+              Валентин Атрош — член Белорусского союза мастеров (с 2022) и Евразийского Художественного Союза (с 2026). Работы живут в частных коллекциях 24 стран мира.
+            </p>
             <div>
               <a href="/curators/" class="ws-link-quiet">Выставочное досье и CV →</a>
             </div>
@@ -1831,7 +1779,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       <div class="ws-container">
         <div class="ws-visit">
           <div>
-            <span class="ws-kicker">04 · Личный визит</span>
             <h2 class="ws-visit-title">Посмотреть работы вживую</h2>
             <p class="ws-visit-text">20 км от Минска (с/т Рябиновка). Осмотр скульптур при дневном свете и встреча с автором по предварительной записи.</p>
           </div>
@@ -1848,18 +1795,9 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   <script>
     (function() {
       var v = document.getElementById('wsHeroVideo');
-      var frame = document.getElementById('wsReelFrame');
       var muteBtn = document.getElementById('wsMuteBtn');
       var playBtn = document.getElementById('wsPlayBtn');
-      if (!v || !frame) return;
-
-      function syncRatio() {
-        if (v.videoWidth > 0 && v.videoHeight > 0) {
-          frame.style.aspectRatio = v.videoWidth + ' / ' + v.videoHeight;
-        }
-      }
-      v.addEventListener('loadedmetadata', syncRatio);
-      if (v.readyState >= 1) syncRatio();
+      if (!v) return;
 
       function togglePlay() {
         if (v.paused) {
