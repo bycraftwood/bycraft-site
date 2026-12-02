@@ -2441,6 +2441,111 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: center !important;
   }
 </style>
+<style id="bc-visit-merged-style">
+  html body.page-home main section.bc-visit-band {
+    padding: 88px 80px !important;
+    background: #1A1815 !important;
+    background-color: #1A1815 !important;
+    color: #F4F1EC !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-inner {
+    display: grid !important;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) !important;
+    align-items: center !important;
+    column-gap: clamp(28px, 4vw, 64px) !important;
+    row-gap: 32px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-copy {
+    min-width: 0 !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-kicker {
+    display: block !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    color: rgba(244, 241, 236, 0.65) !important;
+    -webkit-text-fill-color: rgba(244, 241, 236, 0.65) !important;
+    margin: 0 0 12px !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-title {
+    margin: 0 0 14px !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-text {
+    max-width: 44ch !important;
+    margin: 0 0 28px !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-self: start !important;
+    gap: 12px 16px !important;
+    width: 100% !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #F4F1EC !important;
+    -webkit-text-fill-color: #F4F1EC !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid rgba(244, 241, 236, 0.45) !important;
+    padding: 4px 0 !important;
+    margin-left: 4px !important;
+    transition: border-color 0.2s ease, opacity 0.2s ease !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-link:hover {
+    border-bottom-color: #F4F1EC !important;
+    opacity: 0.85 !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-media {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+    width: 100% !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-photo {
+    margin: 0 !important;
+    width: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    overflow: hidden !important;
+    background: #241C18 !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+  @media (max-width: 960px) {
+    html body.page-home main section.bc-visit-band .bc-visit-inner {
+      grid-template-columns: 1fr !important;
+      row-gap: 28px !important;
+    }
+  }
+  @media (max-width: 899px) {
+    html body.page-home main section.bc-visit-band {
+      padding: 56px 22px !important;
+    }
+    html body.page-home main section.bc-visit-band .bc-visit-media {
+      gap: 10px !important;
+    }
+    html body.page-home main section.bc-visit-band .bc-visit-actions {
+      width: 100% !important;
+    }
+    html body.page-home main section.bc-visit-band .bc-visit-btn {
+      flex: 1 1 180px !important;
+    }
+  }
+</style>
 </head>
 <body class="page-home page-cube">
 <!-- BYCRAFT:BODY:START -->
@@ -2697,47 +2802,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     </div>
 </div>
 </section>
-<section class="cube-craft" id="material">
-  <div class="g12">
 
-    <div class="craft-atelier g12-span-12">
-      <div class="craft-atelier-left">
-        <h2 class="craft-atelier-title">Из нароста — в скульптуру</h2>
-        <p class="craft-atelier-sub">до 6 месяцев работы над одной формой</p>
-      </div>
-      <div class="craft-atelier-actions">
-        <a href="/workshop/" class="craft-atelier-link">В мастерскую →</a>
-      </div>
-    </div>
-
-    <div class="craft-triptych g12-span-12">
-      <article class="craft-step">
-        <div class="craft-photo">
-          <img src="/images/workshop/process-01.jpg?v=6" alt="Берёзовый сувель на стволе дерева в лесу, общий план." loading="lazy"
-               onerror="this.onerror=null;this.src='/images/home/grid-01.jpg?v=3'">
-        </div>
-        <h3 class="craft-step-num">01 · МАТЕРИАЛ</h3>
-        <p class="craft-step-text">Сувель — редкий нарост с мраморным переплетением волокон. Найти выразительный экземпляр непросто: поиски могут занимать несколько месяцев и сотни километров.</p>
-      </article>
-      <article class="craft-step">
-        <div class="craft-photo">
-          <img src="/images/workshop/process-02.jpg?v=6" alt="Вываривание сувеля в котле на открытом огне, мастерская на улице." loading="lazy"
-               onerror="this.onerror=null;this.src='/images/home/grid-02.jpg'">
-        </div>
-        <h3 class="craft-step-num">02 · ВЫВАРИВАНИЕ</h3>
-        <p class="craft-step-text">Древесину вываривают в насыщенном солевом растворе не менее 8 часов и сушат месяцами: так скульптура обретает каменную плотность и сохраняет форму.</p>
-      </article>
-      <article class="craft-step">
-        <div class="craft-photo">
-          <img src="/images/workshop/process-03.jpg?v=6" alt="Ручная обработка сувеля инструментом, крупный план рук мастера." loading="lazy"
-               onerror="this.onerror=null;this.src='/images/home/grid-03.jpg'">
-        </div>
-        <h3 class="craft-step-num">03 · РУЧНАЯ ОБРАБОТКА</h3>
-        <p class="craft-step-text">От грубой коры до идеально гладкой поверхности: молоток, бензопила, болгарка, 8 этапов шлифовки. Финал, обжиг огнём, проявляет рисунок и глубину дерева.</p>
-      </article>
-    </div>
-  </div>
-</section>
 <section class="cube-recog" id="recognition">
   <div class="g12">
     <div class="recog-v2 g12-span-12">
@@ -2822,17 +2887,25 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 </section>
 
 <section class="bc-visit-band" id="workshop-visit" aria-labelledby="bc-visit-heading">
+  <span id="material" aria-hidden="true"></span>
   <div class="bc-visit-inner">
     <div class="bc-visit-copy">
+      <span class="bc-visit-kicker">Из нароста — в скульптуру · до 6 месяцев работы над одной формой</span>
       <h2 id="bc-visit-heading" class="bc-visit-title">Визит в мастерскую</h2>
-      <p class="bc-visit-text">Приглашаем в мастерскую под Минском: посмотреть работы и познакомиться с автором лично.<br>Визит по предварительной записи.</p>
+      <p class="bc-visit-text">Приглашаем в мастерскую под Минском: увидеть процесс работы с сувелем, посмотреть работы в естественном свете и познакомиться с автором лично.<br>Визит по предварительной записи.</p>
+      <div class="bc-visit-actions">
+        <button type="button" class="bc-visit-btn bc-visit-btn--light" data-form-title="Записаться на визит в мастерскую" data-form-sub="" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться</button>
+        <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="bc-visit-btn bc-visit-btn--outline">Написать в Telegram</a>
+        <a href="/workshop/" class="bc-visit-link">В мастерскую →</a>
+      </div>
     </div>
-    <div class="bc-visit-actions">
-      <button type="button" class="bc-visit-btn bc-visit-btn--light"
-        data-form-title="Записаться на визит в мастерскую"
-        data-form-sub=""
-        onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться</button>
-      <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="bc-visit-btn bc-visit-btn--outline">Написать в Telegram</a>
+    <div class="bc-visit-media">
+      <figure class="bc-visit-photo">
+        <img src="/images/workshop/process-02.jpg?v=6" alt="Вываривание сувеля в котле на открытом огне, мастерская на улице." loading="lazy" onerror="this.onerror=null;this.src='/images/home/grid-02.jpg'">
+      </figure>
+      <figure class="bc-visit-photo">
+        <img src="/images/workshop/process-03.jpg?v=6" alt="Ручная обработка сувеля инструментом, крупный план рук мастера." loading="lazy" onerror="this.onerror=null;this.src='/images/home/grid-03.jpg'">
+      </figure>
     </div>
   </div>
 </section>
