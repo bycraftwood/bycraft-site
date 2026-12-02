@@ -2180,7 +2180,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
                 <svg class="bc-svg-20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
               </div>
               <span class="bc-card-kicker">Онлайн-витрина</span>
-              <h3>Онлайн-витрина и email</h3>
               <div class="bc-card-text" style="display:flex;flex-direction:column;gap:0.45rem;">
                 <div><strong>t.me/bycraft</strong> — актуальные работы в наличии, цены и видеообзоры</div>
                 <div><strong>info@bycraft.by</strong> — заказы, индивидуальные проекты, запросы кураторов (CV и PDF)</div>
@@ -2208,7 +2207,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
           <div>
             <h2>Мастерская под Минском</h2>
           </div>
-          <span class="bc-sec-meta">Минский р-н · 20 км от Минска</span>
         </div>
 
         <div class="bc-grid-12">
@@ -2281,45 +2279,15 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
               Укажите тему вопроса и контакт — обращение сразу подготовится для отправки в WhatsApp или на почту info@bycraft.by (и скопируется в буфер обмена).
             </p>
 
-            <div class="bc-check-list">
-              <div class="bc-check-item">
-                <svg class="bc-svg-16" style="color:#8A3F1B;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span>Каждая скульптура маркируется индивидуальным номером, клеймом и подписью мастера</span>
-              </div>
-              <div class="bc-check-item">
-                <svg class="bc-svg-16" style="color:#8A3F1B;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span>Индивидуальный расчёт стоимости и сроков доставки в любую страну мира</span>
-              </div>
-              <div class="bc-check-item">
-                <svg class="bc-svg-16" style="color:#8A3F1B;margin-top:2px;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span>Для выставок и кураторов: Artist Statement, CV и портфолио по запросу</span>
-              </div>
-            </div>
+            
           </div>
 
           <div class="bc-col-7 bc-form-box">
             <form id="bcMainInquiryForm" onsubmit="bcHandleInquirySubmit(event)" class="bc-form-stack">
 
               <div>
-                <label class="bc-field-label">Тема обращения</label>
-                <div class="bc-grid-2">
-                  <label class="bc-radio-pill">
-                    <input type="radio" name="bcInquiryTopic" value="Приобретение работы из наличия" checked>
-                    <span>Приобретение работы из наличия</span>
-                  </label>
-                  <label class="bc-radio-pill">
-                    <input type="radio" name="bcInquiryTopic" value="Индивидуальный заказ скульптуры">
-                    <span>Индивидуальный заказ формы</span>
-                  </label>
-                  <label class="bc-radio-pill">
-                    <input type="radio" name="bcInquiryTopic" value="Визит в мастерскую под Минском">
-                    <span>Визит в мастерскую</span>
-                  </label>
-                  <label class="bc-radio-pill">
-                    <input type="radio" name="bcInquiryTopic" value="Дизайнерам интерьеров / Кураторам">
-                    <span>Дизайнерам / Кураторам</span>
-                  </label>
-                </div>
+                <label class="bc-field-label" for="bcInqTopic">Тема обращения</label>
+                <input id="bcInqTopic" type="text" placeholder="Например: покупка скульптуры, визит в мастерскую или заказ" class="bc-input">
               </div>
 
               <div class="bc-grid-2">
@@ -2383,7 +2351,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
         <div class="bc-grid-3">
           <div class="bc-card">
             <div>
-              <span class="bc-card-kicker bc-accent">Шаг 01 · Выбор и бронь</span>
               <h3>Минск и Беларусь</h3>
               <p class="bc-card-text">
                 Актуальные работы, размеры и цены публикуются в нашем Telegram-канале. В Минске возможен личный осмотр в мастерской и передача из рук в руки либо курьерская доставка.
@@ -2397,7 +2364,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
           <div class="bc-card">
             <div>
-              <span class="bc-card-kicker bc-accent">Шаг 02 · Россия</span>
               <h3>Москва, Санкт-Петербург и РФ</h3>
               <p class="bc-card-text">
                 Бережная курьерская доставка «до двери» с надёжной защитной упаковкой. Для связи из России действует прямой российский номер и мессенджеры.
@@ -2411,7 +2377,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
           <div class="bc-card">
             <div>
-              <span class="bc-card-kicker bc-accent">Шаг 03 · Весь мир</span>
               <h3>ЕС, США, Канада, Азия и Океания</h3>
               <p class="bc-card-text">
                 Работы BYCRAFT находятся в частных коллекциях США, Канады, Европы, Японии, Китая, Ближнего Востока, Австралии и Новой Зеландии. Оплата и доставка — по индивидуальному запросу.
@@ -3298,8 +3263,8 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 
     function bcHandleInquirySubmit(e) {
       e.preventDefault();
-      var topicEl = document.querySelector('input[name="bcInquiryTopic"]:checked');
-      var topic = topicEl ? topicEl.value : 'Запрос BYCRAFT';
+      var topicEl = document.getElementById('bcInqTopic');
+      var topic = (topicEl ? topicEl.value.trim() : '') || 'Запрос BYCRAFT';
       var name = document.getElementById('bcInqName').value.trim();
       var contact = document.getElementById('bcInqContact').value.trim();
       var loc = document.getElementById('bcInqLocation').value.trim();
