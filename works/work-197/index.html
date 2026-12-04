@@ -2233,6 +2233,106 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     }
   }
 </style>
+  <style id="bc-accent-system-style">
+  /* 1. Убираем терракотовые подчёркивания под H1 на Дизайнерам и H2 на Кураторам */
+  html body h1.page-h1,
+  html body h1.section-title,
+  html body h2.curators-section-title {
+    background-image: none !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* 2. Главная: карточка №200 в hero (точка + В наличии — #B6452C, цена — #1A1918) */
+  html body.page-home .bc-hero__sig .bc-hero__sig-dot {
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+  }
+  html body.page-home .bc-hero__sig .bc-hero__sig-price {
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+  }
+
+  /* 3. Главная: в «03 · БЛИЖАЙШИЕ СОБЫТИЯ» первая дата терракотовая, вторая чёрная */
+  html body.page-home .cube-recog .recog-upcoming-card:first-child .recog-upcoming-date {
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+  }
+  html body.page-home .cube-recog .recog-upcoming-card:not(:first-child) .recog-upcoming-date {
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+  }
+
+  /* 4. События: даты в архивных и прошедших карточках серые #625B55, терракота только у ближайших */
+  html body.bc-inner-nav main .ev-v2-card[data-cat="archive"] .ev-v2-card-date,
+  html body.bc-inner-nav main .ev-v2-card[data-cat="archive"] .ev-v2-card-date > span,
+  html body.bc-inner-nav main .ev-v2-card[data-cat="significant"] .ev-v2-card-date,
+  html body.bc-inner-nav main .ev-v2-card[data-cat="significant"] .ev-v2-card-date > span {
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+  }
+  html body.bc-inner-nav main .ev-v2-card[data-cat="upcoming"] .ev-v2-card-date,
+  html body.bc-inner-nav main .ev-v2-card[data-cat="upcoming"] .ev-v2-card-date > span:first-child,
+  html body.bc-inner-nav main .ev-v2-feat-date {
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+  }
+
+  /* 5. Единая терракотовая кнопка «Записаться» (События, Главная, Мастерская), без градиентов */
+  html body.page-home main section.bc-visit-band .bc-visit-btn,
+  html body.bc-inner-nav main .ev-v2-studio button.ev-v2-studio-cta,
+  html body main#bc-workshop-v2 .ws-visit .ws-btn-outline {
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+    background-image: none !important;
+    border: 1px solid #B6452C !important;
+    color: #F7F6F2 !important;
+    -webkit-text-fill-color: #F7F6F2 !important;
+  }
+  html body.page-home main section.bc-visit-band .bc-visit-btn:hover,
+  html body.bc-inner-nav main .ev-v2-studio button.ev-v2-studio-cta:hover,
+  html body main#bc-workshop-v2 .ws-visit .ws-btn-outline:hover {
+    background: #B6452C !important;
+    opacity: 0.9 !important;
+  }
+  /* События, тёмный блок: цифры 01/02/03 серые вместо терракоты */
+  html body.bc-inner-nav main .ev-v2-studio .ev-v2-studio-num {
+    color: rgba(247, 246, 242, 0.58) !important;
+    -webkit-text-fill-color: rgba(247, 246, 242, 0.58) !important;
+  }
+
+  /* 6. Контакты: кнопка «Запросить видеообзор или подбор» — светлая с обводкой без градиента; кикеры серые */
+  html body main#bc-contacts-v2 .ct-dark-box .ct-btn-light-outline {
+    background: #F7F6F2 !important;
+    background-color: #F7F6F2 !important;
+    background-image: none !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    border: 1px solid #1A1918 !important;
+  }
+  html body main#bc-contacts-v2 .ct-dark-box .ct-btn-light-outline:hover {
+    background: #EFECE6 !important;
+  }
+  html body main#bc-contacts-v2 .ct-kicker,
+  html body main#bc-contacts-v2 .ct-label {
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+    font-family: 'Manrope', sans-serif !important;
+  }
+
+  /* 7. Карточки работ: у проданных пустой кружок ○, у «В наличии» — сплошная красная точка #B6452C */
+  html body .pd-other-dot.pd-other-dot--sold,
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-dot.pd-other-dot--sold,
+  html body .pd-v2-status-dot.pd-v2-status-dot--sold {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 1.5px solid #625B55 !important;
+    box-sizing: border-box !important;
+  }
+  html body .pd-v2-status-dot.pd-v2-status-dot--sold {
+    border-color: rgba(247, 246, 242, 0.75) !important;
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav">
@@ -2288,7 +2388,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
 
     <div class="pd-v2-info">
       <div>
-        <div class="pd-v2-status-row"><span class="pd-v2-status-pill" style="background:#1A1918;color:#F7F6F2;border-color:#1A1918;"><span class="pd-v2-status-dot" style="background:#F7F6F2;" aria-hidden="true"></span>Продана · В частной коллекции</span></div>
+        <div class="pd-v2-status-row"><span class="pd-v2-status-pill" style="background:#1A1918;color:#F7F6F2;border-color:#1A1918;"><span class="pd-v2-status-dot pd-v2-status-dot--sold" aria-hidden="true"></span>Продана · В частной коллекции</span></div>
         <h1 class="pd-v2-title">Скульптурный арт-объект №&nbsp;197</h1>
         <p class="pd-v2-subtitle">Единственный экземпляр</p>
       </div>
@@ -2361,11 +2461,11 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
         </a>
         <a class="pd-other-card" href="/works/work-192/">
           <div class="pd-other-img"><picture><source srcset="/images/works/work-192.webp?v=2" type="image/webp"><img src="/images/works/work-192.jpg?v=2" alt="№ 192" loading="lazy"></picture></div>
-          <div class="pd-other-meta"><span>№&nbsp;192</span><span class="pd-other-status" style="color:#625B55;"><span class="pd-other-dot" style="background:#625B55;" aria-hidden="true"></span>ПРОДАНА</span></div>
+          <div class="pd-other-meta"><span>№&nbsp;192</span><span class="pd-other-status" style="color:#625B55;"><span class="pd-other-dot pd-other-dot--sold" aria-hidden="true"></span>ПРОДАНА</span></div>
         </a>
         <a class="pd-other-card" href="/works/work-188/">
           <div class="pd-other-img"><picture><source srcset="/images/works/work-188.webp" type="image/webp"><img src="/images/works/work-188.jpg" alt="№ 188" loading="lazy"></picture></div>
-          <div class="pd-other-meta"><span>№&nbsp;188</span><span class="pd-other-status" style="color:#625B55;"><span class="pd-other-dot" style="background:#625B55;" aria-hidden="true"></span>ПРОДАНА</span></div>
+          <div class="pd-other-meta"><span>№&nbsp;188</span><span class="pd-other-status" style="color:#625B55;"><span class="pd-other-dot pd-other-dot--sold" aria-hidden="true"></span>ПРОДАНА</span></div>
         </a>
     </div>
   </section>
