@@ -1673,9 +1673,8 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     }
     #bc-workshop-v2 .ws-btn-outline:hover { background: #1A1918; color: #F7F6F2 !important; }
   </style>
-
   <style id="bc-h1-unified-style">
-  /* Единая система H1: Cormorant Garamond 500, обычный регистр, 48px / 1.1 (Hero Главной и Мастерской — 64px) */
+  /* Единая система H1 на всём сайте: Cormorant Garamond 500, обычный регистр, 48px / 1.1 */
   html body main h1,
   html body h1.bw-v2-title,
   html body h1.pd-v2-title,
@@ -1685,7 +1684,9 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   html body h1.curators-page-h1,
   html body h1.ct-page-h1,
   html body h1.page-h1,
-  html body .policy-page h1 {
+  html body .policy-page h1,
+  html body.page-home .bc-hero h1.bc-hero__title,
+  html body main#bc-workshop-v2 h1.ws-title {
     font-family: 'Cormorant Garamond', Georgia, serif !important;
     font-weight: 500 !important;
     font-size: 48px !important;
@@ -1702,17 +1703,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     margin: 0 0 14px 0 !important;
   }
 
-  html body.page-home .bc-hero h1.bc-hero__title,
-  html body main#bc-workshop-v2 h1.ws-title {
-    font-family: 'Cormorant Garamond', Georgia, serif !important;
-    font-weight: 500 !important;
-    font-size: 64px !important;
-    line-height: 1.06 !important;
-    text-transform: none !important;
-    letter-spacing: -0.015em !important;
-    color: #1A1918 !important;
-  }
-
   @media (max-width: 899px) {
     html body main h1,
     html body h1.bw-v2-title,
@@ -1723,14 +1713,11 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     html body h1.curators-page-h1,
     html body h1.ct-page-h1,
     html body h1.page-h1,
-    html body .policy-page h1 {
-      font-size: clamp(32px, 7.5vw, 44px) !important;
-      line-height: 1.1 !important;
-    }
+    html body .policy-page h1,
     html body.page-home .bc-hero h1.bc-hero__title,
     html body main#bc-workshop-v2 h1.ws-title {
-      font-size: clamp(38px, 9vw, 52px) !important;
-      line-height: 1.05 !important;
+      font-size: clamp(32px, 7.5vw, 44px) !important;
+      line-height: 1.1 !important;
     }
   }
 </style>
