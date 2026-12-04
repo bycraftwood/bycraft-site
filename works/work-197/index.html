@@ -2408,7 +2408,64 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   }
 </style>
   <style id="bc-header-v2-style">
-  /* 1. Логотип BYCRAFT: Cormorant Garamond 600, 26px (моб 22px), 0.14em, #1A1918 */
+  /* === ШАПКА V2: ЦЕНТРОВАНИЕ МЕНЮ, СКРОЛЛ, СОСТОЯНИЯ, EN/RU, TELEGRAM === */
+  html body header.bc-nav,
+  html body.page-home header.bc-nav,
+  html body.bc-inner-nav header.bc-nav {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding-left: 80px !important;
+    padding-right: 80px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border-bottom: 1px solid transparent !important;
+    box-shadow: none !important;
+    transform: translateY(0) !important;
+    transition: transform 250ms ease, background-color 250ms ease, backdrop-filter 250ms ease, -webkit-backdrop-filter 250ms ease, border-color 250ms ease !important;
+    box-sizing: border-box !important;
+    z-index: 999 !important;
+  }
+
+  /* Перебиваем старый класс is-scrolled, оставляя прозрачность до 80px */
+  html body header.bc-nav.is-scrolled,
+  html body.page-home header.bc-nav.is-scrolled,
+  html body.bc-inner-nav header.bc-nav.is-scrolled {
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border-bottom: 1px solid transparent !important;
+    box-shadow: none !important;
+  }
+
+  /* После 80px прокрутки */
+  html body header.bc-nav.bc-nav--scrolled,
+  html body.page-home header.bc-nav.bc-nav--scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-nav--scrolled {
+    background: rgba(247, 246, 242, 0.9) !important;
+    background-color: rgba(247, 246, 242, 0.9) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(26, 25, 24, 0.08) !important;
+    box-shadow: none !important;
+  }
+
+  /* Прячем при прокрутке вниз (если мобильное меню закрыто) */
+  html body header.bc-nav.bc-nav--hidden:not(.is-open) {
+    transform: translateY(-100%) !important;
+  }
+
+  /* Логотип BYCRAFT */
   html body header.bc-nav .bc-nav__brand,
   html body.page-home header.bc-nav .bc-nav__brand,
   html body.bc-inner-nav header.bc-nav .bc-nav__brand {
@@ -2420,91 +2477,225 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     color: #1A1918 !important;
     -webkit-text-fill-color: #1A1918 !important;
     text-transform: uppercase !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    flex-shrink: 0 !important;
   }
 
-  /* Компактные интервалы, чтобы меню + EN/RU + Telegram-канал помещались в одну строку */
-  html body header.bc-nav .bc-nav__menu {
-    gap: clamp(18px, 2.5vw, 40px) !important;
-  }
-  html body header.bc-nav .bc-nav__menu ul {
-    gap: clamp(16px, 2.2vw, 36px) !important;
+  /* 1. Меню строго по центру сетки (десктоп >= 900px) */
+  @media (min-width: 900px) {
+    html body header.bc-nav .bc-nav__menu,
+    html body.page-home header.bc-nav .bc-nav__menu,
+    html body.bc-inner-nav header.bc-nav .bc-nav__menu {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: flex-end !important;
+      gap: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    html body header.bc-nav .bc-nav__menu ul,
+    html body.page-home header.bc-nav .bc-nav__menu ul,
+    html body.bc-inner-nav header.bc-nav .bc-nav__menu ul {
+      position: absolute !important;
+      left: 50% !important;
+      top: 50% !important;
+      transform: translate(-50%, -50%) !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: clamp(20px, 2.5vw, 40px) !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      list-style: none !important;
+      white-space: nowrap !important;
+    }
   }
 
-  /* 2. Активный пункт меню: тонкое терракотовое подчёркивание 1px #B6452C */
-  html body header.bc-nav .bc-nav__menu ul a[aria-current="page"] {
+  /* 4. Логика состояний пунктов меню */
+  html body header.bc-nav .bc-nav__menu ul a,
+  html body.page-home header.bc-nav .bc-nav__menu ul a,
+  html body.bc-inner-nav header.bc-nav .bc-nav__menu ul a {
+    position: relative !important;
+    display: inline-block !important;
+    padding: 10px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.02em !important;
     color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    text-decoration: none !important;
+  }
+  html body header.bc-nav .bc-nav__menu ul a::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 6px !important;
+    height: 1px !important;
+    background: #1A1918 !important;
+    transform: scaleX(0) !important;
+    transform-origin: left !important;
+    transition: transform 250ms ease !important;
+  }
+  @media (hover: hover) {
+    html body header.bc-nav .bc-nav__menu ul a:hover::after {
+      transform: scaleX(1) !important;
+    }
+  }
+  html body header.bc-nav .bc-nav__menu ul a:focus-visible::after {
+    transform: scaleX(1) !important;
   }
   html body header.bc-nav .bc-nav__menu ul a[aria-current="page"]::after {
     transform: scaleX(1) !important;
-    background: #B6452C !important;
-    background-color: #B6452C !important;
+    transition: none !important;
+    background: #B5603F !important;
+    background-color: #B5603F !important;
     height: 1px !important;
   }
 
-  /* 3. Языковой переключатель: без линии под RU, только цвет и жирность */
-  html body header.bc-nav .bc-nav__menu .bc-lang {
-    margin-left: clamp(10px, 1.8vw, 28px) !important;
+  /* 2. Единые параметры EN / RU: 12px, 500, 0.06em, текущий #1A1918/600, второй #8A847E/500 */
+  html body header.bc-nav .bc-nav__menu .bc-lang,
+  html body.page-home header.bc-nav .bc-nav__menu .bc-lang,
+  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1 !important;
+    letter-spacing: 0.06em !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang a,
+  html body header.bc-nav .bc-nav__menu .bc-lang span,
+  html body.page-home header.bc-nav .bc-nav__menu .bc-lang a,
+  html body.page-home header.bc-nav .bc-nav__menu .bc-lang span,
+  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang a,
+  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang span {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1 !important;
+    letter-spacing: 0.06em !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang a,
+  html body.page-home header.bc-nav .bc-nav__menu .bc-lang a,
+  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang a {
+    color: #8A847E !important;
+    -webkit-text-fill-color: #8A847E !important;
+    opacity: 1 !important;
+    transition: color 200ms ease !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang a:hover {
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang .bc-lang__sep {
+    color: #8A847E !important;
+    -webkit-text-fill-color: #8A847E !important;
+    opacity: 0.6 !important;
   }
   html body header.bc-nav .bc-nav__menu .bc-lang [aria-current],
   html body.page-home header.bc-nav .bc-nav__menu .bc-lang [aria-current],
   html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang [aria-current] {
+    font-weight: 600 !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    opacity: 1 !important;
     box-shadow: none !important;
     border-bottom: none !important;
-    text-decoration: none !important;
-    font-weight: 700 !important;
-    color: #1A1918 !important;
-    opacity: 1 !important;
-  }
-  html body header.bc-nav .bc-nav__menu .bc-lang a {
-    font-weight: 500 !important;
-    color: #625B55 !important;
-    opacity: 0.78 !important;
-  }
-  html body header.bc-nav .bc-nav__menu .bc-lang a:hover {
-    color: #1A1918 !important;
-    opacity: 1 !important;
   }
 
-  /* 4. Тихая контурная кнопка «Telegram-канал» справа */
-  html body header.bc-nav a.bc-nav__tg {
+  /* 5. Кнопка Telegram-канал: 36px, 0 16px, 1px #1A1918, Manrope 600 11px uppercase 0.12em, 24px от EN/RU */
+  html body header.bc-nav a.bc-nav__tg,
+  html body.page-home header.bc-nav a.bc-nav__tg,
+  html body.bc-inner-nav header.bc-nav a.bc-nav__tg {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    height: 34px !important;
-    padding: 0 14px !important;
-    border: 1px solid rgba(26, 25, 24, 0.28) !important;
+    height: 36px !important;
+    padding: 0 16px !important;
+    margin: 0 0 0 24px !important;
+    border: 1px solid #1A1918 !important;
     border-radius: 0 !important;
     background: transparent !important;
+    background-color: transparent !important;
     font-family: 'Manrope', sans-serif !important;
+    font-weight: 600 !important;
     font-size: 11px !important;
-    font-weight: 500 !important;
-    letter-spacing: 0.08em !important;
+    line-height: 1 !important;
     text-transform: uppercase !important;
+    letter-spacing: 0.12em !important;
     color: #1A1918 !important;
     -webkit-text-fill-color: #1A1918 !important;
     text-decoration: none !important;
     white-space: nowrap !important;
     flex-shrink: 0 !important;
-    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease !important;
+    box-sizing: border-box !important;
+    transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease !important;
   }
-  html body header.bc-nav a.bc-nav__tg:hover {
-    border-color: #1A1918 !important;
+  html body header.bc-nav a.bc-nav__tg:hover,
+  html body.page-home header.bc-nav a.bc-nav__tg:hover,
+  html body.bc-inner-nav header.bc-nav a.bc-nav__tg:hover {
     background: #1A1918 !important;
+    background-color: #1A1918 !important;
     color: #F7F6F2 !important;
     -webkit-text-fill-color: #F7F6F2 !important;
+    border-color: #1A1918 !important;
   }
 
+  /* Мобильная версия (<= 899px) */
   @media (max-width: 899px) {
+    html body header.bc-nav,
+    html body.page-home header.bc-nav,
+    html body.bc-inner-nav header.bc-nav {
+      padding-left: 22px !important;
+      padding-right: 22px !important;
+    }
+    html body header.bc-nav.is-open,
+    html body.page-home header.bc-nav.is-open,
+    html body.bc-inner-nav header.bc-nav.is-open {
+      background: rgba(247, 246, 242, 0.96) !important;
+      -webkit-backdrop-filter: blur(12px) !important;
+      backdrop-filter: blur(12px) !important;
+    }
     html body header.bc-nav .bc-nav__brand,
     html body.page-home header.bc-nav .bc-nav__brand,
     html body.bc-inner-nav header.bc-nav .bc-nav__brand {
       font-size: 22px !important;
       letter-spacing: 0.14em !important;
     }
-    html body header.bc-nav .bc-nav__menu ul a[aria-current="page"] {
+    html body header.bc-nav .bc-nav__menu {
+      padding-left: 22px !important;
+      padding-right: 22px !important;
+    }
+    html body header.bc-nav .bc-nav__menu ul {
+      position: static !important;
+      transform: none !important;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      width: 100% !important;
+      gap: 0 !important;
+    }
+    html body header.bc-nav .bc-nav__menu ul a {
       display: inline-flex !important;
       align-items: center !important;
       gap: 8px !important;
+      padding: 12px 0 !important;
+      font-size: 15px !important;
+    }
+    html body header.bc-nav .bc-nav__menu ul a::after {
+      display: none !important;
     }
     html body header.bc-nav .bc-nav__menu ul a[aria-current="page"]::before {
       content: "" !important;
@@ -2512,16 +2703,22 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       width: 5px !important;
       height: 5px !important;
       border-radius: 50% !important;
-      background: #B6452C !important;
+      background: #B5603F !important;
       flex-shrink: 0 !important;
     }
     html body header.bc-nav .bc-nav__menu .bc-lang {
-      margin-left: 0 !important;
+      display: flex !important;
+      width: 100% !important;
+      margin: 6px 0 0 0 !important;
+      padding: 12px 0 4px 0 !important;
+      border-top: 1px solid rgba(26, 25, 24, 0.12) !important;
+      font-size: 12px !important;
+      letter-spacing: 0.06em !important;
     }
-    html body header.bc-nav a.bc-nav__tg {
-      margin-top: 8px !important;
-      height: 38px !important;
-      padding: 0 16px !important;
+    html body header.bc-nav a.bc-nav__tg,
+    html body.page-home header.bc-nav a.bc-nav__tg,
+    html body.bc-inner-nav header.bc-nav a.bc-nav__tg {
+      margin: 10px 0 0 0 !important;
     }
   }
 </style>
@@ -3324,6 +3521,44 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
     });
   }
+})();
+</script>
+  <script id="bc-header-scroll-v2">
+(function () {
+  var nav = document.querySelector('header.bc-nav');
+  if (!nav) return;
+  var lastY = window.scrollY || window.pageYOffset || 0;
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    if (y > 80) {
+      nav.classList.add('bc-nav--scrolled');
+      if (!nav.classList.contains('is-open')) {
+        if (y > lastY + 6) {
+          nav.classList.add('bc-nav--hidden');
+        } else if (y < lastY - 6) {
+          nav.classList.remove('bc-nav--hidden');
+        }
+      } else {
+        nav.classList.remove('bc-nav--hidden');
+      }
+    } else {
+      nav.classList.remove('bc-nav--scrolled');
+      nav.classList.remove('bc-nav--hidden');
+    }
+    lastY = y < 0 ? 0 : y;
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(update);
+    }
+  }, { passive: true });
+
+  update();
 })();
 </script>
 </body>
