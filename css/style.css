@@ -300,9 +300,9 @@
 
 :root {
   --color-bg: #F7F3EC;
-  --color-primary: #2A211C;
-  --color-secondary: #6B5D52;
-  --color-muted: #6B5D52;
+  --color-primary: #1A1918;
+  --color-secondary: #625B55;
+  --color-muted: #625B55;
   --color-border: #E5E0D8;
   --font-mono: 'Manrope', sans-serif;
   --font-base: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -2908,14 +2908,14 @@ main > section.container {
 /* === GALLERY DESIGN SYSTEM v1 === */
 html, body {
   background-color: #1A1918 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 .site-header {
   background: #F7F3EC !important;
   border-bottom-color: #E5E0D8 !important;
 }
 .brand-logo, .nav-link, .section-title, .lead-text, h1, h2, h3 {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 
 /* Типографика: 4–5 ступеней */
@@ -2931,7 +2931,7 @@ html, body {
   font-weight: 500 !important;
   letter-spacing: normal;
   text-transform: none !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 /* H1 главной — тише */
 .hero-main-title,
@@ -2955,7 +2955,7 @@ h1.hero-title {
 .work-status {
   font-size: var(--fs-xs) !important;
   letter-spacing: normal;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   background: none !important;
   border: none !important;
   padding: 0 !important;
@@ -2967,18 +2967,18 @@ h1.hero-title {
   margin-bottom: 4px;
   font-size: 13px;
   line-height: 1.45;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .museum-label .ml-title {
   font-weight: 500;
 }
 .museum-label .ml-meta {
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   font-size: 12px;
   margin-top: 2px;
 }
 .museum-label .ml-status {
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   font-size: 12px;
   letter-spacing: normal;
   margin-top: 2px;
@@ -2987,7 +2987,7 @@ h1.hero-title {
 /* Кнопки без яркого акцента */
 .btn-telegram, .nav-link-btn, .btn-arrow {
   background: transparent !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   border: 1px solid #1A1A1A !important;
 }
 .btn-telegram:hover, .nav-link-btn:hover {
@@ -2997,7 +2997,7 @@ h1.hero-title {
 /* === HOME + EXHIBITS + FOOTER TWEAKS === */
 html, body {
   background-color: #1A1918 !important;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .site-header {
   background: #FFFFFF !important;
@@ -3034,7 +3034,7 @@ html, body {
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: none !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 .home-workshop-section .section-title a,
 .home-events-preview .section-title a {
@@ -3051,7 +3051,7 @@ html, body {
   background: none !important;
   padding: 0 !important;
   text-decoration: none !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   display: inline !important;
 }
 .home-workshop-section .btn-arrow:hover,
@@ -3072,7 +3072,7 @@ html, body {
 .exhibits-unified-grid .ml-title {
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 .exhibits-unified-grid .work-title strong {
   font-weight: 500 !important;
@@ -3080,14 +3080,14 @@ html, body {
 .exhibits-unified-grid .ml-meta,
 .exhibits-unified-grid .work-material {
   font-size: 13px !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   font-weight: 400 !important;
 }
 .exhibits-unified-grid .work-status,
 .exhibits-unified-grid .ml-status {
   font-size: 13px !important;
   font-weight: 400 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: none !important;
   background: none !important;
@@ -3110,7 +3110,7 @@ html, body {
 /* === HOME WORKS FOOTER v2 === */
 .hero-material-info {
   font-size: 14px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 .hero-split-text .lead-text {
   font-size: 14px !important;
@@ -3119,7 +3119,7 @@ html, body {
 /* Кнопки логотипного цвета, белый текст */
 .btn-telegram,
 .btn-telegram:visited {
-  background-color: var(--color-primary, #2A211C) !important;
+  background-color: var(--color-primary, #1A1918) !important;
   color: #1A1918 !important;
   border: 1px solid #1A1A1A !important;
   font-size: 14px !important;
@@ -3137,7 +3137,7 @@ html, body {
   font-weight: 700 !important;
   text-decoration: none !important;
   text-underline-offset: 6px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   letter-spacing: normal;
   text-transform: none !important;
 }
@@ -3147,7 +3147,7 @@ html, body {
   text-decoration: none !important;
   letter-spacing: normal;
   text-transform: none !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 .home-events-preview .section-title,
 .home-events-preview .section-title a {
@@ -3155,7 +3155,7 @@ html, body {
   font-weight: 700 !important;
   text-decoration: none !important;
   text-underline-offset: 6px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   letter-spacing: normal;
   text-transform: none !important;
 }
@@ -3204,7 +3204,7 @@ a.btn-footer-outline {
   padding: 8px 14px;
   border: 1px solid #1A1A1A;
   background: #fff;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
   cursor: pointer;
 }
 .works-filter button.is-active {
@@ -3215,7 +3215,7 @@ a.btn-footer-outline {
   display: inline-block;
   margin-top: 8px;
   font-size: 13px;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
   text-decoration: underline;
   text-underline-offset: 3px;
   cursor: pointer;
@@ -3271,7 +3271,7 @@ a.btn-footer-outline {
   padding: 8px 12px;
   border: 1px solid #1A1A1A;
   background: #fff;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
   min-width: 180px;
   cursor: pointer;
 }
@@ -3341,7 +3341,7 @@ a.btn-footer-outline {
 .nav-dropdown a {
   display: block;
   padding: 10px 16px;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
   text-decoration: none;
   font-size: 15px;
   white-space: nowrap;
@@ -3669,7 +3669,7 @@ a.btn-arrow {
   border: 1px solid #1A1A1A !important;
   font-family: inherit !important;
   font-size: 13px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   cursor: pointer !important;
 }
 
@@ -3926,7 +3926,7 @@ h2.page-title-muted {
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: none !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   line-height: 1.5 !important;
 }
 .section-title.page-title-muted-upper {
@@ -3934,25 +3934,25 @@ h2.page-title-muted {
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   line-height: 1.5 !important;
 }
 .curator-works-grid-2rows .caption,
 .curator-works-grid-2rows .work-caption {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 14px !important;
   line-height: 1.45 !important;
 }
 .curator-works-grid-2rows .caption-meta,
 .curator-works-grid-2rows .work-material,
 .curator-works-grid-2rows .work-status {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   font-size: 13px !important;
   font-weight: 400 !important;
 }
 .curators-awards-list,
 .curators-awards-list li {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 
 /* === TITLES muted 12 === */
@@ -3964,7 +3964,7 @@ h1.page-title-muted-upper,
 h2.page-title-muted-upper {
   font-size: 12px !important;
   font-weight: 400 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: none !important;
   line-height: 1.5 !important;
@@ -3994,7 +3994,7 @@ h2.section-title.home-section-title-muted,
   font-weight: 500 !important;
   letter-spacing: normal;
   text-transform: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.2 !important;
 }
 @media (max-width: 768px) {
@@ -4020,7 +4020,7 @@ h2.section-title.page-title-16,
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   line-height: 1.5 !important;
 }
 /* Подписи на выставках / кураторах */
@@ -4038,7 +4038,7 @@ h1.work-page-title {
   font-weight: 500 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   line-height: 1.4 !important;
 }
 .work-page-quote,
@@ -4047,7 +4047,7 @@ p.work-page-quote,
   font-size: 16px !important;
   font-weight: 400 !important;
   line-height: 1.6 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 h2.other-works-title,
 .section-title.other-works-title {
@@ -4055,7 +4055,7 @@ h2.other-works-title,
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: none !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 
 /* === WORK CARDS FIX Oct23b === */
@@ -4071,7 +4071,7 @@ h2.other-works-title,
 section.work-awards,
 .work-awards p,
 .work-awards li {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 16px !important;
   line-height: 1.6 !important;
 }
@@ -4085,7 +4085,7 @@ h1.section-title.work-page-title {
   font-weight: 500 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   line-height: 1.4 !important;
 }
 
@@ -4106,7 +4106,7 @@ h2.other-works-title,
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 
 /* Подписи под фото в блоке «другие» — gap 2px */
@@ -4159,7 +4159,7 @@ h2.other-works-title,
   min-height: 0 !important;
 }
 .other-works-grid .work-title {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 14px !important;
   font-weight: 500 !important;
   line-height: 1.35 !important;
@@ -4169,7 +4169,7 @@ h2.other-works-title,
 }
 .other-works-grid .work-material,
 .other-works-grid .work-status {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   font-size: 13px !important;
   font-weight: 400 !important;
   line-height: 1.35 !important;
@@ -4180,7 +4180,7 @@ h2.other-works-title,
 .work-detail-info .awards,
 section .work-awards,
 .work-awards p {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 16px !important;
 }
 
@@ -4232,14 +4232,14 @@ section .work-awards,
   margin-top: 10px !important;
 }
 .other-works-grid .work-title {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 14px !important;
   font-weight: 500 !important;
   line-height: 1.35 !important;
 }
 .other-works-grid .work-material,
 .other-works-grid .work-status {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   font-size: 13px !important;
   font-weight: 400 !important;
   line-height: 1.35 !important;
@@ -4249,7 +4249,7 @@ h2.other-works-title {
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   margin-bottom: 24px !important;
 }
 @media (max-width: 900px) {
@@ -4267,14 +4267,14 @@ h2.other-works-title {
   margin-top: 10px !important;
 }
 .other-works-grid .work-title {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 14px !important;
   font-weight: 500 !important;
   line-height: 1.35 !important;
   white-space: nowrap !important;
 }
 .other-works-grid .work-status {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   font-size: 13px !important;
   font-weight: 400 !important;
 }
@@ -4287,7 +4287,7 @@ h2.other-works-title {
 .work-awards-block .meta-val,
 .meta-row .meta-label,
 .meta-row .meta-val {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-size: 16px !important;
 }
 
@@ -4342,7 +4342,7 @@ h1.section-title.work-page-title {
   font-weight: 500 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   line-height: 1.3 !important;
 }
 
@@ -4353,7 +4353,7 @@ h1.section-title.work-page-title {
 .work-awards-block .meta-val,
 .meta-row .meta-label,
 .meta-row .meta-val {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   font-size: 14px !important;
   font-weight: 400 !important;
   line-height: 1.6 !important;
@@ -4361,7 +4361,7 @@ h1.section-title.work-page-title {
 .work-detail-info .meta-label,
 .work-awards-block .meta-label,
 .meta-row .meta-label {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 
 /* === MOBILE FIX menu+works+events === */
@@ -4394,15 +4394,15 @@ h1.section-title.work-page-title {
   font-weight: 400 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   margin: 16px 0 20px !important;
 }
 .event-detail-meta {
   font-size: 14px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin-bottom: 8px !important;
 }
-.event-detail-meta strong { color: var(--color-secondary, #6B5D52) !important; font-weight: 500 !important; }
+.event-detail-meta strong { color: var(--color-secondary, #625B55) !important; font-weight: 500 !important; }
 .event-detail-grid {
   display: grid !important;
   grid-template-columns: repeat(3, 1fr) !important;
@@ -4434,7 +4434,7 @@ h1.section-title.work-page-title {
     padding: 14px 0 !important;
     background: transparent !important;
     background-color: transparent !important;
-    color: var(--color-primary, #2A211C) !important;
+    color: var(--color-primary, #1A1918) !important;
     border: none !important;
     border-bottom: 1px solid #f0f0f0 !important;
     border-radius: 0 !important;
@@ -4621,7 +4621,7 @@ h1.section-title.work-page-title {
 .home-events-preview .section-title {
   font-size: 16px !important;
   font-weight: 700 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: none !important;
 }
@@ -4635,7 +4635,7 @@ h1.section-title.work-page-title {
 .home-events-preview h2.section-title a {
   font-size: 16px !important;
   font-weight: 700 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
 }
@@ -4697,7 +4697,7 @@ h1.section-title.work-page-title {
 .hero-mosaic-tagline {
   font-size: 22px !important;
   font-weight: 600 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin: 0 !important;
 }
 
@@ -4744,7 +4744,7 @@ h1.section-title.work-page-title {
 .work-awards-block .meta-val {
   font-family: var(--font-mono, 'Manrope', sans-serif) !important;
   font-size: 14px !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 
 @media (max-width: 900px) {
@@ -4762,7 +4762,7 @@ h1.section-title.work-page-title {
   font-family: 'Manrope', var(--font-base, sans-serif) !important;
   font-size: 16px !important;
   font-weight: 500 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
   margin: 0 !important;
@@ -4771,7 +4771,7 @@ h1.section-title.work-page-title {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
 }
@@ -4792,7 +4792,7 @@ a.hero-mosaic-btn.btn-telegram {
 .home-events-preview h2.section-title a {
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
 }
@@ -4803,7 +4803,7 @@ p.work-page-quote,
   font-size: 16px !important;
   font-weight: 400 !important;
   font-style: normal !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
 }
@@ -4819,18 +4819,18 @@ p.work-page-quote,
 }
 .home-events-preview .home-event-card .event-date {
   font-size: 13px !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   margin-bottom: 6px !important;
 }
 .home-events-preview .home-event-card .event-name {
   font-size: 15px !important;
   font-weight: 500 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin-bottom: 6px !important;
 }
 .home-events-preview .home-event-card .event-note {
   font-size: 14px !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   line-height: 1.45 !important;
 }
 @media (max-width: 700px) {
@@ -4900,7 +4900,7 @@ p.work-page-quote,
   font-size: 16px !important;
   font-weight: 400 !important;
   font-style: normal !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
   font-style: normal !important;
@@ -5041,24 +5041,24 @@ i .work-subtitle-muted,
   font-size: 28px;
   line-height: 1;
   cursor: pointer;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .bc-modal__title {
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 4px;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .bc-modal__subtitle {
   font-size: 13px;
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   margin-bottom: 16px;
 }
 .bc-field { margin-bottom: 12px; }
 .bc-field label {
   display: block;
   font-size: 12px;
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   margin-bottom: 4px;
 }
 .bc-field input,
@@ -5072,7 +5072,7 @@ i .work-subtitle-muted,
 }
 .bc-consent-label {
   font-size: 12px !important;
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   display: flex !important;
   gap: 8px;
   align-items: flex-start;
@@ -5098,7 +5098,7 @@ i .work-subtitle-muted,
 .bc-modal-alt {
   margin-top: 14px;
   font-size: 12px;
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   text-align: center;
 }
 .bc-modal-alt a { color: inherit; text-decoration: underline; }
@@ -5115,7 +5115,7 @@ i .work-subtitle-muted,
     width: 100% !important;
     text-align: left !important;
     background: transparent !important;
-    color: var(--color-primary, #2A211C) !important;
+    color: var(--color-primary, #1A1918) !important;
     border-bottom: 1px solid #f0f0f0 !important;
     padding: 14px 0 !important;
     border-radius: 0 !important;
@@ -5201,15 +5201,15 @@ i .work-subtitle-muted,
   letter-spacing: normal;
 }
 .lang-switch a {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   text-decoration: none !important;
 }
 .lang-switch a.active {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-weight: 500 !important;
 }
 .lang-switch .lang-sep {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   margin: 0 2px !important;
 }
 @media (max-width: 900px) {
@@ -5233,26 +5233,26 @@ i .work-subtitle-muted,
 .work-stock-desc .stock-desc-title {
   font-size: 15px !important;
   font-weight: 500 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin: 0 0 6px 0 !important;
   line-height: 1.35 !important;
 }
 .work-stock-desc .stock-desc-lead {
   font-size: 14px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin: 0 0 14px 0 !important;
   line-height: 1.45 !important;
 }
 .work-stock-desc .stock-desc-h {
   font-size: 14px !important;
   font-weight: 600 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin: 0 0 4px 0 !important;
   line-height: 1.35 !important;
 }
 .work-stock-desc .stock-desc-line {
   font-size: 14px !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin: 0 0 2px 0 !important;
   line-height: 1.4 !important;
 }
@@ -5265,16 +5265,16 @@ i .work-subtitle-muted,
 .other-works-grid .work-status {
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 
 /* === WORK188 TYPO Oct27 === */
 /* характеристики — значения */
 .work-detail-info .meta-val {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 .work-detail-info .meta-label {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
 }
 
 /* описание */
@@ -5289,16 +5289,16 @@ i .work-subtitle-muted,
 .work-stock-desc .stock-desc-title {
   font-size: 15px !important;
   font-weight: 600 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   margin: 0 0 6px 0 !important;
 }
 .work-stock-desc .stock-desc-h {
   font-weight: 600 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 .work-stock-desc .stock-desc-lead,
 .work-stock-desc .stock-desc-line {
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   font-weight: 400 !important;
 }
 
@@ -5312,7 +5312,7 @@ i .work-subtitle-muted,
 .other-works-grid .work-status {
   font-size: 15px !important;
   font-weight: 400 !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 
 /* === COOKIE V2 + DESIGNERS NAV === */
@@ -5344,7 +5344,7 @@ i .work-subtitle-muted,
   max-width: 520px !important;
   margin: 0 auto !important;
   background: #fff !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
   border: 1px solid #E5E0D8 !important;
   box-shadow: 0 12px 40px rgba(0,0,0,0.12) !important;
   padding: 20px 20px 16px !important;
@@ -5360,7 +5360,7 @@ i .work-subtitle-muted,
 .cookie-banner__text p {
   font-size: 13px;
   line-height: 1.5;
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   margin: 0 0 14px;
 }
 .cookie-banner__actions {
@@ -5382,7 +5382,7 @@ i .work-subtitle-muted,
 }
 .cookie-btn--ghost {
   background: #fff !important;
-  color: var(--color-primary, #2A211C) !important;
+  color: var(--color-primary, #1A1918) !important;
 }
 
 .cookie-settings {
@@ -5418,26 +5418,26 @@ i .work-subtitle-muted,
   font-size: 28px;
   line-height: 1;
   cursor: pointer;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .cookie-settings__box h2 {
   font-size: 18px;
   font-weight: 600;
   margin: 0 0 12px;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .cookie-settings__box > p {
   font-size: 13px;
   line-height: 1.55;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
   margin: 0 0 10px;
 }
 .cookie-settings__policy {
-  color: var(--color-secondary, #6B5D52) !important;
+  color: var(--color-secondary, #625B55) !important;
   margin-bottom: 20px !important;
 }
 .cookie-settings__policy a {
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
   text-decoration: underline;
 }
 .cookie-cat {
@@ -5453,16 +5453,16 @@ i .work-subtitle-muted,
 .cookie-cat__name {
   font-size: 14px;
   font-weight: 500;
-  color: var(--color-primary, #2A211C);
+  color: var(--color-primary, #1A1918);
 }
 .cookie-cat__badge {
   font-size: 12px;
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   white-space: nowrap;
 }
 .cookie-cat__status {
   font-size: 12px;
-  color: var(--color-secondary, #6B5D52);
+  color: var(--color-secondary, #625B55);
   margin-top: 6px;
 }
 .cookie-switch {
@@ -5512,9 +5512,9 @@ i .work-subtitle-muted,
 /* === BYCRAFT PALETTE 2026-10 === */
 :root {
   --color-bg: #F7F3EC !important;
-  --color-primary: #2A211C !important;
-  --color-secondary: #6B5D52 !important;
-  --color-muted: #6B5D52 !important;
+  --color-primary: #1A1918 !important;
+  --color-secondary: #625B55 !important;
+  --color-muted: #625B55 !important;
   --color-border: #E5DFD4 !important;
   --color-dark: #241C18 !important;
   --color-footer: #F8F7F4 !important;
@@ -5811,7 +5811,7 @@ section.geography,
   text-align: center !important;
   font-size: 16px !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   line-height: 1.45 !important;
   margin: 0 auto 32px auto !important;
   padding: 0 !important;
@@ -6012,7 +6012,7 @@ main {
 }
 .geography-section .map-badge {
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   white-space: nowrap !important;
   border: 1px solid rgba(42, 33, 28, 0.18) !important;
   padding: 6px 12px !important;
@@ -6063,7 +6063,7 @@ main {
   font-weight: 600 !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 12px 0 !important;
   text-align: left !important;
 }
@@ -6076,7 +6076,7 @@ main {
 .geography-section .continent-group li {
   font-size: 14px !important;
   line-height: 1.55 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 4px 0 !important;
   padding: 0 !important;
   text-align: left !important;
@@ -6234,9 +6234,9 @@ h2.section-title,
 /* === TYPO + COLOR SYSTEM 2026-10-31 === */
 :root {
   --color-bg: #F7F3EC !important;
-  --color-primary: #2A211C !important;
-  --color-secondary: #6B5D52 !important;
-  --color-muted: #6B5D52 !important;
+  --color-primary: #1A1918 !important;
+  --color-secondary: #625B55 !important;
+  --color-muted: #625B55 !important;
   --color-dark: #241C18 !important;
   --color-footer: #F8F7F4 !important;
   --color-accent: #B6452C !important;
@@ -6250,7 +6250,7 @@ h2.section-title,
 
 html, body {
   background: var(--color-bg) !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-family: var(--font-base) !important;
 }
 
@@ -6260,7 +6260,7 @@ html, body {
 .main-nav a,
 p, li, .lead-text,
 .btn-arrow {
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .brand-logo {
   font-family: var(--font-base) !important;
@@ -6270,10 +6270,10 @@ p, li, .lead-text,
 .meta-label, .meta-val, .caption, .caption-meta,
 .event-date, .lang-switch a, .lang-sep,
 .cookie-banner__text p, .cookie-cat__status, .cookie-cat__badge {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .lang-switch a.active {
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* 3. H1 страниц */
@@ -6287,7 +6287,7 @@ main > .container > h1:first-of-type,
   font-weight: 500 !important;
   font-size: 44px !important;
   line-height: 1.15 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
 }
@@ -6326,7 +6326,7 @@ h2.section-title,
   font-weight: 500 !important;
   font-size: 32px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   border-bottom: none !important;
@@ -6362,8 +6362,8 @@ h2.section-title,
     background: #F7F3EC !important;
   }
   .mobile-toggle {
-    color: #2A211C !important;
-    border-color: #2A211C !important;
+    color: #1A1918 !important;
+    border-color: #1A1918 !important;
     background: transparent !important;
   }
 }
@@ -6400,13 +6400,13 @@ h2.section-title,
 #cookieBanner {
   background: #F7F3EC !important;
   border-color: rgba(42,33,28,0.15) !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .cookie-btn--ghost,
 #cookieConfigure {
   background: transparent !important;
-  border: 1px solid #2A211C !important;
-  color: #2A211C !important;
+  border: 1px solid #1A1918 !important;
+  color: #1A1918 !important;
 }
 .cookie-btn--primary,
 #cookieAcceptAll {
@@ -6435,7 +6435,7 @@ h1.hero-mosaic-tagline {
   font-weight: 500 !important;
   font-size: 52px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   text-align: center !important;
@@ -6458,7 +6458,7 @@ a.btn-arrow {
   font-family: var(--font-base) !important;
   font-weight: 600 !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-bottom: none !important;
 }
 .btn-arrow .arrow,
@@ -6473,7 +6473,7 @@ h3.event-name {
   font-family: var(--font-serif) !important;
   font-weight: 500 !important;
   font-size: 24px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 @media (max-width: 768px) {
@@ -6484,7 +6484,7 @@ h3.event-name {
   font-family: var(--font-serif) !important;
   font-weight: 500 !important;
   font-size: 22px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* 13. мозаика mono — не трогаем */
@@ -6501,14 +6501,14 @@ h3.event-name {
 select.works-filter,
 .works-toolbar select {
   background: #F7F3EC !important;
-  border: 1px solid #2A211C !important;
-  color: #2A211C !important;
+  border: 1px solid #1A1918 !important;
+  color: #1A1918 !important;
 }
 
 /* 15. Продана */
 .work-status:not(.is-available),
 .status-sold {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 500 !important;
 }
 
@@ -6518,7 +6518,7 @@ select.works-filter,
   font-family: var(--font-serif) !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 @media (max-width: 768px) {
   .workshop-process-title { font-size: 26px !important; }
@@ -6530,7 +6530,7 @@ body[data-page="curators"] h1 {
   font-family: var(--font-serif) !important;
   font-weight: 500 !important;
   font-size: 40px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 @media (max-width: 768px) {
   .curators-page h1 { font-size: 30px !important; }
@@ -6545,7 +6545,7 @@ blockquote,
   font-weight: 500 !important;
   font-size: 30px !important;
   line-height: 1.35 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-left: 2px solid #B6452C !important;
   padding-left: 20px !important;
   margin: 24px 0 !important;
@@ -6562,7 +6562,7 @@ blockquote,
   font-family: var(--font-serif) !important;
   font-weight: 600 !important;
   font-size: 22px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* 23. contacts — light (overridden) */
@@ -6593,13 +6593,13 @@ body.page-contacts main,
   font-family: var(--font-serif) !important;
   font-weight: 500 !important;
   font-size: 36px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .policy-page h2 {
   font-family: var(--font-serif) !important;
   font-weight: 600 !important;
   font-size: 22px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   background-image: none !important;
   border-bottom: none !important;
   display: block !important;
@@ -6622,8 +6622,8 @@ body.page-contacts main,
     background: #F7F3EC !important;
   }
   .mobile-toggle {
-    color: #2A211C !important;
-    border: 1px solid #2A211C !important;
+    color: #1A1918 !important;
+    border: 1px solid #1A1918 !important;
     background: transparent !important;
     font-family: 'Manrope', sans-serif !important;
   }
@@ -6638,7 +6638,7 @@ h1.section-title.page-h1,
   font-weight: 500 !important;
   font-size: 44px !important;
   line-height: 1.15 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   background-image: none !important;
@@ -6664,7 +6664,7 @@ h2.section-title,
   font-weight: 500 !important;
   font-size: 32px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   display: inline-block !important;
@@ -6690,7 +6690,7 @@ h2.section-title,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 52px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 .hero-mosaic-tagline em {
@@ -6708,8 +6708,8 @@ select.works-filter,
   width: auto !important;
   max-width: 100% !important;
   background: #F7F3EC !important;
-  border: 1px solid #2A211C !important;
-  color: #2A211C !important;
+  border: 1px solid #1A1918 !important;
+  color: #1A1918 !important;
   padding: 10px 36px 10px 14px !important;
   font-size: 14px !important;
 }
@@ -6730,7 +6730,7 @@ select.works-filter,
   font-weight: 500 !important;
   font-size: 26px !important;
   line-height: 1.35 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-left: 2px solid #B6452C !important;
   padding-left: 18px !important;
   margin: 20px 0 !important;
@@ -6744,7 +6744,7 @@ select.works-filter,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 @media (max-width: 768px) {
@@ -6756,7 +6756,7 @@ select.works-filter,
   font-family: 'Manrope', sans-serif !important;
   font-weight: 600 !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-bottom: none !important;
   text-decoration: none !important;
 }
@@ -6767,8 +6767,8 @@ select.works-filter,
 @media (max-width: 900px) {
   .site-header { background: #F7F3EC !important; }
   .mobile-toggle {
-    color: #2A211C !important;
-    border: 1px solid #2A211C !important;
+    color: #1A1918 !important;
+    border: 1px solid #1A1918 !important;
     background: transparent !important;
   }
 }
@@ -6782,7 +6782,7 @@ h2.section-title,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   text-decoration: none !important;
   border: none !important;
@@ -6813,7 +6813,7 @@ h1.page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 44px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   display: inline-block !important;
   padding-bottom: 10px !important;
@@ -6837,9 +6837,9 @@ select.works-filter {
   background-repeat: no-repeat !important;
   background-position: right 12px center !important;
   padding: 10px 36px 10px 14px !important;
-  border: 1px solid #2A211C !important;
+  border: 1px solid #1A1918 !important;
   min-width: 280px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* workshop h1 underline under both lines */
@@ -6847,7 +6847,7 @@ select.works-filter {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 44px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.2 !important;
   display: inline-block !important;
   padding-bottom: 10px !important;
@@ -6865,7 +6865,7 @@ select.works-filter {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-style: italic !important;
   font-size: 26px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-left: 2px solid #B6452C !important;
   padding-left: 18px !important;
   margin: 20px 0 !important;
@@ -6909,7 +6909,7 @@ select.works-filter {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 40px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   margin: 0 0 12px !important;
   background: none !important;
@@ -6923,7 +6923,7 @@ select.works-filter {
 .geo-intro {
   font-family: 'Manrope', sans-serif !important;
   font-size: 17px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   max-width: 560px !important;
   line-height: 1.55 !important;
   margin: 0 0 28px !important;
@@ -6938,12 +6938,12 @@ select.works-filter {
   font-weight: 500 !important;
   font-size: 64px !important;
   line-height: 1 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .geo-stat-label {
   font-family: 'Manrope', sans-serif !important;
   font-size: 12px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin-top: 6px !important;
   letter-spacing: 0.04em;
 }
@@ -6992,7 +6992,7 @@ select.works-filter {
   font-weight: 400 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.04em;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 16px !important;
   padding-bottom: 8px !important;
   border-bottom: 1px solid rgba(42, 33, 28, 0.2) !important;
@@ -7002,7 +7002,7 @@ select.works-filter {
   font-family: 'Manrope', sans-serif !important;
   font-size: 15px !important;
   line-height: 1.7 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
   text-align: left !important;
 }
@@ -7022,8 +7022,8 @@ select.works-filter {
   }
   .mobile-toggle {
     background: transparent !important;
-    color: #2A211C !important;
-    border: 1px solid #2A211C !important;
+    color: #1A1918 !important;
+    border: 1px solid #1A1918 !important;
     border-radius: 0 !important;
     font-family: 'Manrope', sans-serif !important;
     letter-spacing: normal;
@@ -7034,7 +7034,7 @@ select.works-filter {
   }
   .main-nav .nav-link,
   .main-nav a {
-    color: #2A211C !important;
+    color: #1A1918 !important;
     border-color: #E5DFD4 !important;
   }
   .main-nav.open,
@@ -7048,8 +7048,8 @@ select.works-filter {
 .nav-how-to-buy,
 a.nav-how-to-buy {
   background: transparent !important;
-  border: 1px solid #2A211C !important;
-  color: #2A211C !important;
+  border: 1px solid #1A1918 !important;
+  color: #1A1918 !important;
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 14px !important;
@@ -7092,8 +7092,8 @@ button.btn-telegram {
 .footer-social-row a,
 a.btn-instagram-outline {
   background: transparent !important;
-  border: 1px solid #2A211C !important;
-  color: #2A211C !important;
+  border: 1px solid #1A1918 !important;
+  color: #1A1918 !important;
   border-radius: 0 !important;
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
@@ -7130,10 +7130,10 @@ a.btn-arrow {
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   letter-spacing: normal;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
   background: none !important;
 }
@@ -7154,7 +7154,7 @@ h2.section-title,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   text-decoration: none !important;
 }
@@ -7178,7 +7178,7 @@ h2.section-title,
   margin-top: 12px !important;
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 .contacts-page-title {
@@ -7206,7 +7206,7 @@ h2.section-title.home-section-title-muted,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
 }
@@ -7268,7 +7268,7 @@ h2.home-section-title-muted.section-h2 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   text-decoration: none !important;
@@ -7287,9 +7287,9 @@ a.btn-arrow,
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   letter-spacing: normal;
 }
 a.btn-arrow:hover,
@@ -7317,7 +7317,7 @@ h2.home-block-title,
   font-weight: 500 !important;
   font-size: 32px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   text-decoration: none !important;
@@ -7327,7 +7327,7 @@ h2.home-block-title,
   display: block !important;
 }
 .home-block-title a:hover {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
 }
 @media (max-width: 768px) {
@@ -7347,7 +7347,7 @@ h2.home-block-title,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   text-decoration: none !important;
   display: inline-block !important;
@@ -7373,9 +7373,9 @@ a.order-similar,
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   letter-spacing: normal;
 }
 a.order-similar:hover,
@@ -7391,7 +7391,7 @@ a.order-similar:hover,
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
   font-weight: 600 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* geography */
@@ -7410,7 +7410,7 @@ a.order-similar:hover,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 40px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-align: left !important;
   margin-left: 0 !important;
   padding-left: 0 !important;
@@ -7418,7 +7418,7 @@ a.order-similar:hover,
 .geo-intro {
   font-family: 'Manrope', sans-serif !important;
   font-size: 17px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   max-width: none !important;
   width: 100% !important;
   text-align: left !important;
@@ -7430,7 +7430,7 @@ a.order-similar:hover,
   font-weight: 400 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.04em;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   border-bottom: 1px solid rgba(42,33,28,0.18) !important;
   padding-bottom: 8px !important;
   margin-bottom: 16px !important;
@@ -7445,7 +7445,7 @@ span.workshop-process-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 28px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: block !important;
 }
 a.btn-arrow.workshop-works-link,
@@ -7453,8 +7453,8 @@ a.btn-arrow.workshop-works-link,
   font-family: 'Manrope', sans-serif !important;
   font-size: 15px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
-  border-bottom: 1px solid #2A211C !important;
+  color: #1A1918 !important;
+  border-bottom: 1px solid #1A1918 !important;
   text-decoration: none !important;
 }
 a.btn-arrow.workshop-works-link:hover {
@@ -7476,8 +7476,8 @@ a.btn-arrow.workshop-works-link:hover {
 }
 .btn-instagram-outline {
   background: transparent !important;
-  border: 1px solid #2A211C !important;
-  color: #2A211C !important;
+  border: 1px solid #1A1918 !important;
+  color: #1A1918 !important;
   border-radius: 0 !important;
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
@@ -7497,7 +7497,7 @@ h2.home-block-title,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   text-decoration: none !important;
   border: none !important;
@@ -7535,7 +7535,7 @@ a.nav-how-to-buy {
   background: #EDE3D3 !important;
   border: none !important;
   border-radius: 4px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-weight: 500 !important;
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
@@ -7545,7 +7545,7 @@ a.nav-how-to-buy {
 .nav-how-to-buy:hover,
 a.nav-how-to-buy:hover {
   background: #E0D5C3 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   opacity: 1 !important;
 }
 
@@ -7591,11 +7591,11 @@ body.page-contacts,
 }
 .contacts-dark {
   background: transparent !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   padding: 0 !important;
 }
 .contacts-page-title {
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .contact-card {
   background: #241C18 !important;
@@ -7640,7 +7640,7 @@ body.page-contacts,
   content: none !important;
   position: absolute !important;
   left: 0 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 
 /* === CONTACTS + WORKSHOP v1750 === */
@@ -7649,7 +7649,7 @@ body.page-contacts,
 .page-contacts main,
 .page-contacts .container {
   background: #F7F3EC !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .page-contacts .contact-card,
 .page-contacts .contacts-dark,
@@ -7671,7 +7671,7 @@ body.page-contacts,
 .page-contacts .lead-text,
 .page-contacts .contacts-page-title,
 .page-contacts .contacts-section-title {
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .page-contacts .btn-telegram,
 .page-contacts .btn-tg-solid {
@@ -7689,7 +7689,7 @@ p.geo-before-intro {
   margin: 0 0 20px 0 !important;
   border: none !important;
   box-shadow: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: block !important;
   width: 100% !important;
 }
@@ -7711,8 +7711,8 @@ p.geo-before-intro {
   }
   .mobile-toggle {
     background: transparent !important;
-    border: 1px solid #2A211C !important;
-    color: #2A211C !important;
+    border: 1px solid #1A1918 !important;
+    color: #1A1918 !important;
     border-radius: 0 !important;
   }
 }
@@ -7725,7 +7725,7 @@ body.page-contacts main.container,
 .page-contacts main {
   background: #F7F3EC !important;
   background-color: #F7F3EC !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 body.page-contacts .contact-card,
 body.page-contacts .contacts-dark,
@@ -7744,7 +7744,7 @@ body.page-contacts a:not(.btn-telegram):not(.btn-tg-solid),
 body.page-contacts li,
 body.page-contacts .lead-text,
 body.page-contacts .contacts-page-title {
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* 5 Instagram button */
@@ -7752,7 +7752,7 @@ body.page-contacts .contacts-page-title {
 a.btn-instagram-outline {
   background: transparent !important;
   border: 1px solid #E5DFD4 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   padding: 10px 24px !important;
   border-radius: 0 !important;
   font-family: 'Manrope', sans-serif !important;
@@ -7771,14 +7771,14 @@ a.btn-instagram-outline {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 19px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 .home-event-card .event-date,
 .home-events-grid .event-date {
   font-family: 'Manrope', sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .home-workshop-section .btn-arrow,
 .home-events-preview .btn-arrow,
@@ -7786,8 +7786,8 @@ a.btn-arrow {
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 14px !important;
-  color: #2A211C !important;
-  border-bottom: 1px solid #2A211C !important;
+  color: #1A1918 !important;
+  border-bottom: 1px solid #1A1918 !important;
   text-decoration: none !important;
 }
 a.btn-arrow:hover {
@@ -7800,7 +7800,7 @@ a.btn-arrow:hover {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 28px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .workshop-process-text {
   width: 100% !important;
@@ -7827,13 +7827,13 @@ a.workshop-works-link {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 18px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .curator-works-grid .caption-meta,
 .museum-label .caption-meta {
   font-family: 'Manrope', sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 
 /* 9 cookie */
@@ -7846,12 +7846,12 @@ a.workshop-works-link {
 }
 .cookie-banner__text strong,
 .cookie-banner h3 {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-size: 14px !important;
   font-weight: 600 !important;
 }
 .cookie-banner__text p {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-size: 12.5px !important;
 }
 .cookie-btn--primary,
@@ -7869,14 +7869,14 @@ a.workshop-works-link {
 #cookieConfigure {
   background: transparent !important;
   border: 1px solid #E5DFD4 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-size: 13px !important;
   padding: 8px 18px !important;
   border-radius: 0 !important;
 }
 
 .lang-sep {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 
 /* === v1770 === */
@@ -7902,7 +7902,7 @@ a.workshop-works-link {
 }
 .btn-instagram-outline {
   border: 1px solid #E5DFD4 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   background: transparent !important;
 }
 
@@ -7912,7 +7912,7 @@ h2.other-works-heading {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
@@ -7944,7 +7944,7 @@ h2.home-block-title a,
   margin-bottom: 8px !important;
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   border: none !important;
   border-bottom: none !important;
@@ -7969,8 +7969,8 @@ h2.home-block-title a,
   .mobile-toggle {
     background: transparent !important;
     background-color: transparent !important;
-    border: 1px solid #2A211C !important;
-    color: #2A211C !important;
+    border: 1px solid #1A1918 !important;
+    color: #1A1918 !important;
   }
 }
 
@@ -8011,12 +8011,12 @@ h2.home-block-title a,
 }
 .cookie-banner__text strong,
 .cookie-banner h3 {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-size: 12px !important;
   font-weight: 600 !important;
 }
 .cookie-banner__text p {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-size: 11px !important;
 }
 .cookie-banner__actions {
@@ -8048,7 +8048,7 @@ h2.home-block-title a,
 .cookie-btn--ghost {
   background: transparent !important;
   border: 1px solid #E5DFD4 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 .exhibitions-intro-block .page-h1 {
@@ -8060,7 +8060,7 @@ h2.home-block-title a,
   margin: 0 0 8px 0 !important;
   text-decoration: none !important;
   border: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-size: 14px !important;
 }
 
@@ -8088,8 +8088,8 @@ h2.home-block-title a,
   }
   .mobile-toggle {
     background: transparent !important;
-    border: 1px solid #2A211C !important;
-    color: #2A211C !important;
+    border: 1px solid #1A1918 !important;
+    color: #1A1918 !important;
   }
 }
 
@@ -8098,7 +8098,7 @@ h1.work-page-title {
   font-weight: 500 !important;
   font-size: 40px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   letter-spacing: normal;
   display: inline-block !important;
@@ -8130,14 +8130,14 @@ a.btn-telegram,
 /* status in specs */
 .meta-val.status-sold,
 .meta-row .status-sold {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
 }
 .meta-val.status-available,
 .meta-row .status-available {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-weight: 600 !important;
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
@@ -8151,7 +8151,7 @@ a.btn-telegram,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 19px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .other-works-grid .caption-meta,
 .other-works-section .caption-meta,
@@ -8159,13 +8159,13 @@ a.btn-telegram,
 .museum-label .caption-meta {
   font-family: 'Manrope', sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 
 /* cookie */
-.cookie-banner__text strong { color: #2A211C !important; font-size: 12px !important; font-weight: 600 !important; }
-.cookie-banner__text p { color: #6B5D52 !important; font-size: 11px !important; }
+.cookie-banner__text strong { color: #1A1918 !important; font-size: 12px !important; font-weight: 600 !important; }
+.cookie-banner__text p { color: #625B55 !important; font-size: 11px !important; }
 .cookie-banner__actions { display: flex !important; gap: 8px !important; }
 .cookie-banner__actions .cookie-btn,
 .cookie-banner__actions #cookieAcceptAll,
@@ -8179,7 +8179,7 @@ a.btn-telegram,
 .exhibitions-back {
   display: block !important;
   margin: 0 0 8px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   border: none !important;
   font-size: 14px !important;
@@ -8227,13 +8227,13 @@ a.btn-telegram,
   }
   .mobile-toggle {
     background: transparent !important;
-    border: 1px solid #2A211C !important;
-    color: #2A211C !important;
+    border: 1px solid #1A1918 !important;
+    color: #1A1918 !important;
   }
   .main-nav .nav-link,
   .main-nav .nav-link-btn {
     font-size: 16px !important;
-    color: #2A211C !important;
+    color: #1A1918 !important;
   }
   .main-nav .nav-secondary {
     display: flex !important;
@@ -8248,7 +8248,7 @@ a.btn-telegram,
   .main-nav .nav-link-secondary {
     display: block !important;
     font-size: 13px !important;
-    color: #6B5D52 !important;
+    color: #625B55 !important;
     font-weight: 400 !important;
   }
 }
@@ -8317,8 +8317,8 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
   .mobile-toggle {
     background: transparent !important;
     background-color: transparent !important;
-    border: 1px solid #2A211C !important;
-    color: #2A211C !important;
+    border: 1px solid #1A1918 !important;
+    color: #1A1918 !important;
   }
 }
 
@@ -8371,7 +8371,7 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 40px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   background-image: linear-gradient(#B6452C, #B6452C) !important;
@@ -8416,9 +8416,9 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   display: inline-block !important;
   margin: 8px 0 !important;
 }
@@ -8436,11 +8436,11 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
 .cookie-banner__text strong {
   font-size: 13px !important;
   font-weight: 600 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .cookie-banner__text p {
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 4px 0 10px !important;
   line-height: 1.35 !important;
 }
@@ -8471,7 +8471,7 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
 .main-nav .nav-link.is-active,
 .main-nav a.nav-link[aria-current="page"] {
   box-shadow: inset 0 -1.5px 0 #B6452C !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .main-nav .nav-link-btn.is-active {
   box-shadow: none !important;
@@ -8503,7 +8503,7 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
@@ -8629,7 +8629,7 @@ h3.event-name {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 22px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   line-height: 1.3 !important;
 }
@@ -8641,7 +8641,7 @@ h3.event-name {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 24px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   line-height: 1.3 !important;
 }
@@ -8701,7 +8701,7 @@ p.geo-before-intro {
   margin: 16px 0 24px;
   padding: 0;
   list-style: none;
-  color: #2A211C;
+  color: #1A1918;
   font-size: 15px;
   line-height: 1.7;
 }
@@ -8714,9 +8714,9 @@ p.geo-before-intro {
   font-family: 'Manrope', sans-serif;
   font-weight: 500;
   font-size: 15px;
-  color: #2A211C;
+  color: #1A1918;
   text-decoration: none;
-  border-bottom: 1px solid #2A211C;
+  border-bottom: 1px solid #1A1918;
 }
 .designer-special-link:hover {
   color: #B6452C;
@@ -8734,7 +8734,7 @@ h3.event-name {
   font-weight: 500 !important;
   font-size: 24px !important;
   line-height: 1.3 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 
@@ -8815,9 +8815,9 @@ p.geo-before-intro,
   font-family: 'Manrope', sans-serif !important;
   font-weight: 500 !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
 }
 .designer-special-link:hover {
   color: #B6452C !important;
@@ -8828,7 +8828,7 @@ h2.other-works-heading {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 
@@ -8942,7 +8942,7 @@ h3.event-name {
   font-weight: 400 !important;
   font-size: 16px !important;
   line-height: 1.6 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 
@@ -8966,7 +8966,7 @@ h3.event-name {
 .work-detail-info .status-sold {
   font-family: 'Manrope', sans-serif !important;
   font-size: 12px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 
@@ -8977,7 +8977,7 @@ h3.event-name {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 20px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.3 !important;
 }
 .other-works-grid .work-status,
@@ -8986,7 +8986,7 @@ h3.event-name {
 .other-works-grid .museum-label .work-status {
   font-family: 'Manrope', system-ui, sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 
@@ -8998,7 +8998,7 @@ h1.work-stock-title,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 26px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 
@@ -9009,7 +9009,7 @@ h1.work-stock-title,
 }
 .curators-role-line {
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
   margin-top: 8px !important;
 }
@@ -9073,11 +9073,11 @@ h1.work-stock-title,
 #bycraft-modal .bc-modal__container,
 .bc-modal .bc-modal__container {
   background: #F7F3EC !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 #bycraft-modal .bc-modal__title,
 .bc-modal .bc-modal__title {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-weight: 500 !important;
   text-transform: none !important;
 }
@@ -9087,7 +9087,7 @@ h1.work-stock-title,
 #bycraft-modal .bc-modal-alt,
 .bc-modal label,
 .bc-modal .bc-consent-hint {
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 #bycraft-modal input,
 #bycraft-modal textarea,
@@ -9096,7 +9096,7 @@ h1.work-stock-title,
 .bc-modal textarea,
 .bc-modal select {
   background: #fff !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border: 1px solid #E5DFD4 !important;
 }
 #bycraft-modal .bc-submit-btn,
@@ -9110,7 +9110,7 @@ h1.work-stock-title,
 }
 #bycraft-modal a,
 .bc-modal a {
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 .site-footer .footer-col-3 .footer-social-inline {
@@ -9153,7 +9153,7 @@ h1.work-page-title {
   font-weight: 500 !important;
   font-size: 44px !important;
   line-height: 1.15 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 @media (max-width: 768px) {
@@ -9179,7 +9179,7 @@ h2.section-title-32,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 @media (max-width: 768px) {
@@ -9198,7 +9198,7 @@ body.page-works h1,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 44px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 
@@ -9214,7 +9214,7 @@ h3.event-name {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 24px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   line-height: 1.3 !important;
 }
@@ -9230,7 +9230,7 @@ p.geo-before-intro,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 24px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 .curators-intro-title {
@@ -9238,7 +9238,7 @@ p.geo-before-intro,
   font-weight: 500 !important;
   font-size: 32px !important;
   line-height: 1.15 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* video no black bars */
@@ -9293,7 +9293,7 @@ h1.curators-page-h1,
   font-weight: 500 !important;
   font-size: 32px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
 }
 .curators-name-main {
@@ -9301,7 +9301,7 @@ h1.curators-page-h1,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.2 !important;
 }
 .curators-name-sub {
@@ -9309,14 +9309,14 @@ h1.curators-page-h1,
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 24px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.3 !important;
   margin-top: 6px !important;
 }
 
 .curator-text .lead-text,
 .curator-text p.lead-text {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
@@ -9327,7 +9327,7 @@ h2.curators-section-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-transform: none !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
@@ -9353,7 +9353,7 @@ h2.curators-section-title {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.7 !important;
   margin-bottom: 14px !important;
 }
@@ -9366,7 +9366,7 @@ h1.curators-page-h1 {
   font-weight: 500 !important;
   font-size: 32px !important;
   line-height: 1.2 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .curators-name-main,
 .curators-name-sub {
@@ -9377,7 +9377,7 @@ h1.curators-page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.7 !important;
 }
 
@@ -9386,13 +9386,13 @@ h1.curators-page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .curator-works-grid-2rows .caption-meta {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
   font-weight: 400 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 
 .cv-label,
@@ -9401,7 +9401,7 @@ h1.curators-page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 16px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .cv-year-block .curators-list li,
 .cv-year-block li,
@@ -9410,7 +9410,7 @@ h1.curators-page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* === v2004 curators polish === */
@@ -9418,7 +9418,7 @@ h1.curators-page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 8px 0 16px !important;
   line-height: 1.4 !important;
 }
@@ -9427,13 +9427,13 @@ h1.curators-page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   line-height: 1.7 !important;
 }
 .curator-works-grid-2rows .caption-meta {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   line-height: 1.7 !important;
 }
 .cv-label,
@@ -9441,19 +9441,19 @@ span.cv-label {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 16px !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .cv-year-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 16px !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 h2.curators-section-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   background-image: linear-gradient(#B6452C, #B6452C) !important;
@@ -9465,26 +9465,26 @@ h2.curators-section-title {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
   font-weight: 400 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   line-height: 1.7 !important;
 }
 .curator-diplomas-three-grid .caption strong {
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 
 /* === v2005 curators 18px labels === */
 .curators-location {
   font-size: 18px !important;
   font-family: 'Cormorant Garamond', Georgia, serif !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .curator-works-grid-2rows .caption,
 .curator-works-grid-2rows .museum-label .caption {
   font-size: 18px !important;
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   line-height: 1.7 !important;
 }
 .cv-label,
@@ -9493,11 +9493,11 @@ span.cv-label,
   font-size: 18px !important;
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .curator-diplomas-three-grid .caption strong {
   font-weight: 700 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 
 /* === v2010 work-188 === */
@@ -9508,7 +9508,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   background-image: linear-gradient(#B6452C, #B6452C) !important;
@@ -9522,7 +9522,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.6 !important;
 }
 .work-stock-desc .stock-desc-h {
@@ -9535,20 +9535,20 @@ h1.work-page-title.page-h1 {
 .work-detail-info .meta-val {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 .btn-back-works {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-bottom: none !important;
 }
 .other-works-section .work-title {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .other-works-section .work-status,
 .other-works-section .work-status.is-available {
@@ -9566,7 +9566,7 @@ h1.work-page-title.page-h1 {
 .page-work-188 .meta-val {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 .work-188-mosaic-col {
@@ -9595,7 +9595,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   background-image: linear-gradient(#B6452C, #B6452C) !important;
@@ -9609,7 +9609,7 @@ h1.work-page-title.page-h1 {
 .page-work-192 .work-detail-info .meta-row {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 .work-192-mosaic-col { width: 100%; }
@@ -9631,7 +9631,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.6 !important;
 }
 .page-work-192 .stock-desc-h {
@@ -9644,13 +9644,13 @@ h1.work-page-title.page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-bottom: none !important;
 }
 .page-work-192 .other-works-section .work-title {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .page-work-192 .other-works-section .work-status.is-available {
   font-family: 'Manrope', sans-serif !important;
@@ -9664,7 +9664,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   background-image: linear-gradient(#B6452C, #B6452C) !important;
@@ -9677,7 +9677,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.7 !important;
 }
 .exhibitions-intro-block .btn-arrow,
@@ -9685,7 +9685,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 16px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border: none !important;
   border-bottom: none !important;
   text-decoration: none !important;
@@ -9695,7 +9695,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.4 !important;
 }
 .exhibits-unified-grid .work-material,
@@ -9705,7 +9705,7 @@ h1.work-page-title.page-h1 {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
   font-weight: 400 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 /* единый кадр — без «раздувания» */
 .exhibits-unified-grid .work-img-wrap {
@@ -9730,7 +9730,7 @@ h1.work-page-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   background-image: linear-gradient(#B6452C, #B6452C) !important;
@@ -9747,14 +9747,14 @@ h1.work-page-title {
 .work-detail-info .status-sold {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   font-weight: 400 !important;
 }
 h2.other-works-heading {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 24px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   display: inline-block !important;
   padding-bottom: 8px !important;
   margin-bottom: 24px !important;
@@ -9780,19 +9780,19 @@ section.home-hero-split {
 p.home-hero-eyebrow {
   font-family: 'Manrope', sans-serif !important;
   font-size: 12px !important; letter-spacing: 0.04em;
-  text-transform: uppercase !important; color: #6B5D52 !important;
+  text-transform: uppercase !important; color: #625B55 !important;
   margin: 0 0 20px !important;
 }
 h1.home-hero-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important; font-size: 68px !important;
-  line-height: 1.05 !important; color: #2A211C !important; margin: 0 0 22px !important;
+  line-height: 1.05 !important; color: #1A1918 !important; margin: 0 0 22px !important;
 }
 h1.home-hero-title em { font-style: italic !important; font-weight: 500 !important; }
 p.home-hero-lead {
   font-family: 'Manrope', sans-serif !important;
   font-size: 17px !important; font-weight: 400 !important;
-  line-height: 1.6 !important; color: #2A211C !important; margin: 0 0 32px !important;
+  line-height: 1.6 !important; color: #1A1918 !important; margin: 0 0 32px !important;
 }
 .home-hero-actions {
   display: flex !important; flex-wrap: wrap !important;
@@ -9834,11 +9834,11 @@ p.home-hero-photo-caption {
 }
 
 /* === v2040 home blocks 2-8 === */
-.home-h32{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:500!important;font-size:32px!important;color:#2A211C!important;margin:0!important;text-transform:none!important;}
-.home-h22{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:500!important;font-size:22px!important;color:#2A211C!important;margin:0 0 12px!important;}
-.home-body{font-family:Manrope,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.6!important;color:#2A211C!important;margin:0!important;}
-.home-eyebrow{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#6B5D52!important;margin:0 0 12px!important;}
-.home-text-link{font-family:Manrope,sans-serif!important;font-size:15px!important;font-weight:600!important;color:#2A211C!important;text-decoration:none!important;}
+.home-h32{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:500!important;font-size:32px!important;color:#1A1918!important;margin:0!important;text-transform:none!important;}
+.home-h22{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:500!important;font-size:22px!important;color:#1A1918!important;margin:0 0 12px!important;}
+.home-body{font-family:Manrope,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.6!important;color:#1A1918!important;margin:0!important;}
+.home-eyebrow{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#625B55!important;margin:0 0 12px!important;}
+.home-text-link{font-family:Manrope,sans-serif!important;font-size:15px!important;font-weight:600!important;color:#1A1918!important;text-decoration:none!important;}
 .home-text-link:hover{color:#B6452C!important;}
 .home-row-head{display:flex!important;justify-content:space-between!important;align-items:baseline!important;gap:16px!important;margin-bottom:28px!important;flex-wrap:wrap!important;}
 .home-btn-outline{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:52px!important;padding:0 22px!important;border:1px solid #241C18!important;background:transparent!important;color:#241C18!important;font-family:Manrope,sans-serif!important;font-size:15px!important;font-weight:600!important;border-radius:0!important;text-decoration:none!important;box-sizing:border-box!important;}
@@ -9846,8 +9846,8 @@ p.home-hero-photo-caption {
 
 .home-trust{background:#EDE3D3!important;padding:36px 20px!important;margin:0 0 56px!important;}
 .home-trust-inner{max-width:1240px!important;margin:0 auto!important;display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:24px!important;}
-.home-trust-num{font-family:'Cormorant Garamond',Georgia,serif!important;font-size:32px!important;color:#2A211C!important;line-height:1.1!important;}
-.home-trust-label{font-family:'Manrope', sans-serif!important;font-size:12px!important;color:#6B5D52!important;margin-top:8px!important;line-height:1.4!important;}
+.home-trust-num{font-family:'Cormorant Garamond',Georgia,serif!important;font-size:32px!important;color:#1A1918!important;line-height:1.1!important;}
+.home-trust-label{font-family:'Manrope', sans-serif!important;font-size:12px!important;color:#625B55!important;margin-top:8px!important;line-height:1.4!important;}
 @media(max-width:700px){.home-trust-inner{grid-template-columns:1fr 1fr!important;}}
 
 .home-stock{margin-bottom:64px!important;}
@@ -9855,13 +9855,13 @@ p.home-hero-photo-caption {
 .home-stock-img{display:block!important;aspect-ratio:4/5!important;overflow:hidden!important;background:#EDE3D3!important;}
 .home-stock-img img{width:100%!important;height:100%!important;object-fit:cover!important;}
 .home-stock-meta{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#B6452C!important;margin:12px 0 6px!important;}
-.home-stock-price{font-family:Manrope,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.6!important;color:#2A211C!important;margin:0 0 4px!important;}
-.home-stock-mat{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#6B5D52!important;margin:0 0 14px!important;}
+.home-stock-price{font-family:Manrope,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.6!important;color:#1A1918!important;margin:0 0 4px!important;}
+.home-stock-mat{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#625B55!important;margin:0 0 14px!important;}
 .home-stock-card .home-btn-outline{width:100%!important;}
 @media(max-width:900px){.home-stock-grid{grid-template-columns:1fr!important;}}
 
 .home-pick{margin-bottom:64px!important;}
-.home-pick-note{font-family:Manrope,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.6!important;color:#2A211C!important;margin:0!important;max-width:360px!important;text-align:right!important;}
+.home-pick-note{font-family:Manrope,sans-serif!important;font-size:17px!important;font-weight:400!important;line-height:1.6!important;color:#1A1918!important;margin:0!important;max-width:360px!important;text-align:right!important;}
 .home-pick-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:20px!important;}
 .home-pick-tile{position:relative!important;display:block!important;aspect-ratio:3/4!important;overflow:hidden!important;text-decoration:none!important;background:#241C18!important;}
 .home-pick-tile img{width:100%!important;height:100%!important;object-fit:cover!important;}
@@ -9871,7 +9871,7 @@ p.home-hero-photo-caption {
 
 .home-process{margin-bottom:64px!important;}
 .home-process-top{display:grid!important;grid-template-columns:1fr 1fr!important;gap:24px!important;margin-bottom:24px!important;align-items:start!important;}
-.home-process-lead{font-family:Manrope,sans-serif!important;font-size:17px!important;line-height:1.6!important;color:#2A211C!important;margin:0!important;}
+.home-process-lead{font-family:Manrope,sans-serif!important;font-size:17px!important;line-height:1.6!important;color:#1A1918!important;margin:0!important;}
 .home-process-grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:16px!important;}
 .home-process-card{aspect-ratio:4/5!important;overflow:hidden!important;background:#EDE3D3!important;}
 .home-process-card img{width:100%!important;height:100%!important;object-fit:cover!important;}
@@ -9881,8 +9881,8 @@ p.home-hero-photo-caption {
 .home-author-inner{display:grid!important;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important;gap:40px!important;align-items:center!important;}
 .home-author-photo{aspect-ratio:4/5!important;overflow:hidden!important;}
 .home-author-photo img{width:100%!important;height:100%!important;object-fit:cover!important;}
-.home-author-role,.home-author-loc{font-family:Manrope,sans-serif!important;font-size:17px!important;color:#2A211C!important;margin:6px 0!important;}
-.home-author-quote{font-family:'Cormorant Garamond',Georgia,serif!important;font-style:italic!important;font-size:22px!important;color:#2A211C!important;margin:18px 0!important;border-left:2px solid #B6452C!important;padding-left:14px!important;}
+.home-author-role,.home-author-loc{font-family:Manrope,sans-serif!important;font-size:17px!important;color:#1A1918!important;margin:6px 0!important;}
+.home-author-quote{font-family:'Cormorant Garamond',Georgia,serif!important;font-style:italic!important;font-size:22px!important;color:#1A1918!important;margin:18px 0!important;border-left:2px solid #B6452C!important;padding-left:14px!important;}
 .home-author-text .home-body{margin:0 0 22px!important;}
 @media(max-width:800px){.home-author-inner{grid-template-columns:1fr!important;}}
 
@@ -9890,7 +9890,7 @@ p.home-hero-photo-caption {
 .home-buy-steps{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:28px!important;margin:28px 0 36px!important;}
 .home-buy-extra{display:grid!important;grid-template-columns:1.2fr .8fr!important;gap:28px!important;background:#EDE3D3!important;padding:28px!important;margin-bottom:28px!important;}
 .home-ship-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px 24px!important;margin-top:12px!important;}
-.home-ship-grid p{font-family:Manrope,sans-serif!important;font-size:17px!important;line-height:1.6!important;color:#2A211C!important;margin:0 0 8px!important;}
+.home-ship-grid p{font-family:Manrope,sans-serif!important;font-size:17px!important;line-height:1.6!important;color:#1A1918!important;margin:0 0 8px!important;}
 .home-buy-cert img{width:100%!important;max-height:220px!important;object-fit:contain!important;margin-top:12px!important;}
 .home-buy-cta{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:16px 24px!important;}
 @media(max-width:800px){.home-buy-steps,.home-buy-extra{grid-template-columns:1fr!important;}}
@@ -9898,9 +9898,9 @@ p.home-hero-photo-caption {
 .home-events-new{margin-bottom:72px!important;}
 .home-events-list{display:grid!important;gap:18px!important;margin-bottom:12px!important;}
 .home-event-row{display:block!important;text-decoration:none!important;padding:14px 0!important;border-bottom:1px solid #E5DFD4!important;}
-.home-event-date{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#6B5D52!important;margin:0 0 6px!important;}
-.home-event-name{font-family:Manrope,sans-serif!important;font-size:22px!important;font-weight:400!important;line-height:1.6!important;color:#2A211C!important;margin:0 0 4px!important;}
-.home-event-desc{font-family:Manrope,sans-serif!important;font-size:17px!important;line-height:1.6!important;color:#2A211C!important;margin:0!important;}
+.home-event-date{font-family:'Manrope', sans-serif!important;font-size:12px!important;letter-spacing: 0.04em;text-transform:uppercase!important;color:#625B55!important;margin:0 0 6px!important;}
+.home-event-name{font-family:Manrope,sans-serif!important;font-size:22px!important;font-weight:400!important;line-height:1.6!important;color:#1A1918!important;margin:0 0 4px!important;}
+.home-event-desc{font-family:Manrope,sans-serif!important;font-size:17px!important;line-height:1.6!important;color:#1A1918!important;margin:0!important;}
 .home-awards-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:20px!important;margin-top:24px!important;}
 .home-award-card{background:#EDE3D3!important;padding:24px!important;}
 @media(max-width:800px){.home-awards-grid{grid-template-columns:1fr!important;}}
@@ -9912,21 +9912,21 @@ p.home-hero-eyebrow {
   font-weight: 600 !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 h1.home-hero-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 55px !important;
   line-height: 1.08 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 p.home-hero-lead {
   font-family: Manrope, sans-serif !important;
   font-size: 17px !important;
   font-weight: 400 !important;
   line-height: 1.6 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 section.home-trust {
   background: #EDE3D3 !important;
@@ -9947,14 +9947,14 @@ section.home-trust {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 55px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.05 !important;
 }
 .home-trust-label {
   font-family: 'Manrope', sans-serif !important;
   font-size: 12px !important;
   font-weight: 600 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin-top: 10px !important;
   line-height: 1.45 !important;
 }
@@ -9980,7 +9980,7 @@ section.home-author {
   display: inline-block !important;
   padding-bottom: 8px !important;
   margin-bottom: 16px !important;
-  background-image: linear-gradient(#2A211C, #2A211C) !important;
+  background-image: linear-gradient(#1A1918, #1A1918) !important;
   background-position: left bottom !important;
   background-repeat: no-repeat !important;
   background-size: 100% 1px !important;
@@ -10141,15 +10141,15 @@ a.brand-logo {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 600 !important;
   font-size: 32px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   letter-spacing: normal;
   text-decoration: none !important;
 }
 .nav-how-to-buy,
 a.nav-link-btn.nav-how-to-buy {
   background: transparent !important;
-  color: #2A211C !important;
-  border: 1px solid #2A211C !important;
+  color: #1A1918 !important;
+  border: 1px solid #1A1918 !important;
   border-radius: 0 !important;
   font-family: Manrope, sans-serif !important;
   font-weight: 500 !important;
@@ -10202,19 +10202,19 @@ a.nav-link-btn.nav-how-to-buy {
   color: #B6452C !important;
   margin: 12px 0 4px !important;
 }
-.home-pick-status.is-sold { color: #6B5D52 !important; }
+.home-pick-status.is-sold { color: #625B55 !important; }
 .home-pick-price {
   font-family: Manrope, sans-serif !important;
   font-size: 17px !important;
   line-height: 1.6 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 8px !important;
   white-space: nowrap !important;
 }
 .home-pick-footnote {
   font-family: Manrope, sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 16px 0 0 !important;
 }
 .home-awards-photos {
@@ -10239,7 +10239,7 @@ a.nav-link-btn.nav-how-to-buy {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   line-height: 1.5 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 10px 0 0 !important;
 }
 @media (max-width: 800px) {
@@ -10262,7 +10262,7 @@ a.nav-link-btn.nav-how-to-buy {
   font-style: italic !important;
   font-size: clamp(22px, 2.4vw, 28px) !important;
   line-height: 1.35 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 16px !important;
   max-width: 820px !important;
   border: none !important;
@@ -10273,7 +10273,7 @@ a.nav-link-btn.nav-how-to-buy {
   font-size: 12px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
 }
 .home-process-valentin { margin-bottom: 120px !important; }
@@ -10315,7 +10315,7 @@ a.nav-link-btn.nav-how-to-buy {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   line-height: 1.55 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 14px !important;
 }
 .home-pv-side .home-body { margin: 0 0 20px !important; }
@@ -10352,7 +10352,7 @@ a.nav-link-btn.nav-how-to-buy {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   background: none !important;
   border: none !important;
   border-bottom: 2px solid transparent !important;
@@ -10362,9 +10362,9 @@ a.nav-link-btn.nav-how-to-buy {
   white-space: nowrap !important;
   border-radius: 0 !important;
 }
-.works-tab:hover { color: #2A211C !important; }
+.works-tab:hover { color: #1A1918 !important; }
 .works-tab.is-active {
-  color: #2A211C !important;
+  color: #1A1918 !important;
   border-bottom-color: #B6452C !important;
 }
 a.works-tab { display: inline-block !important; }
@@ -10411,7 +10411,7 @@ a.works-tab { display: inline-block !important; }
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   line-height: 1.55 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .home-pv-below .home-body {
   margin: 0 0 20px !important;
@@ -10429,7 +10429,7 @@ a.works-tab { display: inline-block !important; }
   font-size: 13px !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   margin: 8px 0 28px !important;
 }
@@ -10465,7 +10465,7 @@ a.works-tab { display: inline-block !important; }
   aspect-ratio: 1 !important;
   overflow: hidden !important;
 }
-.pd-thumb.is-active { border-color: #2A211C !important; }
+.pd-thumb.is-active { border-color: #1A1918 !important; }
 .pd-thumb img {
   width: 100% !important;
   height: 100% !important;
@@ -10480,7 +10480,7 @@ a.works-tab { display: inline-block !important; }
   font-size: 12px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 12px !important;
 }
 .pd-dot {
@@ -10495,13 +10495,13 @@ a.works-tab { display: inline-block !important; }
   font-weight: 400 !important;
   font-size: 56px !important;
   line-height: 1.05 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 6px !important;
 }
 .pd-subtitle {
   font-family: Manrope, sans-serif !important;
   font-size: 16px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 18px !important;
 }
 .pd-price { margin: 0 0 22px !important; display: flex !important; align-items: baseline !important; gap: 12px !important; flex-wrap: wrap !important; }
@@ -10509,12 +10509,12 @@ a.works-tab { display: inline-block !important; }
   font-family: Manrope, sans-serif !important;
   font-size: 28px !important;
   font-weight: 600 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .pd-price-rub {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 .pd-actions { margin-bottom: 28px !important; }
 .pd-btn-primary {
@@ -10551,7 +10551,7 @@ a.works-tab { display: inline-block !important; }
 .pd-reply {
   font-family: Manrope, sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 10px 0 0 !important;
   text-align: center !important;
 }
@@ -10568,13 +10568,13 @@ a.works-tab { display: inline-block !important; }
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
 }
 .pd-specs dd {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
 }
 .pd-acc details {
@@ -10585,7 +10585,7 @@ a.works-tab { display: inline-block !important; }
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   font-weight: 600 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   cursor: pointer !important;
   list-style: none !important;
 }
@@ -10594,7 +10594,7 @@ a.works-tab { display: inline-block !important; }
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.55 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 8px 0 0 !important;
 }
 .pd-about { margin: 40px 0 80px !important; }
@@ -10602,7 +10602,7 @@ a.works-tab { display: inline-block !important; }
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 32px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 24px !important;
 }
 .pd-about-grid {
@@ -10615,7 +10615,7 @@ a.works-tab { display: inline-block !important; }
   font-family: Manrope, sans-serif !important;
   font-size: 16px !important;
   line-height: 1.65 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 16px !important;
 }
 .pd-about-photo {
@@ -10881,12 +10881,12 @@ html body .product-detail .pd-specs dt {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 html body .product-detail .pd-specs dd {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 @media (max-width: 900px) {
   html body main > section.container.product-detail,
@@ -10912,7 +10912,7 @@ html body .product-detail .pd-specs dd {
 .pd-price-note {
   font-family: Manrope, sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 6px 0 18px !important;
   line-height: 1.4 !important;
 }
@@ -10930,7 +10930,7 @@ html body .product-detail .pd-specs dd {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   font-weight: 600 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   cursor: pointer !important;
   list-style: none !important;
 }
@@ -10942,7 +10942,7 @@ html body .product-detail .pd-specs dd {
   top: 0 !important;
   font-size: 18px !important;
   font-weight: 400 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   line-height: 1.2 !important;
 }
 .pd-acc details[open] summary::after {
@@ -10955,12 +10955,12 @@ html body .product-detail .pd-specs dd {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.4 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 4px 0 !important;
 }
 .pd-acc-body strong {
   font-weight: 600 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 .pd-other {
   margin: 0 0 120px !important;
@@ -10969,7 +10969,7 @@ html body .product-detail .pd-specs dd {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 32px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 24px !important;
 }
 .pd-other-grid {
@@ -10997,7 +10997,7 @@ html body .product-detail .pd-specs dd {
 .pd-other-num {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 2px !important;
 }
 .pd-other-status {
@@ -11009,7 +11009,7 @@ html body .product-detail .pd-specs dd {
 .pd-other-price {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
 }
 @media (max-width: 900px) {
@@ -11072,10 +11072,10 @@ html body .product-detail .pd-other-grid {
 .ex-crumbs {
   font-family: 'Manrope', sans-serif !important;
   font-size: 11px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 20px !important;
 }
-.ex-crumbs a { color: #6B5D52 !important; text-decoration: none !important; }
+.ex-crumbs a { color: #625B55 !important; text-decoration: none !important; }
 .ex-crumbs a:hover { color: #B6452C !important; }
 .ex-crumbs-sep { margin: 0 6px !important; opacity: 0.6 !important; }
 .ex-kicker {
@@ -11104,7 +11104,7 @@ html body .product-detail .pd-other-grid {
 .ex-status {
   display: inline-block !important;
   background: #EDE3D3 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   font-family: Manrope, sans-serif !important;
   font-size: 13px !important;
   padding: 6px 12px !important;
@@ -11165,13 +11165,13 @@ html body .product-detail .pd-other-grid {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
 }
 .ex-specs dd {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
 }
 .ex-btn-outline {
@@ -11195,7 +11195,7 @@ html body .product-detail .pd-other-grid {
   display: inline-block !important;
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   border-bottom: 1px solid transparent !important;
 }
@@ -11223,7 +11223,7 @@ html body .product-detail .pd-other-grid {
   font-family: Manrope, sans-serif !important;
   font-size: 16px !important;
   line-height: 1.7 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
   max-width: 820px !important;
 }
@@ -11232,7 +11232,7 @@ html body .product-detail .pd-other-grid {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 32px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 28px !important;
 }
 .ex-recog-grid {
@@ -11267,14 +11267,14 @@ html body .product-detail .pd-other-grid {
   font-size: 16px !important;
   font-weight: 600 !important;
   line-height: 1.45 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 10px !important;
 }
 .ex-recog-meta {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.5 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
 }
 
@@ -11300,13 +11300,13 @@ html body .product-detail .pd-other-grid {
 .ex-other-name {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: 18px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 4px !important;
 }
 .ex-other-status {
   font-family: Manrope, sans-serif !important;
   font-size: 13px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
 }
 
@@ -11451,7 +11451,7 @@ body.page-cube .home-hero-split {
   min-height: 100vh !important;
   background: #F8F7F4 !important;
   overflow: hidden !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   box-sizing: border-box !important;
 }
 
@@ -11473,7 +11473,7 @@ body.page-cube .home-hero-split {
   font-size: 16px !important;
   letter-spacing: normal;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   justify-self: start !important;
   opacity: 0.85 !important;
@@ -11488,15 +11488,15 @@ body.page-cube .home-hero-split {
   font-size: 12px !important;
   font-weight: 500 !important;
   letter-spacing: normal;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   text-decoration: none !important;
   border-bottom: 1px solid transparent !important;
   padding-bottom: 2px !important;
   transition: color 0.25s ease, border-color 0.25s ease !important;
 }
 .cube-nav a:hover {
-  color: #2A211C !important;
-  border-bottom-color: #2A211C !important;
+  color: #1A1918 !important;
+  border-bottom-color: #1A1918 !important;
 }
 .cube-top-right {
   justify-self: end !important;
@@ -11508,13 +11508,13 @@ body.page-cube .home-hero-split {
   font-family: 'Manrope', sans-serif !important;
   font-size: 11px !important;
   letter-spacing: 0.04em;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
-.cube-lang a { color: #6B5D52 !important; text-decoration: none !important; }
+.cube-lang a { color: #625B55 !important; text-decoration: none !important; }
 .cube-link {
   font-family: Manrope, sans-serif !important;
   font-size: 12px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   letter-spacing: normal;
 }
@@ -11525,7 +11525,7 @@ body.page-cube .home-hero-split {
   font-family: Manrope, sans-serif !important;
   font-size: 12px !important;
   letter-spacing: normal;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   cursor: pointer !important;
   justify-self: end !important;
   grid-column: 3 !important;
@@ -11595,7 +11595,7 @@ body.page-cube .home-hero-split {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   max-width: 55% !important;
 }
 .cube-scroll {
@@ -11603,11 +11603,11 @@ body.page-cube .home-hero-split {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
 }
-.cube-scroll:hover { color: #2A211C !important; }
+.cube-scroll:hover { color: #1A1918 !important; }
 .cube-anchor { height: 0 !important; width: 0 !important; overflow: hidden !important; }
 
 @media (max-width: 900px) {
@@ -11739,14 +11739,14 @@ html body.page-cube main {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 10px !important;
 }
 .expo-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: clamp(28px, 3vw, 40px) !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
 }
 
@@ -11823,7 +11823,7 @@ html body.page-cube main {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 8px !important;
 }
 .expo-mat,
@@ -11831,13 +11831,13 @@ html body.page-cube main {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.55 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 4px !important;
 }
 .expo-avail {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 14px 0 10px !important;
 }
 .expo-badge {
@@ -11846,7 +11846,7 @@ html body.page-cube main {
   font-size: 10px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   border: 1px solid #DCCFBD !important;
   padding: 5px 10px !important;
   margin: 0 0 14px !important;
@@ -11855,9 +11855,9 @@ html body.page-cube main {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
 }
 .expo-cta:hover { color: #B6452C !important; border-bottom-color: #B6452C !important; }
@@ -11869,7 +11869,7 @@ html body.page-cube main {
 .expo-all {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   letter-spacing: normal;
 }
@@ -12000,14 +12000,14 @@ html body .cube-expo .expo-kicker {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 8px !important;
 }
 html body .cube-expo .expo-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: clamp(28px, 3vw, 40px) !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
   text-transform: none !important;
 }
@@ -12043,7 +12043,7 @@ html body .cube-expo .lookbook-num {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 6px !important;
 }
 html body .cube-expo .lookbook-status {
@@ -12051,15 +12051,15 @@ html body .cube-expo .lookbook-status {
   font-size: 14px !important;
   margin: 0 0 8px !important;
 }
-html body .cube-expo .lookbook-status.is-open { color: #2A211C !important; }
-html body .cube-expo .lookbook-status.is-sold { color: #6B5D52 !important; }
+html body .cube-expo .lookbook-status.is-open { color: #1A1918 !important; }
+html body .cube-expo .lookbook-status.is-sold { color: #625B55 !important; }
 html body .cube-expo .lookbook-cta {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
 }
 html body .cube-expo .lookbook-cta:hover {
@@ -12075,9 +12075,9 @@ html body .cube-expo .lookbook-discuss {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 3px !important;
 }
 html body .cube-expo .lookbook-discuss:hover {
@@ -12124,7 +12124,7 @@ html body .cube-craft .craft-kicker {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 20px !important;
 }
 html body .cube-craft .craft-epigraph {
@@ -12132,7 +12132,7 @@ html body .cube-craft .craft-epigraph {
   font-weight: 400 !important;
   font-size: clamp(26px, 3.2vw, 40px) !important;
   line-height: 1.3 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 auto 64px !important;
   max-width: 18em !important;
   text-align: center !important;
@@ -12163,14 +12163,14 @@ html body .cube-craft .craft-step-num {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 10px !important;
 }
 html body .cube-craft .craft-step-text {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.65 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
   max-width: 36em !important;
 }
@@ -12198,22 +12198,22 @@ html body .cube-craft .craft-atelier-title {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-weight: 500 !important;
   font-size: 28px !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 10px !important;
 }
 html body .cube-craft .craft-atelier-sub {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 18px !important;
 }
 html body .cube-craft .craft-atelier-link {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
 }
 html body .cube-craft .craft-atelier-link:hover {
@@ -12226,7 +12226,7 @@ html body .cube-craft .craft-atelier-quote {
   font-weight: 400 !important;
   font-size: clamp(18px, 1.8vw, 22px) !important;
   line-height: 1.45 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 !important;
   border: none !important;
   padding: 0 !important;
@@ -12281,7 +12281,7 @@ html body .cube-recog .recog-kicker {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 48px !important;
 }
 html body .cube-recog .recog-wings {
@@ -12295,7 +12295,7 @@ html body .cube-recog .recog-section-label {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 20px !important;
 }
 html body .cube-recog .recog-item {
@@ -12306,14 +12306,14 @@ html body .cube-recog .recog-item-year {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 6px !important;
 }
 html body .cube-recog .recog-item-title {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 6px !important;
   line-height: 1.4 !important;
 }
@@ -12321,7 +12321,7 @@ html body .cube-recog .recog-item-text {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.6 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 !important;
   max-width: 36em !important;
 }
@@ -12331,9 +12331,9 @@ html body .cube-recog .recog-pdf {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
 }
 html body .cube-recog .recog-pdf:hover {
@@ -12346,7 +12346,7 @@ html body .cube-recog .recog-spine {
   display: flex !important;
   justify-content: center !important;
   padding-top: 8px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 html body .cube-recog .recog-wire {
   width: 56px !important;
@@ -12358,7 +12358,7 @@ html body .cube-recog .recog-manifest {
   font-family: 'Cormorant Garamond', Georgia, serif !important;
   font-size: clamp(18px, 1.7vw, 22px) !important;
   line-height: 1.45 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 32px !important;
 }
 html body .cube-recog .recog-right-rule {
@@ -12370,7 +12370,7 @@ html body .cube-recog .recog-collab {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.65 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 16px !important;
   max-width: 36em !important;
 }
@@ -12378,9 +12378,9 @@ html body .cube-recog .recog-designers {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
 }
 html body .cube-recog .recog-designers:hover {
@@ -12413,29 +12413,29 @@ html body .cube-recog .recog-event-tag {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 8px !important;
 }
 html body .cube-recog .recog-event-date {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 4px !important;
 }
 html body .cube-recog .recog-event-place {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 8px !important;
 }
 html body .cube-recog .recog-event-link {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   font-weight: 500 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding-bottom: 2px !important;
 }
 html body .cube-recog .recog-event-link:hover {
@@ -12446,7 +12446,7 @@ html body .cube-recog .recog-visit-text {
   font-family: Manrope, sans-serif !important;
   font-size: 14px !important;
   line-height: 1.65 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 14px !important;
   max-width: 36em !important;
 }
@@ -12486,7 +12486,7 @@ html body .cube-cta .cta-quote {
   font-weight: 400 !important;
   font-size: clamp(26px, 3.4vw, 40px) !important;
   line-height: 1.25 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 28px !important;
   text-transform: uppercase !important;
   letter-spacing: normal;
@@ -12494,7 +12494,7 @@ html body .cube-cta .cta-quote {
 html body .cube-cta .cta-lead {
   font-family: Manrope, sans-serif !important;
   font-size: 15px !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 28px !important;
 }
 html body .cube-cta .cta-actions {
@@ -12539,7 +12539,7 @@ html body .cube-cta .cta-phone {
   font-family: 'Manrope', sans-serif !important;
   font-size: 14px !important;
   letter-spacing: 0.04em;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
   margin-bottom: 36px !important;
 }
@@ -12549,7 +12549,7 @@ html body .cube-cta .cta-foot {
   font-size: 11px !important;
   letter-spacing: 0.04em;
   text-transform: uppercase !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   margin: 0 0 56px !important;
   line-height: 1.6 !important;
 }
@@ -14860,7 +14860,7 @@ html body.page-cube .cube-recog .recog-photo-placeholder {
   padding: 12px !important;
   background: linear-gradient(135deg, #EEEAE3 0%, #E6E0D7 100%) !important;
   border: 1px dashed #B9AEA1 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
   text-align: center !important;
   box-sizing: border-box !important;
 }
@@ -14967,7 +14967,7 @@ html body footer.site-footer .footer-brand {
 }
 html body footer.site-footer .footer-about {
   margin: 0 0 16px !important;
-  color: #34312E !important;
+  color: #625B55 !important;
   font-size: 13px !important;
   line-height: 1.55 !important;
 }
@@ -15044,7 +15044,7 @@ html body footer.site-footer .footer-copy,
 html body footer.site-footer .footer-legal,
 html body footer.site-footer .footer-legal a {
   margin: 0 !important;
-  color: #4A4641 !important;
+  color: #625B55 !important;
   font-size: 12px !important;
   line-height: 1.5 !important;
 }
@@ -15275,7 +15275,7 @@ html body.page-home .lookbook-card .lookbook-price-rub {
   font-size: 12px !important;
   font-weight: 400 !important;
   line-height: 1.4 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 html body.page-home .lookbook-meta {
   font-family: 'Manrope', sans-serif !important;
@@ -15293,7 +15293,7 @@ html body.page-home .cube-craft .craft-epigraph {
   line-height: 1.45 !important;
   text-align: left !important;
   max-width: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin-left: 0 !important;
   margin-right: 0 !important;
 }
@@ -15303,7 +15303,7 @@ html body.page-home .cube-craft .craft-atelier-quote {
   font-weight: 400 !important;
   font-size: clamp(18px, 1.8vw, 22px) !important;
   line-height: 1.45 !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* Process steps. */
@@ -15328,7 +15328,7 @@ html body.page-home .cube-recog .recog-section-label {
   line-height: 1.2 !important;
   letter-spacing: normal !important;
   text-transform: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   margin: 0 0 20px !important;
 }
 html body.page-home .cube-recog .recog-item-title {
@@ -15338,7 +15338,7 @@ html body.page-home .cube-recog .recog-item-title {
   line-height: 1.4 !important;
   letter-spacing: normal !important;
   text-transform: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 html body.page-home .cube-recog .recog-item-text,
 html body.page-home .cube-recog .recog-event-place {
@@ -15346,7 +15346,7 @@ html body.page-home .cube-recog .recog-event-place {
   font-size: 16px !important;
   font-weight: 400 !important;
   line-height: 1.6 !important;
-  color: #6B5D52 !important;
+  color: #625B55 !important;
 }
 html body.page-home .cube-recog .recog-item-year,
 html body.page-home .cube-recog .recog-event-tag,
@@ -15437,7 +15437,7 @@ html body.page-home .cube-recog .recog-event-date {
   line-height: 1.45 !important;
   letter-spacing: normal !important;
   text-transform: none !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
 }
 
 /* One consistent treatment for exhibition, event, archive and workshop links. */
@@ -15451,9 +15451,9 @@ html body.page-home .cube-recog .recog-pdf {
   font-weight: 500 !important;
   line-height: 1.45 !important;
   letter-spacing: normal !important;
-  color: #2A211C !important;
+  color: #1A1918 !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #2A211C !important;
+  border-bottom: 1px solid #1A1918 !important;
   padding: 0 0 2px !important;
 }
 html body.page-home .cube-recog .recog-item-more:hover,
@@ -16071,9 +16071,9 @@ html body main a.btn-telegram:hover,
 html body main a.btn-telegram:focus-visible,
 html body .work-detail-info a.btn-telegram:hover,
 html body main button.btn-telegram:hover {
-  background: #2A211C !important;
-  background-color: #2A211C !important;
-  border-color: #2A211C !important;
+  background: #1A1918 !important;
+  background-color: #1A1918 !important;
+  border-color: #1A1918 !important;
   color: #F7F6F2 !important;
   -webkit-text-fill-color: #F7F6F2 !important;
 }
@@ -16097,9 +16097,9 @@ html body main a.btn-telegram:hover,
 html body main a.btn-telegram:focus-visible,
 html body .work-detail-info a.btn-telegram:hover,
 html body main button.btn-telegram:hover {
-  background: #2A211C !important;
-  background-color: #2A211C !important;
-  border-color: #2A211C !important;
+  background: #1A1918 !important;
+  background-color: #1A1918 !important;
+  border-color: #1A1918 !important;
   color: #F7F6F2 !important;
   -webkit-text-fill-color: #F7F6F2 !important;
 }

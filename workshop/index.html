@@ -52,7 +52,7 @@
 }
   </script>
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/css/style.css?v=2168">
+  <link rel="stylesheet" href="/css/style.css?v=2169">
 
 
 
@@ -857,9 +857,9 @@ footer a[href^="mailto:"],
     cursor: pointer !important;
     pointer-events: auto !important;
     padding: 8px 14px !important;
-    border: 1px solid #2A211C !important;
+    border: 1px solid #1A1918 !important;
     background: #fff !important;
-    color: #2A211C !important;
+    color: #1A1918 !important;
     font-size: 13px !important;
     text-transform: uppercase !important;
     font-family: inherit !important;
@@ -1001,7 +1001,7 @@ html body.page-contacts a.btn-tg-solid {
 </style>
 
 <script>document.documentElement.classList.add('bc-js');</script>
-<link rel="stylesheet" href="/css/bc-hero.css?v=b71d115">
+<link rel="stylesheet" href="/css/bc-hero.css?v=b71d116">
 <style id="bc-works-grid-match">
 html body.bc-inner-nav main .bw-v2-wrap {
   width: 100% !important;
@@ -1228,7 +1228,7 @@ html body.bc-inner-nav main .works-six-grid.bw-v2-grid a.bw-v2-card-btn {
   transition: background-color 0.2s ease !important;
 }
 html body.bc-inner-nav main .works-six-grid.bw-v2-grid a.bw-v2-card-btn:hover {
-  background: #2A211C !important;
+  background: #1A1918 !important;
 }
 
 /* Тёмный баннер Telegram 65/35 */
@@ -1412,7 +1412,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       font-weight: 500;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: #8A3F1B;
+      color: #B6452C;
       margin-bottom: 12px;
     }
     #bc-workshop-v2 .ws-title {
@@ -1628,7 +1628,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       padding-bottom: 2px;
       transition: color 0.2s ease, border-color 0.2s ease;
     }
-    #bc-workshop-v2 .ws-link-quiet:hover { color: #8A3F1B; border-color: #8A3F1B; }
+    #bc-workshop-v2 .ws-link-quiet:hover { color: #B6452C; border-color: #B6452C; }
 
     /* 4. Финальный визит */
     #bc-workshop-v2 .ws-visit {
@@ -1721,6 +1721,126 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     }
   }
 </style>
+  <style id="bc-type-palette-unified">
+  /* 1. H2 заголовки разделов (включая тёмные баннеры): 36px, Cormorant Garamond 500 */
+  html body main h2:not(.recog-section-label),
+  html body h2.bc-context-title,
+  html body h2.bc-visit-title,
+  html body h2.bw-v2-tg-title,
+  html body h2.ev-v2-feat-title,
+  html body h2.ev-v2-studio-title,
+  html body h2.ex-v2-sec-title,
+  html body h2.curators-section-title,
+  html body h2.ct-sec-title,
+  html body h2.ws-visit-title {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 500 !important;
+    font-size: 36px !important;
+    line-height: 1.16 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    color: #1A1918 !important;
+  }
+
+  /* Светлый H2 внутри тёмных баннеров — тоже 36px */
+  html body .bc-visit-band h2.bc-visit-title,
+  html body .bw-v2-tg-banner h2.bw-v2-tg-title,
+  html body .ev-v2-studio h2.ev-v2-studio-title {
+    color: #F7F6F2 !important;
+    -webkit-text-fill-color: #F7F6F2 !important;
+  }
+
+  /* 2. H3 заголовки карточек: везде Manrope 18px / 600 */
+  html body main h3,
+  html body h3.bw-v2-name,
+  html body h3.ev-v2-card-title,
+  html body h3.ct-col-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 18px !important;
+    line-height: 1.35 !important;
+    text-transform: none !important;
+    font-style: normal !important;
+    letter-spacing: -0.01em !important;
+    color: #1A1918 !important;
+  }
+
+  /* 3. Единый стиль надзаголовков (eyebrow), дат и подзаголовка 188/200: Manrope 12px / 500, uppercase, 0.6px, #625B55 */
+  html body .bc-context-kicker,
+  html body .bc-context-kicker > span,
+  html body .bc-expo-kicker,
+  html body .cube-recog .recog-v2-head .recog-section-label,
+  html body .bw-v2-tg-kicker,
+  html body .pd-v2-subtitle,
+  html body .pd-v2-specs dt,
+  html body .ex-v2-kicker,
+  html body .ex-v2-sec-kicker,
+  html body .ex-v2-box-kicker,
+  html body .ex-v2-metric-label,
+  html body .ev-v2-kicker,
+  html body .ev-v2-feat-date,
+  html body .ev-v2-card-date,
+  html body .ev-v2-card-date > span,
+  html body .ws-kicker,
+  html body .ws-sec-kicker,
+  html body .ct-kicker,
+  html body .ct-label,
+  .ct-modal-card .ct-kicker,
+  .ct-modal-card .ct-label {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 12px !important;
+    font-style: normal !important;
+    line-height: 1.4 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.6px !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+  }
+
+  /* Надзаголовки и подписи внутри тёмных блоков */
+  html body .bw-v2-tg-banner .bw-v2-tg-kicker,
+  html body .ev-v2-studio .ev-v2-studio-kicker {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.6px !important;
+    color: rgba(247, 246, 242, 0.7) !important;
+    -webkit-text-fill-color: rgba(247, 246, 242, 0.7) !important;
+  }
+
+  /* 4. Кнопка терракотового акцента — строго #B6452C без градиентов */
+  html body .ct-btn-terracotta,
+  .ct-modal-card .ct-btn-terracotta {
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+    background-image: none !important;
+    border-color: #B6452C !important;
+    color: #F7F6F2 !important;
+  }
+  html body .ct-btn-terracotta:hover,
+  .ct-modal-card .ct-btn-terracotta:hover {
+    background: #B6452C !important;
+    opacity: 0.9;
+  }
+
+  @media (max-width: 899px) {
+    html body main h2:not(.recog-section-label),
+    html body h2.bc-context-title,
+    html body h2.bc-visit-title,
+    html body h2.bw-v2-tg-title,
+    html body h2.ev-v2-feat-title,
+    html body h2.ev-v2-studio-title,
+    html body h2.ex-v2-sec-title,
+    html body h2.curators-section-title,
+    html body h2.ct-sec-title,
+    html body h2.ws-visit-title {
+      font-size: clamp(26px, 5.5vw, 34px) !important;
+      line-height: 1.18 !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 
@@ -1780,7 +1900,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
             <div class="ws-step-photo">
               <picture><source srcset="/images/workshop/process-01.webp?v=7" type="image/webp"><img src="/images/workshop/process-01.jpg?v=7" alt="Природный берёзовый сувель до обработки" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-01.jpg?v=3'"></picture>
             </div>
-            <h2 class="ws-step-title">01 · Отбор материала</h2>
+            <p class="ws-step-title">01 · Отбор материала</p>
             <p class="ws-step-desc">Поиск редкого нароста с плотным мраморным переплетением волокон.</p>
           </article>
 
@@ -1788,7 +1908,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
             <div class="ws-step-photo">
               <picture><source srcset="/images/workshop/process-02.webp?v=7" type="image/webp"><img src="/images/workshop/process-02.jpg?v=7" alt="Вываривание сувеля в солевом растворе" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-02.jpg?v=3'"></picture>
             </div>
-            <h2 class="ws-step-title">02 · Вываривание</h2>
+            <p class="ws-step-title">02 · Вываривание</p>
             <p class="ws-step-desc">8 часов в солевом растворе и месяцы сушки для каменной стабильности формы.</p>
           </article>
 
@@ -1796,7 +1916,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
             <div class="ws-step-photo">
               <picture><source srcset="/images/workshop/process-03.webp?v=7" type="image/webp"><img src="/images/workshop/process-03.jpg?v=7" alt="Ручная резьба, шлифовка и обжиг огнём" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-03.jpg?v=3'"></picture>
             </div>
-            <h2 class="ws-step-title">03 · Резьба и обжиг</h2>
+            <p class="ws-step-title">03 · Резьба и обжиг</p>
             <p class="ws-step-desc">Восемь этапов шлифовки и финальный обжиг огнём без грамма краски.</p>
           </article>
         </div>
@@ -2290,7 +2410,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       '<div class="bc-field bc-consent-row" style="width:100%;margin:0 0 12px 0;">' +
       '<label for="bc-consent" class="bc-consent-label" style="display:grid;grid-template-columns:18px 1fr;column-gap:10px;align-items:start;width:100%;margin:0;cursor:pointer;line-height:1.4;">' +
       '<input type="checkbox" id="bc-consent" name="consent" style="width:16px;height:16px;margin:2px 0 0 0;padding:0;">' +
-      '<span>Согласен(на) на <a href="/privacy/" target="_blank" rel="noopener" style="color:#2A211C;text-decoration:underline">обработку персональных данных</a></span></label>' +
+      '<span>Согласен(на) на <a href="/privacy/" target="_blank" rel="noopener" style="color:#1A1918;text-decoration:underline">обработку персональных данных</a></span></label>' +
       '<p id="bc-consent-hint" class="bc-consent-hint" style="margin:8px 0 0 28px;">Отметьте согласие, чтобы отправить заявку</p></div>' +
       '<button type="submit" class="bc-submit-btn" id="bc-submit" disabled>Отправить заявку</button>' +
       '<p class="bc-modal-alt" style="text-align:center;margin-top:14px;line-height:1.5;">' +

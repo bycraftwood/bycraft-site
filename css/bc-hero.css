@@ -1,6 +1,6 @@
 /* BYCRAFT: Вход + Hero (генерируется update_site.py) */
 :root{
-  --bc-paper:#F7F6F2;--bc-ink:#1A1918;--bc-ember:#8A3F1B;--bc-nav-h:64px;
+  --bc-paper:#F7F6F2;--bc-ink:#1A1918;--bc-ember:#B6452C;--bc-nav-h:64px;
   --bc-chip-h:44px;                      /* единая высота кнопки и подписи к фото */
   --bc-chip-w:20.5rem;                   /* запасная ширина; точную ставит скрипт по ширине подписи */
   --bc-edge:clamp(16px,2.4vw,40px);      /* общий отступ от низа: кнопка и подпись на одной линии */
@@ -84,10 +84,10 @@
   text-decoration:none;transition:background-color .3s ease}
 .bc-cta:visited{color:var(--bc-paper)}
 @media (hover:hover){
-  .bc-cta:hover{background:#2A211C;color:var(--bc-paper)}
+  .bc-cta:hover{background:#1A1918;color:var(--bc-paper)}
 }
-.bc-cta:active{background:#2A211C;color:var(--bc-paper)}
-.bc-cta:focus-visible{outline:2px solid var(--bc-ink);outline-offset:4px;background:#2A211C;color:var(--bc-paper)}
+.bc-cta:active{background:#1A1918;color:var(--bc-paper)}
+.bc-cta:focus-visible{outline:2px solid var(--bc-ink);outline-offset:4px;background:#1A1918;color:var(--bc-paper)}
 
 /* Видео-блок */
 .bc-hero__media{order:-1;position:relative;margin:0 16px;height:clamp(280px,46vh,520px);height:clamp(280px,46svh,520px);
