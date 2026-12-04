@@ -1367,16 +1367,32 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       }
     }
     #bc-workshop-v2 .ws-crumbs {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      color: #625B55;
-      margin-bottom: 28px;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center !important;
+      justify-content: flex-start !important;
+      gap: 8px !important;
+      width: auto !important;
+      max-width: 100% !important;
+      position: static !important;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 12px !important;
+      line-height: 1.4 !important;
+      color: #625B55 !important;
+      margin: 0 0 28px 0 !important;
+      padding: 0 !important;
     }
-    #bc-workshop-v2 .ws-crumbs a { color: #625B55; }
-    #bc-workshop-v2 .ws-crumbs a:hover { color: #1A1918; }
-    #bc-workshop-v2 .ws-crumbs span:last-child { color: #1A1918; font-weight: 500; }
+    #bc-workshop-v2 .ws-crumbs a,
+    #bc-workshop-v2 .ws-crumbs span {
+      display: inline-block !important;
+      width: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      flex: 0 0 auto !important;
+    }
+    #bc-workshop-v2 .ws-crumbs a { color: #625B55 !important; }
+    #bc-workshop-v2 .ws-crumbs a:hover { color: #1A1918 !important; }
+    #bc-workshop-v2 .ws-crumbs span:last-child { color: #1A1918 !important; font-weight: 500 !important; }
 
     #bc-workshop-v2 .ws-intro-grid {
       display: grid;
@@ -1475,19 +1491,25 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       object-fit: cover !important;
       object-position: center !important;
     }
+    #bc-workshop-v2 .ws-dark-triptych-band h2.ws-step-title,
     #bc-workshop-v2 .ws-step-title {
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #F7F6F2;
-      margin-bottom: 6px;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 12px !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.08em !important;
+      text-transform: uppercase !important;
+      color: #F7F6F2 !important;
+      -webkit-text-fill-color: #F7F6F2 !important;
+      margin: 0 0 6px 0 !important;
     }
+    #bc-workshop-v2 .ws-dark-triptych-band p.ws-step-desc,
     #bc-workshop-v2 .ws-step-desc {
-      font-size: 14px;
-      line-height: 1.55;
-      color: rgba(247, 246, 242, 0.72);
-      max-width: 34ch;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 14px !important;
+      line-height: 1.55 !important;
+      color: rgba(247, 246, 242, 0.7) !important;
+      -webkit-text-fill-color: rgba(247, 246, 242, 0.7) !important;
+      max-width: 34ch !important;
     }
 
     /* 3. Второй блок: Видео (без полос) + Цитата (2 колонки: 5 + 7) */
