@@ -2487,7 +2487,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
   }
 </style>
   <style id="bc-header-v2-style">
-  /* === ШАПКА V2: ЦЕНТРОВАНИЕ МЕНЮ, СКРОЛЛ, СОСТОЯНИЯ, МОБИЛЬНОЕ МЕНЮ, ДОСТУПНОСТЬ === */
+  /* === ШАПКА V2: ДЕСКТОП + ПОЛНОЭКРАННОЕ МОБИЛЬНОЕ МЕНЮ + КОМПАКТНЫЙ COOKIE === */
   html body header.bc-nav,
   html body.page-home header.bc-nav,
   html body.bc-inner-nav header.bc-nav {
@@ -2512,7 +2512,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     transform: none !important;
     transition: transform 250ms ease, background-color 250ms ease, backdrop-filter 250ms ease, -webkit-backdrop-filter 250ms ease, border-color 250ms ease !important;
     box-sizing: border-box !important;
-    z-index: 999 !important;
+    z-index: 2000000 !important;
   }
 
   html body header.bc-nav.is-scrolled,
@@ -2541,13 +2541,9 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     transform: translateY(-100%) !important;
   }
 
-  /* Видимая рамка :focus-visible 2px терракотовая, отступ 3px */
+  /* Навигация с клавиатуры */
   html body header.bc-nav a:focus-visible,
-  html body header.bc-nav button:focus-visible,
-  html body.page-home header.bc-nav a:focus-visible,
-  html body.page-home header.bc-nav button:focus-visible,
-  html body.bc-inner-nav header.bc-nav a:focus-visible,
-  html body.bc-inner-nav header.bc-nav button:focus-visible {
+  html body header.bc-nav button:focus-visible {
     outline: 2px solid #B5603F !important;
     outline-offset: 3px !important;
   }
@@ -2567,13 +2563,13 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     margin: 0 !important;
     padding: 0 !important;
     flex-shrink: 0 !important;
+    position: relative !important;
+    z-index: 2000002 !important;
   }
 
-  /* Меню строго по центру сетки (десктоп >= 900px) */
+  /* Десктоп: меню по центру */
   @media (min-width: 900px) {
-    html body header.bc-nav .bc-nav__menu,
-    html body.page-home header.bc-nav .bc-nav__menu,
-    html body.bc-inner-nav header.bc-nav .bc-nav__menu {
+    html body header.bc-nav #bc-menu {
       display: flex !important;
       align-items: center !important;
       justify-content: flex-end !important;
@@ -2582,9 +2578,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       padding: 0 !important;
     }
 
-    html body header.bc-nav .bc-nav__menu ul,
-    html body.page-home header.bc-nav .bc-nav__menu ul,
-    html body.bc-inner-nav header.bc-nav .bc-nav__menu ul {
+    html body header.bc-nav #bc-menu ul {
       position: absolute !important;
       left: 50% !important;
       top: 50% !important;
@@ -2600,10 +2594,8 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     }
   }
 
-  /* Состояния пунктов меню на десктопе */
-  html body header.bc-nav .bc-nav__menu ul a,
-  html body.page-home header.bc-nav .bc-nav__menu ul a,
-  html body.bc-inner-nav header.bc-nav .bc-nav__menu ul a {
+  /* Состояния пунктов меню (десктоп) */
+  html body header.bc-nav #bc-menu ul a {
     position: relative !important;
     display: inline-block !important;
     padding: 10px 0 !important;
@@ -2615,7 +2607,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     -webkit-text-fill-color: #1A1918 !important;
     text-decoration: none !important;
   }
-  html body header.bc-nav .bc-nav__menu ul a::after {
+  html body header.bc-nav #bc-menu ul a::after {
     content: "" !important;
     position: absolute !important;
     left: 0 !important;
@@ -2628,14 +2620,14 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     transition: transform 250ms ease !important;
   }
   @media (hover: hover) {
-    html body header.bc-nav .bc-nav__menu ul a:hover::after {
+    html body header.bc-nav #bc-menu ul a:hover::after {
       transform: scaleX(1) !important;
     }
   }
-  html body header.bc-nav .bc-nav__menu ul a:focus-visible::after {
+  html body header.bc-nav #bc-menu ul a:focus-visible::after {
     transform: scaleX(1) !important;
   }
-  html body header.bc-nav .bc-nav__menu ul a[aria-current="page"]::after {
+  html body header.bc-nav #bc-menu ul a[aria-current="page"]::after {
     transform: scaleX(1) !important;
     transition: none !important;
     background: #B5603F !important;
@@ -2643,10 +2635,8 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     height: 1px !important;
   }
 
-  /* EN / RU: 12px, 500, 0.06em, текущий #1A1918/600, второй #8A847E/500 */
-  html body header.bc-nav .bc-nav__menu .bc-lang,
-  html body.page-home header.bc-nav .bc-nav__menu .bc-lang,
-  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang {
+  /* EN / RU */
+  html body header.bc-nav #bc-menu .bc-lang {
     display: inline-flex !important;
     align-items: center !important;
     gap: 6px !important;
@@ -2658,12 +2648,8 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     line-height: 1 !important;
     letter-spacing: 0.06em !important;
   }
-  html body header.bc-nav .bc-nav__menu .bc-lang a,
-  html body header.bc-nav .bc-nav__menu .bc-lang span,
-  html body.page-home header.bc-nav .bc-nav__menu .bc-lang a,
-  html body.page-home header.bc-nav .bc-nav__menu .bc-lang span,
-  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang a,
-  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang span {
+  html body header.bc-nav #bc-menu .bc-lang a,
+  html body header.bc-nav #bc-menu .bc-lang span {
     font-family: 'Manrope', sans-serif !important;
     font-size: 12px !important;
     font-weight: 500 !important;
@@ -2675,26 +2661,22 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     border-bottom: none !important;
     text-decoration: none !important;
   }
-  html body header.bc-nav .bc-nav__menu .bc-lang a,
-  html body.page-home header.bc-nav .bc-nav__menu .bc-lang a,
-  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang a {
+  html body header.bc-nav #bc-menu .bc-lang a {
     color: #8A847E !important;
     -webkit-text-fill-color: #8A847E !important;
     opacity: 1 !important;
     transition: color 200ms ease !important;
   }
-  html body header.bc-nav .bc-nav__menu .bc-lang a:hover {
+  html body header.bc-nav #bc-menu .bc-lang a:hover {
     color: #1A1918 !important;
     -webkit-text-fill-color: #1A1918 !important;
   }
-  html body header.bc-nav .bc-nav__menu .bc-lang .bc-lang__sep {
+  html body header.bc-nav #bc-menu .bc-lang .bc-lang__sep {
     color: #8A847E !important;
     -webkit-text-fill-color: #8A847E !important;
     opacity: 0.6 !important;
   }
-  html body header.bc-nav .bc-nav__menu .bc-lang [aria-current],
-  html body.page-home header.bc-nav .bc-nav__menu .bc-lang [aria-current],
-  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang [aria-current] {
+  html body header.bc-nav #bc-menu .bc-lang [aria-current] {
     font-weight: 600 !important;
     color: #1A1918 !important;
     -webkit-text-fill-color: #1A1918 !important;
@@ -2704,9 +2686,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
   }
 
   /* Кнопка Telegram-канал */
-  html body header.bc-nav a.bc-nav__tg,
-  html body.page-home header.bc-nav a.bc-nav__tg,
-  html body.bc-inner-nav header.bc-nav a.bc-nav__tg {
+  html body header.bc-nav #bc-menu a.bc-nav__tg {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -2731,9 +2711,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     box-sizing: border-box !important;
     transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease !important;
   }
-  html body header.bc-nav a.bc-nav__tg:hover,
-  html body.page-home header.bc-nav a.bc-nav__tg:hover,
-  html body.bc-inner-nav header.bc-nav a.bc-nav__tg:hover {
+  html body header.bc-nav #bc-menu a.bc-nav__tg:hover {
     background: #1A1918 !important;
     background-color: #1A1918 !important;
     color: #F7F6F2 !important;
@@ -2741,7 +2719,25 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     border-color: #1A1918 !important;
   }
 
-  /* === МОБИЛЬНАЯ ВЕРСИЯ (<= 899px): ПОЛНОЭКРАННОЕ МЕНЮ #F7F6F2, 300ms, ОПТИЧЕСКОЕ ВЫРАВНИВАНИЕ === */
+  /* Cookie-баннер всегда под открытым меню */
+  html body .cookie-banner,
+  html body .cookie-banner--v2,
+  html body #cookieBanner {
+    z-index: 900000 !important;
+    background: #F7F6F2 !important;
+    background-color: #F7F6F2 !important;
+    border: 1px solid #E5E2DC !important;
+  }
+
+  /* Запрет прокрутки фона при открытом меню */
+  html.bc-menu-open,
+  html.bc-menu-open body {
+    overflow: hidden !important;
+    height: 100% !important;
+    overscroll-behavior: none !important;
+  }
+
+  /* === МОБИЛЬНАЯ ВЕРСИЯ (<= 899px) === */
   @media (max-width: 899px) {
     html body header.bc-nav,
     html body.page-home header.bc-nav,
@@ -2750,23 +2746,20 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       min-height: 64px !important;
       padding-left: 22px !important;
       padding-right: 22px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
     }
 
-    /* Когда меню открыто: сплошной непрозрачный #F7F6F2 */
+    /* Убираем backdrop-filter и transform на открытой шапке, чтобы position: fixed; inset: 0 работал от всего экрана */
     html body header.bc-nav.is-open,
     html body.page-home header.bc-nav.is-open,
     html body.bc-inner-nav header.bc-nav.is-open {
-      background: #F7F6F2 !important;
-      background-color: #F7F6F2 !important;
+      transform: none !important;
       -webkit-backdrop-filter: none !important;
       backdrop-filter: none !important;
-      border-bottom: 1px solid rgba(26, 25, 24, 0.08) !important;
+      background: #F7F6F2 !important;
+      background-color: #F7F6F2 !important;
+      transition: none !important;
     }
 
-    /* 7. Логотип 22px и бургер 44x44 по одной оптической средней линии */
     html body header.bc-nav .bc-nav__brand,
     html body.page-home header.bc-nav .bc-nav__brand,
     html body.bc-inner-nav header.bc-nav .bc-nav__brand {
@@ -2778,9 +2771,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       transform: translateY(1px) !important;
     }
 
-    html body header.bc-nav .bc-nav__toggle,
-    html body.page-home header.bc-nav .bc-nav__toggle,
-    html body.bc-inner-nav header.bc-nav .bc-nav__toggle {
+    html body header.bc-nav .bc-nav__toggle {
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
@@ -2790,6 +2781,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       margin: 0 -11px 0 0 !important;
       padding: 0 !important;
       flex-shrink: 0 !important;
+      z-index: 2000002 !important;
     }
     html body header.bc-nav .bc-nav__toggle i {
       position: absolute !important;
@@ -2808,46 +2800,49 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       transform: translateY(-3.25px) rotate(-45deg) !important;
     }
 
-    /* 6. Меню на весь экран, фон #F7F6F2 непрозрачный, плавно за 300ms */
-    html.bc-js body header.bc-nav .bc-nav__menu,
-    html body header.bc-nav .bc-nav__menu,
-    html.bc-js body.page-home header.bc-nav .bc-nav__menu,
-    html.bc-js body.bc-inner-nav header.bc-nav .bc-nav__menu {
+    /* 1. Полноэкранное непрозрачное меню position: fixed; inset: 0; #F7F6F2 */
+    html body header.bc-nav #bc-menu,
+    html.bc-js body header.bc-nav #bc-menu,
+    html.bc-js body.page-home header.bc-nav #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav #bc-menu {
       display: flex !important;
       flex-direction: column !important;
       justify-content: flex-start !important;
       align-items: flex-start !important;
       position: fixed !important;
-      top: 64px !important;
-      left: 0 !important;
+      inset: 0 !important;
+      top: 0 !important;
       right: 0 !important;
-      width: 100% !important;
-      height: calc(100dvh - 64px) !important;
-      max-height: calc(100vh - 64px) !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      width: 100vw !important;
+      height: 100vh !important;
+      height: 100dvh !important;
+      max-height: none !important;
       overflow-y: auto !important;
       background: #F7F6F2 !important;
       background-color: #F7F6F2 !important;
       -webkit-backdrop-filter: none !important;
       backdrop-filter: none !important;
-      padding: 32px 22px max(28px, env(safe-area-inset-bottom)) !important;
+      padding: 96px 22px max(32px, env(safe-area-inset-bottom)) !important;
       margin: 0 !important;
       box-shadow: none !important;
       box-sizing: border-box !important;
-      z-index: 998 !important;
+      z-index: 2000001 !important;
       transition: opacity 300ms ease, transform 300ms ease, visibility 300ms ease !important;
     }
 
-    html.bc-js body header.bc-nav:not(.is-open) .bc-nav__menu,
-    html body header.bc-nav:not(.is-open) .bc-nav__menu {
+    html body header.bc-nav:not(.is-open) #bc-menu,
+    html.bc-js body header.bc-nav:not(.is-open) #bc-menu {
       display: flex !important;
       opacity: 0 !important;
       visibility: hidden !important;
       pointer-events: none !important;
-      transform: translateY(-8px) !important;
+      transform: translateY(-10px) !important;
     }
 
-    html.bc-js body header.bc-nav.is-open .bc-nav__menu,
-    html body header.bc-nav.is-open .bc-nav__menu {
+    html body header.bc-nav.is-open #bc-menu,
+    html.bc-js body header.bc-nav.is-open #bc-menu {
       display: flex !important;
       opacity: 1 !important;
       visibility: visible !important;
@@ -2855,10 +2850,8 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       transform: translateY(0) !important;
     }
 
-    /* Пункты: Cormorant Garamond 500, 36px, 1.2, расстояние 8px */
-    html body header.bc-nav .bc-nav__menu ul,
-    html body.page-home header.bc-nav .bc-nav__menu ul,
-    html body.bc-inner-nav header.bc-nav .bc-nav__menu ul {
+    /* 2. Пункты меню: Cormorant Garamond 500, 36px, 1.2, отступ 8px */
+    html body header.bc-nav #bc-menu ul {
       position: static !important;
       transform: none !important;
       display: flex !important;
@@ -2870,14 +2863,12 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       padding: 0 !important;
       list-style: none !important;
     }
-    html body header.bc-nav .bc-nav__menu ul li {
+    html body header.bc-nav #bc-menu ul li {
       width: 100% !important;
       margin: 0 !important;
       padding: 0 !important;
     }
-    html body header.bc-nav .bc-nav__menu ul a,
-    html body.page-home header.bc-nav .bc-nav__menu ul a,
-    html body.bc-inner-nav header.bc-nav .bc-nav__menu ul a {
+    html body header.bc-nav #bc-menu ul a {
       display: inline-flex !important;
       align-items: center !important;
       gap: 12px !important;
@@ -2891,10 +2882,10 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       color: #1A1918 !important;
       -webkit-text-fill-color: #1A1918 !important;
     }
-    html body header.bc-nav .bc-nav__menu ul a::after {
+    html body header.bc-nav #bc-menu ul a::after {
       display: none !important;
     }
-    html body header.bc-nav .bc-nav__menu ul a[aria-current="page"]::before {
+    html body header.bc-nav #bc-menu ul a[aria-current="page"]::before {
       content: "" !important;
       display: inline-block !important;
       width: 7px !important;
@@ -2904,26 +2895,76 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       flex-shrink: 0 !important;
     }
 
-    /* Внизу: EN/RU и кнопка Telegram на всю ширину */
-    html body header.bc-nav .bc-nav__menu .bc-lang,
-    html body.page-home header.bc-nav .bc-nav__menu .bc-lang,
-    html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang {
+    /* 3. Низ меню: EN/RU и кнопка Telegram на всю ширину, высота 48px, отступ снизу 32px */
+    html body header.bc-nav #bc-menu .bc-lang {
       display: flex !important;
       align-items: center !important;
       width: 100% !important;
       margin: auto 0 0 0 !important;
-      padding: 24px 0 0 0 !important;
+      padding: 20px 0 0 0 !important;
       border-top: 1px solid rgba(26, 25, 24, 0.12) !important;
       font-size: 12px !important;
       letter-spacing: 0.06em !important;
     }
-    html body header.bc-nav a.bc-nav__tg,
-    html body.page-home header.bc-nav a.bc-nav__tg,
-    html body.bc-inner-nav header.bc-nav a.bc-nav__tg {
+    html body header.bc-nav #bc-menu a.bc-nav__tg {
       width: 100% !important;
-      height: 44px !important;
+      height: 48px !important;
       margin: 14px 0 0 0 !important;
+      padding: 0 16px !important;
       flex-shrink: 0 !important;
+    }
+
+    /* 4. Компактный cookie-баннер на телефоне: текст 1-2 строки, кнопки в ряд высотой 40px */
+    html body .cookie-banner,
+    html body .cookie-banner--v2,
+    html body #cookieBanner {
+      left: 12px !important;
+      right: 12px !important;
+      bottom: max(10px, env(safe-area-inset-bottom)) !important;
+      width: auto !important;
+      max-width: none !important;
+      max-height: none !important;
+      overflow: visible !important;
+      margin: 0 !important;
+      padding: 12px !important;
+      background: #F7F6F2 !important;
+      border: 1px solid #E5E2DC !important;
+      z-index: 900000 !important;
+    }
+    html body .cookie-banner__text strong {
+      display: none !important;
+    }
+    html body .cookie-banner__text p {
+      margin: 0 0 10px 0 !important;
+      font-size: 12px !important;
+      line-height: 1.35 !important;
+      color: #625B55 !important;
+      display: -webkit-box !important;
+      -webkit-line-clamp: 2 !important;
+      -webkit-box-orient: vertical !important;
+      overflow: hidden !important;
+    }
+    html body .cookie-banner__actions {
+      position: static !important;
+      display: flex !important;
+      flex-direction: row !important;
+      flex-wrap: nowrap !important;
+      gap: 8px !important;
+      padding: 0 !important;
+      background: transparent !important;
+    }
+    html body .cookie-banner__actions .cookie-btn,
+    html body .cookie-banner__actions #cookieAcceptAll,
+    html body .cookie-banner__actions #cookieConfigure {
+      flex: 1 1 0 !important;
+      height: 40px !important;
+      min-height: 40px !important;
+      padding: 0 10px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      font-size: 12px !important;
+      white-space: nowrap !important;
     }
   }
 </style>
@@ -3825,6 +3866,7 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
   var nav = document.querySelector('header.bc-nav');
   if (!nav) return;
   var btn = nav.querySelector('.bc-nav__toggle');
+  var menu = nav.querySelector('#bc-menu');
   var lastY = window.scrollY || window.pageYOffset || 0;
   var ticking = false;
 
@@ -3854,11 +3896,9 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     if (btn) {
       btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     }
+    document.documentElement.classList.toggle('bc-menu-open', isOpen);
     if (isOpen) {
       nav.classList.remove('bc-nav--hidden');
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
     }
   }
 
@@ -3868,6 +3908,12 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
       attributeFilter: ['class']
     });
   }
+
+  document.addEventListener('touchmove', function (e) {
+    if (!nav.classList.contains('is-open')) return;
+    if (menu && menu.contains(e.target)) return;
+    e.preventDefault();
+  }, { passive: false });
 
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) {
