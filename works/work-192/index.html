@@ -2406,6 +2406,124 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     }
   }
 </style>
+  <style id="bc-header-v2-style">
+  /* 1. Логотип BYCRAFT: Cormorant Garamond 600, 26px (моб 22px), 0.14em, #1A1918 */
+  html body header.bc-nav .bc-nav__brand,
+  html body.page-home header.bc-nav .bc-nav__brand,
+  html body.bc-inner-nav header.bc-nav .bc-nav__brand {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 600 !important;
+    font-size: 26px !important;
+    line-height: 1 !important;
+    letter-spacing: 0.14em !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    text-transform: uppercase !important;
+  }
+
+  /* Компактные интервалы, чтобы меню + EN/RU + Telegram-канал помещались в одну строку */
+  html body header.bc-nav .bc-nav__menu {
+    gap: clamp(18px, 2.5vw, 40px) !important;
+  }
+  html body header.bc-nav .bc-nav__menu ul {
+    gap: clamp(16px, 2.2vw, 36px) !important;
+  }
+
+  /* 2. Активный пункт меню: тонкое терракотовое подчёркивание 1px #B6452C */
+  html body header.bc-nav .bc-nav__menu ul a[aria-current="page"] {
+    color: #1A1918 !important;
+  }
+  html body header.bc-nav .bc-nav__menu ul a[aria-current="page"]::after {
+    transform: scaleX(1) !important;
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+    height: 1px !important;
+  }
+
+  /* 3. Языковой переключатель: без линии под RU, только цвет и жирность */
+  html body header.bc-nav .bc-nav__menu .bc-lang {
+    margin-left: clamp(10px, 1.8vw, 28px) !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang [aria-current],
+  html body.page-home header.bc-nav .bc-nav__menu .bc-lang [aria-current],
+  html body.bc-inner-nav header.bc-nav .bc-nav__menu .bc-lang [aria-current] {
+    box-shadow: none !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
+    font-weight: 700 !important;
+    color: #1A1918 !important;
+    opacity: 1 !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang a {
+    font-weight: 500 !important;
+    color: #625B55 !important;
+    opacity: 0.78 !important;
+  }
+  html body header.bc-nav .bc-nav__menu .bc-lang a:hover {
+    color: #1A1918 !important;
+    opacity: 1 !important;
+  }
+
+  /* 4. Тихая контурная кнопка «Telegram-канал» справа */
+  html body header.bc-nav a.bc-nav__tg {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 34px !important;
+    padding: 0 14px !important;
+    border: 1px solid rgba(26, 25, 24, 0.28) !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease !important;
+  }
+  html body header.bc-nav a.bc-nav__tg:hover {
+    border-color: #1A1918 !important;
+    background: #1A1918 !important;
+    color: #F7F6F2 !important;
+    -webkit-text-fill-color: #F7F6F2 !important;
+  }
+
+  @media (max-width: 899px) {
+    html body header.bc-nav .bc-nav__brand,
+    html body.page-home header.bc-nav .bc-nav__brand,
+    html body.bc-inner-nav header.bc-nav .bc-nav__brand {
+      font-size: 22px !important;
+      letter-spacing: 0.14em !important;
+    }
+    html body header.bc-nav .bc-nav__menu ul a[aria-current="page"] {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+    }
+    html body header.bc-nav .bc-nav__menu ul a[aria-current="page"]::before {
+      content: "" !important;
+      display: inline-block !important;
+      width: 5px !important;
+      height: 5px !important;
+      border-radius: 50% !important;
+      background: #B6452C !important;
+      flex-shrink: 0 !important;
+    }
+    html body header.bc-nav .bc-nav__menu .bc-lang {
+      margin-left: 0 !important;
+    }
+    html body header.bc-nav a.bc-nav__tg {
+      margin-top: 8px !important;
+      height: 38px !important;
+      padding: 0 16px !important;
+    }
+  }
+</style>
 </head>
 <body class="page-work-192 bc-inner-nav">
 <header class="bc-nav">
@@ -2413,7 +2531,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   <button class="bc-nav__toggle" type="button" aria-expanded="false" aria-controls="bc-menu" aria-label="Открыть меню"><i></i><i></i></button>
   <nav class="bc-nav__menu" id="bc-menu" aria-label="Основная навигация">
     <ul>
-        <li><a href="/works/" aria-current="page">Работы</a></li>
+        <li><a aria-current="page" href="/works/">Работы</a></li>
         <li><a href="/workshop/">Мастерская</a></li>
         <li><a href="/events/">События</a></li>
         <li><a href="/contacts/">Контакты</a></li>
@@ -2421,6 +2539,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     <div class="bc-lang" role="group" aria-label="Язык / Language">
       <a href="/en/works/work-192/" hreflang="en" lang="en" aria-label="English version">EN</a><span class="bc-lang__sep" aria-hidden="true">/</span><span aria-current="true" lang="ru">RU</span>
     </div>
+    <a class="bc-nav__tg" href="https://t.me/bycraft" target="_blank" rel="noopener">Telegram-канал</a>
   </nav>
 </header>
 
