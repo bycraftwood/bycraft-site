@@ -2933,7 +2933,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
   }
 </style>
   <style id="bc-header-v2-style">
-  /* === ШАПКА V2: ДЕСКТОП + ПОЛНОЭКРАННОЕ МОБИЛЬНОЕ МЕНЮ + КОМПАКТНЫЙ COOKIE === */
+  /* === ШАПКА V2: ДЕСКТОП + БЕЗОПАСНОЕ ПОЛНОЭКРАННОЕ МОБИЛЬНОЕ МЕНЮ + КОМПАКТНЫЙ COOKIE === */
   html body header.bc-nav,
   html body.page-home header.bc-nav,
   html body.bc-inner-nav header.bc-nav {
@@ -2956,7 +2956,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     border-bottom: 1px solid transparent !important;
     box-shadow: none !important;
     transform: none !important;
-    transition: transform 250ms ease, background-color 250ms ease, backdrop-filter 250ms ease, -webkit-backdrop-filter 250ms ease, border-color 250ms ease !important;
+    transition: transform 250ms ease, background-color 250ms ease, border-color 250ms ease !important;
     box-sizing: border-box !important;
     z-index: 2000000 !important;
   }
@@ -2987,7 +2987,6 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     transform: translateY(-100%) !important;
   }
 
-  /* Навигация с клавиатуры */
   html body header.bc-nav a:focus-visible,
   html body header.bc-nav button:focus-visible {
     outline: 2px solid #B5603F !important;
@@ -3010,7 +3009,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     padding: 0 !important;
     flex-shrink: 0 !important;
     position: relative !important;
-    z-index: 2000002 !important;
+    z-index: 2000005 !important;
   }
 
   /* Десктоп: меню по центру */
@@ -3040,8 +3039,8 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     }
   }
 
-  /* Состояния пунктов меню (десктоп) */
-  html body header.bc-nav #bc-menu ul a {
+  /* Пункты меню (десктоп) */
+  html body header.bc-nav #bc-menu ul li a {
     position: relative !important;
     display: inline-block !important;
     padding: 10px 0 !important;
@@ -3053,7 +3052,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     -webkit-text-fill-color: #1A1918 !important;
     text-decoration: none !important;
   }
-  html body header.bc-nav #bc-menu ul a::after {
+  html body header.bc-nav #bc-menu ul li a::after {
     content: "" !important;
     position: absolute !important;
     left: 0 !important;
@@ -3066,14 +3065,14 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     transition: transform 250ms ease !important;
   }
   @media (hover: hover) {
-    html body header.bc-nav #bc-menu ul a:hover::after {
+    html body header.bc-nav #bc-menu ul li a:hover::after {
       transform: scaleX(1) !important;
     }
   }
-  html body header.bc-nav #bc-menu ul a:focus-visible::after {
+  html body header.bc-nav #bc-menu ul li a:focus-visible::after {
     transform: scaleX(1) !important;
   }
-  html body header.bc-nav #bc-menu ul a[aria-current="page"]::after {
+  html body header.bc-nav #bc-menu ul li a[aria-current="page"]::after {
     transform: scaleX(1) !important;
     transition: none !important;
     background: #B5603F !important;
@@ -3165,7 +3164,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     border-color: #1A1918 !important;
   }
 
-  /* Cookie-баннер всегда под открытым меню */
+  /* Cookie всегда ниже открытого меню */
   html body .cookie-banner,
   html body .cookie-banner--v2,
   html body #cookieBanner {
@@ -3175,11 +3174,10 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     border: 1px solid #E5E2DC !important;
   }
 
-  /* Запрет прокрутки фона при открытом меню */
+  /* Запрет прокрутки страницы под открытым меню */
   html.bc-menu-open,
   html.bc-menu-open body {
     overflow: hidden !important;
-    height: 100% !important;
     overscroll-behavior: none !important;
   }
 
@@ -3194,7 +3192,6 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       padding-right: 22px !important;
     }
 
-    /* Убираем backdrop-filter и transform на открытой шапке, чтобы position: fixed; inset: 0 работал от всего экрана */
     html body header.bc-nav.is-open,
     html body.page-home header.bc-nav.is-open,
     html body.bc-inner-nav header.bc-nav.is-open {
@@ -3215,6 +3212,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       line-height: 1 !important;
       letter-spacing: 0.14em !important;
       transform: translateY(1px) !important;
+      z-index: 2000005 !important;
     }
 
     html body header.bc-nav .bc-nav__toggle {
@@ -3227,7 +3225,9 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       margin: 0 -11px 0 0 !important;
       padding: 0 !important;
       flex-shrink: 0 !important;
-      z-index: 2000002 !important;
+      cursor: pointer !important;
+      touch-action: manipulation !important;
+      z-index: 2000005 !important;
     }
     html body header.bc-nav .bc-nav__toggle i {
       position: absolute !important;
@@ -3235,6 +3235,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       right: 11px !important;
       height: 1.5px !important;
       background: #1A1918 !important;
+      pointer-events: none !important;
       transition: transform 250ms ease !important;
     }
     html body header.bc-nav .bc-nav__toggle i:nth-child(1) { top: 18px !important; }
@@ -3246,11 +3247,34 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       transform: translateY(-3.25px) rotate(-45deg) !important;
     }
 
-    /* 1. Полноэкранное непрозрачное меню position: fixed; inset: 0; #F7F6F2 */
-    html body header.bc-nav #bc-menu,
-    html.bc-js body header.bc-nav #bc-menu,
-    html.bc-js body.page-home header.bc-nav #bc-menu,
-    html.bc-js body.bc-inner-nav header.bc-nav #bc-menu {
+    /* Закрытое меню: уведено за экран и не перехватывает нажатия */
+    html body header.bc-nav:not(.is-open) #bc-menu,
+    html.bc-js body header.bc-nav:not(.is-open) #bc-menu,
+    html.bc-js body.page-home header.bc-nav:not(.is-open) #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav:not(.is-open) #bc-menu {
+      display: flex !important;
+      flex-direction: column !important;
+      position: fixed !important;
+      inset: 0 !important;
+      top: 0 !important;
+      right: 0 !important;
+      bottom: 0 !important;
+      left: 0 !important;
+      width: 100vw !important;
+      height: 100dvh !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      z-index: -1 !important;
+      transform: translateX(100%) !important;
+      transition: opacity 300ms ease, visibility 300ms ease, transform 300ms ease !important;
+    }
+
+    /* Открытое меню: непрозрачное #F7F6F2 на весь экран (inset: 0) за 300ms */
+    html body header.bc-nav.is-open #bc-menu,
+    html.bc-js body header.bc-nav.is-open #bc-menu,
+    html.bc-js body.page-home header.bc-nav.is-open #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav.is-open #bc-menu {
       display: flex !important;
       flex-direction: column !important;
       justify-content: flex-start !important;
@@ -3274,30 +3298,18 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       margin: 0 !important;
       box-shadow: none !important;
       box-sizing: border-box !important;
-      z-index: 2000001 !important;
-      transition: opacity 300ms ease, transform 300ms ease, visibility 300ms ease !important;
-    }
-
-    html body header.bc-nav:not(.is-open) #bc-menu,
-    html.bc-js body header.bc-nav:not(.is-open) #bc-menu {
-      display: flex !important;
-      opacity: 0 !important;
-      visibility: hidden !important;
-      pointer-events: none !important;
-      transform: translateY(-10px) !important;
-    }
-
-    html body header.bc-nav.is-open #bc-menu,
-    html.bc-js body header.bc-nav.is-open #bc-menu {
-      display: flex !important;
       opacity: 1 !important;
       visibility: visible !important;
       pointer-events: auto !important;
-      transform: translateY(0) !important;
+      transform: translateX(0) !important;
+      z-index: 2000001 !important;
+      transition: opacity 300ms ease, visibility 300ms ease, transform 300ms ease !important;
     }
 
-    /* 2. Пункты меню: Cormorant Garamond 500, 36px, 1.2, отступ 8px */
-    html body header.bc-nav #bc-menu ul {
+    /* Пункты меню: Cormorant Garamond 500, 36px, 1.2, отступ 8px */
+    html body header.bc-nav #bc-menu ul,
+    html body.page-home header.bc-nav #bc-menu ul,
+    html body.bc-inner-nav header.bc-nav #bc-menu ul {
       position: static !important;
       transform: none !important;
       display: flex !important;
@@ -3314,7 +3326,9 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       margin: 0 !important;
       padding: 0 !important;
     }
-    html body header.bc-nav #bc-menu ul a {
+    html body header.bc-nav #bc-menu ul li a,
+    html body.page-home header.bc-nav #bc-menu ul li a,
+    html body.bc-inner-nav header.bc-nav #bc-menu ul li a {
       display: inline-flex !important;
       align-items: center !important;
       gap: 12px !important;
@@ -3328,10 +3342,10 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       color: #1A1918 !important;
       -webkit-text-fill-color: #1A1918 !important;
     }
-    html body header.bc-nav #bc-menu ul a::after {
+    html body header.bc-nav #bc-menu ul li a::after {
       display: none !important;
     }
-    html body header.bc-nav #bc-menu ul a[aria-current="page"]::before {
+    html body header.bc-nav #bc-menu ul li a[aria-current="page"]::before {
       content: "" !important;
       display: inline-block !important;
       width: 7px !important;
@@ -3341,7 +3355,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       flex-shrink: 0 !important;
     }
 
-    /* 3. Низ меню: EN/RU и кнопка Telegram на всю ширину, высота 48px, отступ снизу 32px */
+    /* Низ меню: EN/RU и кнопка Telegram на всю ширину, высота 48px */
     html body header.bc-nav #bc-menu .bc-lang {
       display: flex !important;
       align-items: center !important;
@@ -3360,7 +3374,7 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       flex-shrink: 0 !important;
     }
 
-    /* 4. Компактный cookie-баннер на телефоне: текст 1-2 строки, кнопки в ряд высотой 40px */
+    /* Компактный cookie-баннер на телефоне: 1-2 строки, кнопки в ряд 40px */
     html body .cookie-banner,
     html body .cookie-banner--v2,
     html body #cookieBanner {
@@ -4669,7 +4683,6 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
   var nav = document.querySelector('header.bc-nav');
   if (!nav) return;
   var btn = nav.querySelector('.bc-nav__toggle');
-  var menu = nav.querySelector('#bc-menu');
   var lastY = window.scrollY || window.pageYOffset || 0;
   var ticking = false;
 
@@ -4705,6 +4718,18 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     }
   }
 
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var before = nav.classList.contains('is-open');
+      setTimeout(function () {
+        if (nav.classList.contains('is-open') === before) {
+          nav.classList.toggle('is-open');
+          syncMenuState();
+        }
+      }, 0);
+    });
+  }
+
   if (typeof MutationObserver !== 'undefined') {
     new MutationObserver(syncMenuState).observe(nav, {
       attributes: true,
@@ -4712,16 +4737,10 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     });
   }
 
-  document.addEventListener('touchmove', function (e) {
-    if (!nav.classList.contains('is-open')) return;
-    if (menu && menu.contains(e.target)) return;
-    e.preventDefault();
-  }, { passive: false });
-
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) {
-      if (btn) btn.click();
-      else nav.classList.remove('is-open');
+      nav.classList.remove('is-open');
+      syncMenuState();
       if (btn) btn.focus();
     }
   });
