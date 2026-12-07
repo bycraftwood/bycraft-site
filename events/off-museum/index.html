@@ -1238,6 +1238,258 @@ html body.page-contacts a.btn-tg-solid {
     }
   }
 </style>
+  <style id="bc-grid-12-unified">
+  /* === ЕДИНАЯ 12/8/4-КОЛОНОЧНАЯ СЕТКА (1440px КОНТЕНТ / 1600px С ПОЛЯМИ) === */
+
+  /* 1. ДЕСКТОП (>= 1025px): 12 колонок, 1440px контента + 80px поля = 1600px, gap 24px */
+  html body .container,
+  html body main .container,
+  html body footer.site-footer > .container,
+  html body .site-footer > .container,
+  html body.bc-inner-nav main > .bw-v2-wrap,
+  html body.bc-inner-nav main > .ev-v2,
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-container,
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-container,
+  html body.bc-inner-nav main > section.ex-v2,
+  html body.bc-inner-nav > section.product-detail.pd-v2,
+  html body.bc-inner-nav main > section.product-detail.pd-v2,
+  html body.page-home .bc-hero,
+  html body.page-home main section.bc-context,
+  html body.page-home main section.cube-expo,
+  html body.page-home main section.cube-recog {
+    width: 100% !important;
+    max-width: 1600px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 80px !important;
+    padding-right: 80px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Вложенный контейнер не дублирует поля */
+  html body.bc-inner-nav main > .container > .container,
+  html body main .ws-dark-triptych-band .ws-container .ws-container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* Hero главной: без двойного отступа внутри столбцов */
+  html body.page-home .bc-hero {
+    column-gap: 24px !important;
+  }
+  html body.page-home .bc-hero .bc-hero__copy {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  html body.page-home .bc-hero .bc-hero__media {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  /* Шапка и полноширинные тёмные баннеры: фон на 100% экрана, контент по краям 1440px контейнера */
+  html body header.bc-nav,
+  html body.page-home header.bc-nav,
+  html body.bc-inner-nav header.bc-nav,
+  html body.page-home main section.bc-visit-band,
+  html body.bc-inner-nav main .bw-v2-tg-banner,
+  html body.bc-inner-nav main .ev-v2-studio {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: max(80px, calc(50% - 720px)) !important;
+    padding-right: max(80px, calc(50% - 720px)) !important;
+    box-sizing: border-box !important;
+  }
+  /* Тёмный блок в Мастерской: фон 100%, внутренний .ws-container сам ограничен 1600px */
+  html body main#bc-workshop-v2 .ws-dark-triptych-band {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Промежуток между колонками 24px на десктопе */
+  html body .g12,
+  html body .bc-context-grid,
+  html body .recog-upcoming-grid,
+  html body .bw-v2-grid,
+  html body .ev-v2-grid,
+  html body .ws-triptych,
+  html body .ws-video-spread,
+  html body .ct-grid-3,
+  html body .ct-grid-12,
+  html body .pd-v2-grid,
+  html body .pd-other-grid,
+  html body .ex-v2-other-grid,
+  html body .curator-works-grid,
+  html body .curator-diplomas-three-grid,
+  html body .map-continents-grid,
+  html body footer.site-footer .footer-grid-4,
+  html body .site-footer .footer-inner-grid {
+    column-gap: 24px !important;
+  }
+
+  /* Читаемая ширина абзацев: не шире 6-7 колонок (~60-70 знаков) */
+  html body main p:not(.ct-privacy-note):not(.bw-v2-count):not(.bc-hero__caption):not(.lookbook-meta):not(.lookbook-price):not(.pd-v2-price-val):not(.pd-other-price):not(.bc-hero__sig-status):not(.bc-hero__sig-price),
+  html body main .lead-text,
+  html body main .policy-page li,
+  html body main .curators-list li {
+    max-width: 65ch !important;
+  }
+
+  /* 2. ПЛАНШЕТ (768px — 1024px): 8 колонок, поля 40px, промежуток 20px */
+  @media (max-width: 1024px) and (min-width: 768px) {
+    html body .container,
+    html body main .container,
+    html body footer.site-footer > .container,
+    html body .site-footer > .container,
+    html body.bc-inner-nav main > .bw-v2-wrap,
+    html body.bc-inner-nav main > .ev-v2,
+    html body.bc-inner-nav main#bc-workshop-v2 .ws-container,
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-container,
+    html body.bc-inner-nav main > section.ex-v2,
+    html body.bc-inner-nav > section.product-detail.pd-v2,
+    html body.bc-inner-nav main > section.product-detail.pd-v2,
+    html body.page-home .bc-hero,
+    html body.page-home main section.bc-context,
+    html body.page-home main section.cube-expo,
+    html body.page-home main section.cube-recog,
+    html body header.bc-nav,
+    html body.page-home header.bc-nav,
+    html body.bc-inner-nav header.bc-nav,
+    html body header.bc-nav #bc-menu,
+    html body.page-home main section.bc-visit-band,
+    html body.bc-inner-nav main .bw-v2-tg-banner,
+    html body.bc-inner-nav main .ev-v2-studio {
+      padding-left: 40px !important;
+      padding-right: 40px !important;
+    }
+
+    html body.bc-inner-nav main > .container > .container {
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+    }
+
+    /* 8-колоночные сетки на планшете, gap 20px */
+    html body .g12,
+    html body .ct-grid-12 {
+      grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
+      gap: 20px !important;
+    }
+    html body .g12-span-12 {
+      grid-column: 1 / -1 !important;
+    }
+    html body .lookbook-card--span-7,
+    html body .lookbook-card--span-5,
+    html body .lookbook-card--span-4,
+    html body .ct-col-7,
+    html body .ct-col-5 {
+      grid-column: span 4 !important;
+    }
+    html body .bw-v2-grid,
+    html body .ev-v2-grid,
+    html body .ws-triptych,
+    html body .ct-grid-3,
+    html body .pd-other-grid,
+    html body .ex-v2-other-grid,
+    html body .curator-diplomas-three-grid,
+    html body .map-continents-grid,
+    html body footer.site-footer .footer-grid-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 20px !important;
+    }
+    html body .bc-context-grid,
+    html body .recog-upcoming-grid,
+    html body .ws-video-spread,
+    html body .pd-v2-grid,
+    html body .bc-hero {
+      gap: 20px !important;
+    }
+  }
+
+  /* Корректные интервалы в шапке на планшете с десктоп-меню (900px — 1024px) */
+  @media (min-width: 900px) and (max-width: 1024px) {
+    html body header.bc-nav #bc-menu ul {
+      gap: 18px !important;
+    }
+    html body header.bc-nav #bc-menu ul li a {
+      font-size: 14px !important;
+    }
+    html body header.bc-nav #bc-menu a.bc-nav__tg {
+      margin-left: 16px !important;
+      padding: 0 12px !important;
+    }
+  }
+
+  /* 3. МОБИЛЬНЫЙ (<= 767px): 4 колонки, поля 20px (шаг 4px), промежуток 16px */
+  @media (max-width: 767px) {
+    html body .container,
+    html body main .container,
+    html body footer.site-footer > .container,
+    html body .site-footer > .container,
+    html body.bc-inner-nav main > .bw-v2-wrap,
+    html body.bc-inner-nav main > .ev-v2,
+    html body.bc-inner-nav main#bc-workshop-v2 .ws-container,
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-container,
+    html body.bc-inner-nav main > section.ex-v2,
+    html body.bc-inner-nav > section.product-detail.pd-v2,
+    html body.bc-inner-nav main > section.product-detail.pd-v2,
+    html body.page-home .bc-hero,
+    html body.page-home main section.bc-context,
+    html body.page-home main section.cube-expo,
+    html body.page-home main section.cube-recog,
+    html body header.bc-nav,
+    html body.page-home header.bc-nav,
+    html body.bc-inner-nav header.bc-nav,
+    html body header.bc-nav #bc-menu,
+    html.bc-js body header.bc-nav #bc-menu,
+    html.bc-js body.page-home header.bc-nav #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav #bc-menu,
+    html body.page-home main section.bc-visit-band,
+    html body.bc-inner-nav main .bw-v2-tg-banner,
+    html body.bc-inner-nav main .ev-v2-studio {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+
+    html body.bc-inner-nav main > .container > .container {
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+    }
+
+    /* 4-колоночная мобильная сетка, промежуток 16px */
+    html body .g12,
+    html body .ct-grid-12 {
+      grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      gap: 16px !important;
+    }
+    html body .g12-span-12,
+    html body .lookbook-card--span-7,
+    html body .lookbook-card--span-5,
+    html body .lookbook-card--span-4,
+    html body .ct-col-7,
+    html body .ct-col-5,
+    html body .recog-upcoming-card {
+      grid-column: 1 / -1 !important;
+    }
+    html body .bc-context-grid,
+    html body .recog-upcoming-grid,
+    html body .bw-v2-grid,
+    html body .ev-v2-grid,
+    html body .ws-triptych,
+    html body .ws-video-spread,
+    html body .ct-grid-3,
+    html body .ct-grid-2,
+    html body .pd-v2-grid,
+    html body .pd-other-grid,
+    html body .ex-v2-other-grid,
+    html body .curator-works-grid,
+    html body .curator-diplomas-three-grid,
+    html body .map-continents-grid,
+    html body .bc-hero {
+      gap: 16px !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav">
