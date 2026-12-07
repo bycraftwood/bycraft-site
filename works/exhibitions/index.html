@@ -2004,7 +2004,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   }
 </style>
   <style id="bc-header-v2-style">
-  /* === ШАПКА V2: ДЕСКТОП + БЕЗОПАСНОЕ ПОЛНОЭКРАННОЕ МОБИЛЬНОЕ МЕНЮ + КОМПАКТНЫЙ COOKIE === */
+  /* === ШАПКА V2: ЕДИНЫЙ ДЕСКТОП + ПОЛНОЭКРАННОЕ МОБИЛЬНОЕ МЕНЮ + КОМПАКТНЫЙ COOKIE === */
   html body header.bc-nav,
   html body.page-home header.bc-nav,
   html body.bc-inner-nav header.bc-nav {
@@ -2026,7 +2026,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     backdrop-filter: none !important;
     border-bottom: 1px solid transparent !important;
     box-shadow: none !important;
-    transform: none !important;
+    overflow: visible !important;
     transition: transform 250ms ease, background-color 250ms ease, border-color 250ms ease !important;
     box-sizing: border-box !important;
     z-index: 2000000 !important;
@@ -2263,6 +2263,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       padding-right: 22px !important;
     }
 
+    /* При открытии шапки отключаем backdrop-filter/transform, чтобы inset:0 работал на весь экран */
     html body header.bc-nav.is-open,
     html body.page-home header.bc-nav.is-open,
     html body.bc-inner-nav header.bc-nav.is-open {
@@ -2286,7 +2287,9 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       z-index: 2000005 !important;
     }
 
-    html body header.bc-nav .bc-nav__toggle {
+    html body header.bc-nav .bc-nav__toggle,
+    html body.page-home header.bc-nav .bc-nav__toggle,
+    html body.bc-inner-nav header.bc-nav .bc-nav__toggle {
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
@@ -2297,6 +2300,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       padding: 0 !important;
       flex-shrink: 0 !important;
       cursor: pointer !important;
+      pointer-events: auto !important;
       touch-action: manipulation !important;
       z-index: 2000005 !important;
     }
@@ -2318,34 +2322,11 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       transform: translateY(-3.25px) rotate(-45deg) !important;
     }
 
-    /* Закрытое меню: уведено за экран и не перехватывает нажатия */
-    html body header.bc-nav:not(.is-open) #bc-menu,
-    html.bc-js body header.bc-nav:not(.is-open) #bc-menu,
-    html.bc-js body.page-home header.bc-nav:not(.is-open) #bc-menu,
-    html.bc-js body.bc-inner-nav header.bc-nav:not(.is-open) #bc-menu {
-      display: flex !important;
-      flex-direction: column !important;
-      position: fixed !important;
-      inset: 0 !important;
-      top: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      left: 0 !important;
-      width: 100vw !important;
-      height: 100dvh !important;
-      opacity: 0 !important;
-      visibility: hidden !important;
-      pointer-events: none !important;
-      z-index: -1 !important;
-      transform: translateX(100%) !important;
-      transition: opacity 300ms ease, visibility 300ms ease, transform 300ms ease !important;
-    }
-
-    /* Открытое меню: непрозрачное #F7F6F2 на весь экран (inset: 0) за 300ms */
-    html body header.bc-nav.is-open #bc-menu,
-    html.bc-js body header.bc-nav.is-open #bc-menu,
-    html.bc-js body.page-home header.bc-nav.is-open #bc-menu,
-    html.bc-js body.bc-inner-nav header.bc-nav.is-open #bc-menu {
+    /* Закрытое меню: полностью невидимо и не мешает кликам */
+    html body header.bc-nav #bc-menu,
+    html.bc-js body header.bc-nav #bc-menu,
+    html.bc-js body.page-home header.bc-nav #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav #bc-menu {
       display: flex !important;
       flex-direction: column !important;
       justify-content: flex-start !important;
@@ -2356,9 +2337,8 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       right: 0 !important;
       bottom: 0 !important;
       left: 0 !important;
-      width: 100vw !important;
-      height: 100vh !important;
-      height: 100dvh !important;
+      width: 100% !important;
+      height: 100% !important;
       max-height: none !important;
       overflow-y: auto !important;
       background: #F7F6F2 !important;
@@ -2369,12 +2349,22 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       margin: 0 !important;
       box-shadow: none !important;
       box-sizing: border-box !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      z-index: 2000001 !important;
+      transition: opacity 300ms ease, visibility 300ms ease !important;
+    }
+
+    /* Открытое меню: плавно появляется за 300ms поверх всего */
+    html body header.bc-nav.is-open #bc-menu,
+    html.bc-js body header.bc-nav.is-open #bc-menu,
+    html.bc-js body.page-home header.bc-nav.is-open #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav.is-open #bc-menu {
+      display: flex !important;
       opacity: 1 !important;
       visibility: visible !important;
       pointer-events: auto !important;
-      transform: translateX(0) !important;
-      z-index: 2000001 !important;
-      transition: opacity 300ms ease, visibility 300ms ease, transform 300ms ease !important;
     }
 
     /* Пункты меню: Cormorant Garamond 500, 36px, 1.2, отступ 8px */
@@ -3225,9 +3215,55 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 (function () {
   var nav = document.querySelector('header.bc-nav');
   if (!nav) return;
+
+  // Отключаем старые дублирующие обработчики bc-hero.js / bc-nav.js
+  nav.dataset.bcNavInit = '1';
+
   var btn = nav.querySelector('.bc-nav__toggle');
   var lastY = window.scrollY || window.pageYOffset || 0;
   var ticking = false;
+
+  function setMenuOpen(open) {
+    nav.classList.toggle('is-open', open);
+    if (btn) {
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', 'Меню');
+    }
+    document.documentElement.classList.toggle('bc-menu-open', open);
+    if (open) {
+      nav.classList.remove('bc-nav--hidden');
+    }
+  }
+
+  setMenuOpen(false);
+  window.addEventListener('pageshow', function () { setMenuOpen(false); });
+
+  if (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      setMenuOpen(!nav.classList.contains('is-open'));
+    });
+  }
+
+  nav.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('#bc-menu a')) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      setMenuOpen(false);
+      if (btn) btn.focus();
+    }
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth >= 900 && nav.classList.contains('is-open')) {
+      setMenuOpen(false);
+    }
+  });
 
   function updateScroll() {
     ticking = false;
@@ -3250,44 +3286,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     lastY = y < 0 ? 0 : y;
   }
 
-  function syncMenuState() {
-    var isOpen = nav.classList.contains('is-open');
-    if (btn) {
-      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    }
-    document.documentElement.classList.toggle('bc-menu-open', isOpen);
-    if (isOpen) {
-      nav.classList.remove('bc-nav--hidden');
-    }
-  }
-
-  if (btn) {
-    btn.addEventListener('click', function () {
-      var before = nav.classList.contains('is-open');
-      setTimeout(function () {
-        if (nav.classList.contains('is-open') === before) {
-          nav.classList.toggle('is-open');
-          syncMenuState();
-        }
-      }, 0);
-    });
-  }
-
-  if (typeof MutationObserver !== 'undefined') {
-    new MutationObserver(syncMenuState).observe(nav, {
-      attributes: true,
-      attributeFilter: ['class']
-    });
-  }
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
-      nav.classList.remove('is-open');
-      syncMenuState();
-      if (btn) btn.focus();
-    }
-  });
-
   window.addEventListener('scroll', function () {
     if (!ticking) {
       ticking = true;
@@ -3295,7 +3293,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     }
   }, { passive: true });
 
-  syncMenuState();
   updateScroll();
 })();
 </script>
