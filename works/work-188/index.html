@@ -3146,8 +3146,10 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   }
 </style>
   <style id="bc-footer-v2-style">
-  /* === ПОДВАЛ V2: 12-КОЛОНОЧНАЯ СЕТКА, ТИПОГРАФИКА КАК В ШАПКЕ, ЕДИНЫЕ ЛИНИИ И МОБИЛЬНЫЙ ВИД === */
+  /* === ПОДВАЛ V2 (УСИЛЕННАЯ СПЕЦИФИЧНОСТЬ) === */
   html body footer.site-footer,
+  html body.page-home footer.site-footer,
+  html body.bc-inner-nav footer.site-footer,
   html body.bw-page footer.site-footer {
     width: 100% !important;
     max-width: 100% !important;
@@ -3161,7 +3163,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     box-sizing: border-box !important;
   }
 
-  html body footer.site-footer > .container {
+  html body footer.site-footer > .container,
+  html body.bw-page footer.site-footer > .container {
     width: 100% !important;
     max-width: 1600px !important;
     margin-left: auto !important;
@@ -3173,9 +3176,9 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     box-sizing: border-box !important;
   }
 
-  /* 6. 12-колоночная сетка: бренд 1-4, Покупателям 6-7, Профессионалам 8-9, Контакты 10-12 */
-  html body footer.site-footer .footer-grid-4,
-  html body.bw-page footer.site-footer .footer-grid-4 {
+  /* 12-колоночная сетка: бренд 1-4, Покупателям 6-7, Профессионалам 8-9, Контакты 10-12 */
+  html body footer.site-footer > .container .footer-grid-4,
+  html body.bw-page footer.site-footer > .container .footer-grid-4 {
     display: grid !important;
     grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
     column-gap: 24px !important;
@@ -3185,30 +3188,26 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     margin: 0 0 48px 0 !important;
     padding: 0 !important;
   }
-  html body footer.site-footer .footer-col {
+  html body footer.site-footer > .container .footer-col {
     min-width: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
   }
-  html body footer.site-footer .footer-col--brand,
-  html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(1) {
+  html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(1) {
     grid-column: 1 / 5 !important;
   }
-  html body footer.site-footer .footer-col--buyers,
-  html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(2) {
+  html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(2) {
     grid-column: 6 / 8 !important;
   }
-  html body footer.site-footer .footer-col--pros,
-  html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(3) {
+  html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(3) {
     grid-column: 8 / 10 !important;
   }
-  html body footer.site-footer .footer-col--contacts,
-  html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(4) {
+  html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(4) {
     grid-column: 10 / 13 !important;
   }
 
-  /* 1. Логотип BYCRAFT как в шапке: Cormorant Garamond 600, 26px (моб 22px), 0.14em, #1A1918 */
-  html body footer.site-footer a.footer-brand {
+  /* Логотип BYCRAFT: Cormorant Garamond 600, 26px (моб 22px), 0.14em, #1A1918 */
+  html body footer.site-footer > .container a.footer-brand {
     display: inline-block !important;
     font-family: 'Cormorant Garamond', Georgia, serif !important;
     font-weight: 600 !important;
@@ -3223,8 +3222,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     padding: 0 !important;
   }
 
-  /* 11. Только слоган под логотипом */
-  html body footer.site-footer p.footer-about {
+  /* Только слоган под логотипом */
+  html body footer.site-footer > .container p.footer-about {
     font-family: 'Manrope', sans-serif !important;
     font-size: 14px !important;
     font-weight: 400 !important;
@@ -3236,8 +3235,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     max-width: 34ch !important;
   }
 
-  /* 3. Кнопки Instagram / Telegram как в шапке: 36px, 0 16px, 11px/600 капслок 0.12em, 1px #1A1918, gap 8px */
-  html body footer.site-footer p.footer-socials {
+  /* Кнопки Instagram / Telegram: 36px, 0 16px, 11px/600 капслок 0.12em, 1px #1A1918, gap 8px */
+  html body footer.site-footer > .container p.footer-socials {
     display: flex !important;
     flex-wrap: wrap !important;
     align-items: center !important;
@@ -3245,8 +3244,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     margin: 0 !important;
     padding: 0 !important;
   }
-  html body footer.site-footer p.footer-socials a.btn-footer-outline,
-  html body.bw-page footer.site-footer p.footer-socials a.btn-footer-outline {
+  html body footer.site-footer > .container p.footer-socials a.btn-footer-outline,
+  html body.bw-page footer.site-footer > .container p.footer-socials a.btn-footer-outline {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -3273,8 +3272,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     box-sizing: border-box !important;
     transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease !important;
   }
-  html body footer.site-footer p.footer-socials a.btn-footer-outline:hover,
-  html body.bw-page footer.site-footer p.footer-socials a.btn-footer-outline:hover {
+  html body footer.site-footer > .container p.footer-socials a.btn-footer-outline:hover,
+  html body.bw-page footer.site-footer > .container p.footer-socials a.btn-footer-outline:hover {
     background: #1A1918 !important;
     background-color: #1A1918 !important;
     color: #F7F6F2 !important;
@@ -3282,8 +3281,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     border-color: #1A1918 !important;
   }
 
-  /* 2. Заголовки колонок: Manrope 500, 12px, капслок, 0.05em, #625B55, отступ снизу 16px */
-  html body footer.site-footer p.footer-col-title {
+  /* Заголовки колонок: Manrope 500, 12px, капслок, 0.05em, #625B55, отступ 16px */
+  html body footer.site-footer > .container p.footer-col-title {
     font-family: 'Manrope', sans-serif !important;
     font-weight: 500 !important;
     font-size: 12px !important;
@@ -3296,9 +3295,9 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     padding: 0 !important;
   }
 
-  /* 8. Списки ссылок и контактов: line-height 21px + gap 8px */
-  html body footer.site-footer ul.footer-links,
-  html body footer.site-footer ul.footer-contacts {
+  /* Ссылки и контакты: line-height 21px + gap 8px */
+  html body footer.site-footer > .container ul.footer-links,
+  html body footer.site-footer > .container ul.footer-contacts {
     display: flex !important;
     flex-direction: column !important;
     gap: 8px !important;
@@ -3306,8 +3305,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     margin: 0 !important;
     padding: 0 !important;
   }
-  html body footer.site-footer ul.footer-links li,
-  html body footer.site-footer ul.footer-contacts li {
+  html body footer.site-footer > .container ul.footer-links li,
+  html body footer.site-footer > .container ul.footer-contacts li {
     font-family: 'Manrope', sans-serif !important;
     font-size: 14px !important;
     font-weight: 400 !important;
@@ -3316,8 +3315,8 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     padding: 0 !important;
     color: #1A1918 !important;
   }
-  html body footer.site-footer ul.footer-links a,
-  html body footer.site-footer ul.footer-contacts a {
+  html body footer.site-footer > .container ul.footer-links a,
+  html body footer.site-footer > .container ul.footer-contacts a {
     font-family: 'Manrope', sans-serif !important;
     font-size: 14px !important;
     line-height: 21px !important;
@@ -3326,20 +3325,21 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     text-decoration: none !important;
     transition: color 200ms ease !important;
   }
-  html body footer.site-footer ul.footer-links a:hover,
-  html body footer.site-footer ul.footer-contacts a:hover {
+  html body footer.site-footer > .container ul.footer-links a:hover,
+  html body footer.site-footer > .container ul.footer-contacts a:hover {
     color: #B6452C !important;
     -webkit-text-fill-color: #B6452C !important;
   }
-
-  /* 5. Подписи телефонов #625B55, номера #1A1918 */
-  html body footer.site-footer .footer-contact-lbl {
+  html body footer.site-footer > .container .footer-contact-lbl {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 21px !important;
     color: #625B55 !important;
     -webkit-text-fill-color: #625B55 !important;
   }
 
-  /* 4, 7, 8, 9, 11, 13. Нижняя строка подвала: линия rgba(26,25,24,0.08), отступ 24px, копирайт колонки 1-8, правовая справа на одной baseline */
-  html body footer.site-footer .footer-bottom {
+  /* Нижняя строка: линия rgba(26,25,24,0.08), отступ 24px, копирайт колонки 1-8, правовая справа на baseline */
+  html body footer.site-footer > .container .footer-bottom {
     display: grid !important;
     grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
     column-gap: 24px !important;
@@ -3350,13 +3350,13 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     padding: 24px 0 0 0 !important;
     margin: 0 !important;
   }
-  html body footer.site-footer .footer-copy-wrap {
+  html body footer.site-footer > .container .footer-copy-wrap {
     grid-column: 1 / 9 !important;
     min-width: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
   }
-  html body footer.site-footer p.footer-copy {
+  html body footer.site-footer > .container p.footer-copy {
     font-family: 'Manrope', sans-serif !important;
     font-size: 13px !important;
     line-height: 1.5 !important;
@@ -3367,7 +3367,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     max-width: none !important;
     width: 100% !important;
   }
-  html body footer.site-footer p.footer-unp {
+  html body footer.site-footer > .container p.footer-unp {
     font-family: 'Manrope', sans-serif !important;
     font-size: 12px !important;
     line-height: 1.45 !important;
@@ -3377,7 +3377,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     padding: 0 !important;
     max-width: none !important;
   }
-  html body footer.site-footer p.footer-legal {
+  html body footer.site-footer > .container p.footer-legal {
     grid-column: 9 / 13 !important;
     justify-self: end !important;
     text-align: right !important;
@@ -3389,8 +3389,12 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     line-height: 1.5 !important;
     color: #625B55 !important;
   }
-  html body footer.site-footer p.footer-legal a,
-  html body footer.site-footer p.footer-legal button.footer-cookie-btn {
+  html body footer.site-footer > .container p.footer-legal .footer-sep {
+    font-size: 13px !important;
+    color: #625B55 !important;
+  }
+  html body footer.site-footer > .container p.footer-legal a,
+  html body footer.site-footer > .container p.footer-legal button.footer-cookie-btn {
     font-family: 'Manrope', sans-serif !important;
     font-size: 13px !important;
     line-height: 1.5 !important;
@@ -3403,117 +3407,127 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     margin: 0 !important;
     cursor: pointer !important;
   }
-  html body footer.site-footer p.footer-legal a:hover,
-  html body footer.site-footer p.footer-legal button.footer-cookie-btn:hover {
+  html body footer.site-footer > .container p.footer-legal a:hover,
+  html body footer.site-footer > .container p.footer-legal button.footer-cookie-btn:hover {
     color: #B6452C !important;
     -webkit-text-fill-color: #B6452C !important;
   }
 
   /* Планшет (768px — 1024px) */
   @media (max-width: 1024px) and (min-width: 768px) {
-    html body footer.site-footer > .container {
+    html body footer.site-footer > .container,
+    html body.bw-page footer.site-footer > .container {
       padding-left: 40px !important;
       padding-right: 40px !important;
     }
-    html body footer.site-footer .footer-grid-4,
-    html body.bw-page footer.site-footer .footer-grid-4 {
+    html body footer.site-footer > .container .footer-grid-4,
+    html body.bw-page footer.site-footer > .container .footer-grid-4 {
       grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
       column-gap: 20px !important;
       row-gap: 32px !important;
     }
-    html body footer.site-footer .footer-col--brand,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(1) { grid-column: 1 / 5 !important; }
-    html body footer.site-footer .footer-col--buyers,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(2) { grid-column: 5 / 7 !important; }
-    html body footer.site-footer .footer-col--pros,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(3) { grid-column: 7 / 9 !important; }
-    html body footer.site-footer .footer-col--contacts,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(4) { grid-column: 1 / -1 !important; }
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(1) { grid-column: 1 / 5 !important; }
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(2) { grid-column: 5 / 7 !important; }
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(3) { grid-column: 7 / 9 !important; }
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(4) { grid-column: 1 / -1 !important; }
 
-    html body footer.site-footer .footer-bottom {
+    html body footer.site-footer > .container .footer-bottom {
       grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
       column-gap: 20px !important;
     }
-    html body footer.site-footer .footer-copy-wrap { grid-column: 1 / 6 !important; }
-    html body footer.site-footer p.footer-legal { grid-column: 6 / 9 !important; white-space: normal !important; }
+    html body footer.site-footer > .container .footer-copy-wrap { grid-column: 1 / 6 !important; }
+    html body footer.site-footer > .container p.footer-legal { grid-column: 6 / 9 !important; white-space: normal !important; }
   }
 
-  /* 15. Мобильный (<= 767px): Покупателям и Профессионалам в 2 колонки рядом, кнопки 50% высотой 44px */
-  @media (max-width: 767px) {
+  /* Мобильный (<= 767px) — и защита 768px от #bycraft-mobile-core */
+  @media (max-width: 768px) {
     html body footer.site-footer,
+    html body.page-home footer.site-footer,
+    html body.bc-inner-nav footer.site-footer,
     html body.bw-page footer.site-footer {
       padding: 48px 0 28px 0 !important;
     }
-    html body footer.site-footer > .container {
+    html body footer.site-footer > .container,
+    html body.bw-page footer.site-footer > .container {
       padding-left: 20px !important;
       padding-right: 20px !important;
     }
-    html body footer.site-footer a.footer-brand {
+    html body footer.site-footer > .container a.footer-brand {
       font-size: 22px !important;
       letter-spacing: 0.14em !important;
       margin-bottom: 10px !important;
     }
-    html body footer.site-footer p.footer-about {
+    html body footer.site-footer > .container p.footer-about {
+      font-size: 14px !important;
       margin-bottom: 16px !important;
     }
-    html body footer.site-footer .footer-grid-4,
-    html body.bw-page footer.site-footer .footer-grid-4 {
+    html body footer.site-footer > .container p.footer-col-title {
+      font-size: 12px !important;
+      margin-bottom: 12px !important;
+    }
+    html body footer.site-footer > .container ul.footer-links li,
+    html body footer.site-footer > .container ul.footer-links a,
+    html body footer.site-footer > .container ul.footer-contacts li,
+    html body footer.site-footer > .container ul.footer-contacts a,
+    html body footer.site-footer > .container .footer-contact-lbl {
+      font-size: 14px !important;
+      line-height: 21px !important;
+    }
+    html body footer.site-footer > .container .footer-grid-4,
+    html body.bw-page footer.site-footer > .container .footer-grid-4 {
       display: grid !important;
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
       column-gap: 16px !important;
       row-gap: 28px !important;
       margin-bottom: 32px !important;
     }
-    html body footer.site-footer .footer-col--brand,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(1) {
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(1) {
       grid-column: 1 / -1 !important;
     }
-    html body footer.site-footer .footer-col--buyers,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(2) {
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(2) {
       grid-column: 1 / 2 !important;
     }
-    html body footer.site-footer .footer-col--pros,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(3) {
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(3) {
       grid-column: 2 / 3 !important;
     }
-    html body footer.site-footer .footer-col--contacts,
-    html body footer.site-footer .footer-grid-4 > .footer-col:nth-child(4) {
+    html body footer.site-footer > .container .footer-grid-4 > .footer-col:nth-child(4) {
       grid-column: 1 / -1 !important;
     }
 
     /* Кнопки Instagram и Telegram по 50%, высота 44px */
-    html body footer.site-footer p.footer-socials {
+    html body footer.site-footer > .container p.footer-socials {
       display: grid !important;
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
       gap: 8px !important;
       width: 100% !important;
     }
-    html body footer.site-footer p.footer-socials a.btn-footer-outline,
-    html body.bw-page footer.site-footer p.footer-socials a.btn-footer-outline {
+    html body footer.site-footer > .container p.footer-socials a.btn-footer-outline,
+    html body.bw-page footer.site-footer > .container p.footer-socials a.btn-footer-outline {
       width: 100% !important;
       height: 44px !important;
       padding: 0 12px !important;
+      font-size: 11px !important;
     }
 
-    /* Мобильный низ подвала (перебиваем старый font-size: 7px!) */
-    html body footer.site-footer .footer-bottom {
+    html body footer.site-footer > .container .footer-bottom {
       display: flex !important;
       flex-direction: column !important;
       align-items: flex-start !important;
       gap: 12px !important;
       padding-top: 20px !important;
     }
-    html body footer.site-footer p.footer-copy,
-    html body footer.site-footer p.footer-unp,
-    html body footer.site-footer p.footer-legal,
-    html body footer.site-footer p.footer-legal a,
-    html body footer.site-footer p.footer-legal button.footer-cookie-btn {
+    html body footer.site-footer > .container p.footer-copy,
+    html body footer.site-footer > .container p.footer-unp,
+    html body footer.site-footer > .container p.footer-legal,
+    html body footer.site-footer > .container p.footer-legal .footer-sep,
+    html body footer.site-footer > .container p.footer-legal a,
+    html body footer.site-footer > .container p.footer-legal button.footer-cookie-btn {
       font-size: 12px !important;
       line-height: 1.45 !important;
       text-align: left !important;
       white-space: normal !important;
     }
-    html body footer.site-footer p.footer-legal {
+    html body footer.site-footer > .container p.footer-legal {
       justify-self: start !important;
     }
   }
