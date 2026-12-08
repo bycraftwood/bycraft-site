@@ -1965,6 +1965,7 @@ html body.page-contacts a.btn-tg-solid {
       height: auto !important;
       padding: 6px 0 !important;
       margin: 12px 0 0 0 !important;
+      border: none !important;
       font-size: 15px !important;
     }
     html body header.bc-nav #bc-menu a.bc-nav__tg::after {
@@ -1982,8 +1983,25 @@ html body.page-contacts a.btn-tg-solid {
     font-feature-settings: "lnum" 1 !important;
   }
 
+  /* Крупные даты в «03 · БЛИЖАЙШИЕ СОБЫТИЯ» на Главной: ровные цифры Manrope 500 */
   html body.page-home .cube-recog .recog-upcoming-date,
-  html body .recog-upcoming-date,
+  html body .recog-upcoming-date {
+    font-family: 'Manrope', sans-serif !important;
+    font-variant-numeric: lining-nums tabular-nums !important;
+    font-feature-settings: "lnum" 1, "tnum" 1 !important;
+    font-size: 28px !important;
+    font-weight: 500 !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.015em !important;
+    text-transform: none !important;
+  }
+  @media (max-width: 899px) {
+    html body.page-home .cube-recog .recog-upcoming-date,
+    html body .recog-upcoming-date {
+      font-size: 24px !important;
+    }
+  }
+
   html body .recog-col-year,
   html body .ev-v2-feat-date,
   html body .ev-v2-card-date,
@@ -1992,10 +2010,10 @@ html body.page-contacts a.btn-tg-solid {
     font-family: 'Manrope', sans-serif !important;
     font-variant-numeric: lining-nums tabular-nums !important;
     font-feature-settings: "lnum" 1, "tnum" 1 !important;
-    font-size: 13px !important;
-    font-weight: 600 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
     line-height: 1.4 !important;
-    letter-spacing: 0.04em !important;
+    letter-spacing: 0.6px !important;
     text-transform: uppercase !important;
   }
 </style>
