@@ -4490,7 +4490,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
   <style id="bc-toteme-home-style">
-  /* === ГЛАВНАЯ: STUDIO LOUM PRELOADER (СЧЁТЧИК + ЛОГО СЛЕВА + СТОПКА +40%) + TOTEME 2+4 (#F4F1EA) === */
+  /* === ГЛАВНАЯ: STUDIO LOUM (БЕЗ СЧЁТЧИКА/ЛОГО, СТОПКА +40%, №200 ПОСЛЕДНЯЯ) + TOTEME 2+4 (#F4F1EA) === */
   html,
   body.page-home,
   html body.page-home main,
@@ -4504,7 +4504,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     background-color: rgba(244, 241, 234, 0.92) !important;
   }
 
-  /* Сцена Studio Loum поверх страницы (видна только пока на <html> есть .bc-intro-active) */
   #bcLoumStage {
     display: none;
     position: fixed;
@@ -4532,61 +4531,32 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     opacity: 0;
   }
 
-  /* Логотип BYCRAFT слева и счётчик 000 -> 100 слева, как на studioloum.com */
-  #bcLoumStage .loum-head {
-    position: absolute;
-    top: 26px;
-    left: max(80px, calc(50% - 720px));
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-    z-index: 20;
-  }
-  #bcLoumStage .loum-brand {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-weight: 600;
-    font-size: 26px;
-    line-height: 1;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #1A1918;
-  }
-  #bcLoumStage .loum-counter {
-    font-family: 'Manrope', sans-serif;
-    font-weight: 500;
-    font-size: 13px;
-    line-height: 1;
-    letter-spacing: 0.12em;
-    font-variant-numeric: tabular-nums;
-    color: #625B55;
-  }
-  @media (max-width: 1024px) and (min-width: 768px) {
-    #bcLoumStage .loum-head { left: 40px; top: 24px; }
-  }
-  @media (max-width: 767px) {
-    #bcLoumStage .loum-head { left: 20px; top: 22px; gap: 8px; }
-    #bcLoumStage .loum-brand { font-size: 22px; }
-  }
-
-  /* Карточки стопки: на 35-40% крупнее (420px десктоп, 78vw мобильный) */
+  /* Карточки стопки: на 40% крупнее (420px десктоп, 78vw мобильный), без рамок и фоновых полос */
   #bcLoumStage .loum-card {
     position: fixed;
     left: 50%;
     top: 50%;
     width: min(420px, 78vw);
     aspect-ratio: 4 / 5;
-    background: #EAE5DB;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
     overflow: hidden;
     opacity: 0;
     will-change: transform, opacity;
   }
-  #bcLoumStage .loum-card img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+  #bcLoumStage .loum-card img,
+  #bc-toteme-home .tg-media img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    aspect-ratio: 4 / 5 !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
   /* Основная галерея TOTEME */
@@ -4675,18 +4645,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     width: 100%;
     height: 100%;
   }
-  #bc-toteme-home .tg-media img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    transition: transform 600ms cubic-bezier(.2,.7,.2,1);
-  }
   @media (hover: hover) {
-    #bc-toteme-home .tg-card-link:hover .tg-media img {
-      transform: scale(1.025);
-    }
+    #bc-toteme-home .tg-media img { transition: transform 600ms cubic-bezier(.2,.7,.2,1); }
+    #bc-toteme-home .tg-card-link:hover .tg-media img { transform: scale(1.025); }
   }
 
   #bc-toteme-home .tg-card-meta {
@@ -4908,50 +4869,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     text-transform: uppercase;
     cursor: pointer;
   }
-
-  /* Логотип удалён; жирный счётчик по центру над стопкой */
-  #bcLoumStage .loum-head {
-    position: fixed !important;
-    left: 50% !important;
-    right: auto !important;
-    top: max(24px, calc(50vh - min(262.5px, 48.75vw) - 42px)) !important;
-    transform: translateX(-50%) !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    z-index: 20 !important;
-  }
-  #bcLoumStage .loum-counter {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 700 !important;
-    font-size: 20px !important;
-    line-height: 1 !important;
-    letter-spacing: 0.08em !important;
-    font-variant-numeric: tabular-nums !important;
-    color: #1A1918 !important;
-    text-align: center !important;
-  }
-
-  /* Фото в стопке и сетке: без фоновых полос сверху, снизу и по бокам */
-  #bcLoumStage .loum-card {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-  }
-  #bcLoumStage .loum-card img,
-  #bc-toteme-home .tg-media img {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    max-height: none !important;
-    aspect-ratio: 4 / 5 !important;
-    object-fit: cover !important;
-    object-position: center center !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-
 </style>
 </head>
 <body class="page-home page-cube">
@@ -4973,30 +4890,22 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   </nav>
 </header>
 
-  <!-- Отдельная сцена интро Studio Loum (управляется без изменения сетки) -->
   <div id="bcLoumStage" aria-hidden="true">
-    <div class="loum-head">
-      <div class="loum-counter" id="loumCounter">000</div>
-    </div>
-    <div class="loum-card"><img src="/images/works/work-200.jpg?v=3" alt=""></div>
-    <div class="loum-card"><img src="/images/home/grid-05.jpg?v=2" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-248.jpg?v=2" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-247.jpg" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-197.jpg?v=4" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-192.jpg?v=2" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-253.jpg" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-254.jpg" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-255.jpg" alt=""></div>
-    <div class="loum-card"><img src="/images/works/work-192-detail.jpg" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-200.webp?v=3" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/home/grid-05.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-197.webp?v=4" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-192.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-188.webp" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-188-detail.webp" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-188-detail-1.webp" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-248.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-247.webp" alt="" decoding="async"></div>
+    <div class="loum-card"><img src="/images/works/work-253.webp" alt="" decoding="async"></div>
   </div>
 
   <main id="bc-toteme-home">
     <div class="tg-container">
-
-      <!-- Галерея только из работ (без выставочных): первый ряд 2 монументальных кадра, со 2-го ряда 4 колонки -->
       <div class="tg-grid" id="tgGrid">
-
-        <!-- 1. № 200 (в наличии) -->
         <article class="tg-card">
           <a href="/works/work-200/" class="tg-card-link">
             <div class="tg-media">
@@ -5007,16 +4916,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 200</span>
-              <span class="tg-card-status tg-card-status--avail">
-                <span class="tg-dot tg-dot--avail" aria-hidden="true"></span>
-                <span>В наличии</span>
-                <span class="tg-card-price bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span>
-              </span>
+              <span class="tg-card-status tg-card-status--avail"><span class="tg-dot tg-dot--avail" aria-hidden="true"></span><span>В наличии</span><span class="tg-card-price bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span>
             </div>
           </a>
         </article>
 
-        <!-- 2. № 188 в живом интерьере -->
         <article class="tg-card">
           <a href="/works/work-188/" class="tg-card-link">
             <div class="tg-media">
@@ -5027,72 +4931,26 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 188</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
             </div>
           </a>
         </article>
 
-        <!-- 3. № 248 -->
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
-                <img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 248</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
-            </div>
-          </a>
-        </article>
-
-        <!-- 4. № 247 -->
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-247.webp" type="image/webp">
-                <img src="/images/works/work-247.jpg" alt="Скульптура из сувеля берёзы № 247" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 247</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
-            </div>
-          </a>
-        </article>
-
-        <!-- 5. № 197 -->
         <article class="tg-card">
           <a href="/works/work-197/" class="tg-card-link">
             <div class="tg-media">
               <picture>
-                <source srcset="/images/works/work-197.webp?v=2" type="image/webp">
+                <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
                 <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 197</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
             </div>
           </a>
         </article>
 
-        <!-- 6. № 192 -->
         <article class="tg-card">
           <a href="/works/work-192/" class="tg-card-link">
             <div class="tg-media">
@@ -5103,90 +4961,100 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 192</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
             </div>
           </a>
         </article>
 
-        <!-- 7. № 253 -->
+        <article class="tg-card">
+          <a href="/works/work-188/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-188.webp" type="image/webp">
+                <img src="/images/works/work-188.jpg" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 188 · ракурс</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tg-card">
+          <a href="/works/work-188/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-188-detail.webp" type="image/webp">
+                <img src="/images/works/work-188-detail.jpg" alt="Текстура сувеля работы № 188" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 188 · деталь</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tg-card">
+          <a href="/works/work-188/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-188-detail-1.webp" type="image/webp">
+                <img src="/images/works/work-188-detail-1.jpg" alt="Деталь поверхности работы № 188" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 188 · фактура</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tg-card">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
+                <img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 248</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tg-card">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-247.webp" type="image/webp">
+                <img src="/images/works/work-247.jpg" alt="Скульптура из сувеля берёзы № 247" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 247</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
+            </div>
+          </a>
+        </article>
+
         <article class="tg-card">
           <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="tg-media">
               <picture>
                 <source srcset="/images/works/work-253.webp" type="image/webp">
-                <img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="eager" decoding="async">
+                <img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="lazy" decoding="async">
               </picture>
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 253</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>Продана</span></span>
             </div>
           </a>
         </article>
-
-        <!-- 8. № 254 -->
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-254.webp" type="image/webp">
-                <img src="/images/works/work-254.jpg" alt="Скульптура из сувеля берёзы № 254" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 254</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
-            </div>
-          </a>
-        </article>
-
-        <!-- 9. № 255 -->
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 255 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-255.webp" type="image/webp">
-                <img src="/images/works/work-255.jpg" alt="Скульптура из сувеля берёзы № 255" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 255</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
-            </div>
-          </a>
-        </article>
-
-        <!-- 10. № 192 макро текстуры -->
-        <article class="tg-card">
-          <a href="/works/work-192/" class="tg-card-link">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-192-detail.webp" type="image/webp">
-                <img src="/images/works/work-192-detail.jpg" alt="Макро текстуры сувеля берёзы — работа № 192" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 192 · деталь</span>
-              <span class="tg-card-status">
-                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
-                <span>Продана</span>
-              </span>
-            </div>
-          </a>
-        </article>
-
       </div>
 
       <div class="tg-all-row">
@@ -5195,7 +5063,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       </div>
     </div>
 
-    <!-- Единственный тёмный блок (#121110) в самом низу — «Мастерская» с видео -->
     <section class="tg-atelier-dark" id="workshop" aria-labelledby="tgAtelierTitle">
       <div class="tg-atelier-inner">
         <div class="tg-atelier-copy">
@@ -5884,13 +5751,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 })();
 </script>
 
-
   <script id="bc-toteme-home-script-gsap" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script id="bc-toteme-home-script">
 (function () {
   var htmlEl = document.documentElement;
   var stage = document.getElementById('bcLoumStage');
-  var counterEl = document.getElementById('loumCounter');
   var grid = document.getElementById('tgGrid');
   var realMedias = grid ? Array.prototype.slice.call(grid.querySelectorAll('.tg-media')) : [];
   var finished = false;
@@ -5908,7 +5773,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     } catch (e) {}
   }
 
-  // Возврат кнопкой «Назад» (bfcache) — всегда мгновенно без заставки
   window.addEventListener('pageshow', function (e) {
     if (e.persisted) {
       finishIntroImmediately();
@@ -5927,13 +5791,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     started = true;
 
-    // Фиксируем просмотр сразу при старте
     try {
       if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
     } catch (e) {}
 
     var loumCards = Array.prototype.slice.call(stage.querySelectorAll('.loum-card'));
-    var loumHead = stage.querySelector('.loum-head');
     if (!loumCards.length) {
       finishIntroImmediately();
       return;
@@ -5941,13 +5803,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
     var vw = window.innerWidth;
     var vh = window.innerHeight;
-    var angles = [-4.2, 3.4, -2.6, 4.0, -1.8, 2.8, -3.1, 1.9, -1.2, 0.4];
+    var angles = [0.6, -2.8, 3.2, -2.1, 3.8, -1.6, 2.4, -3.4, 1.8, -4.0];
     var origins = [
-      { x: -vw * 0.28, y: -vh * 0.22 },
-      { x:  vw * 0.28, y: -vh * 0.18 },
+      { x: 0,         y: -vh * 0.28 },
+      { x: -vw * 0.28, y: -vh * 0.20 },
+      { x:  vw * 0.28, y: -vh * 0.16 },
       { x: -vw * 0.26, y:  vh * 0.22 },
       { x:  vw * 0.26, y:  vh * 0.20 },
-      { x:  0,         y: -vh * 0.30 },
       { x: -vw * 0.24, y:  0 },
       { x:  vw * 0.24, y:  0 },
       { x: -vw * 0.14, y:  vh * 0.26 },
@@ -5955,27 +5817,20 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       { x:  0,         y:  vh * 0.28 }
     ];
 
-    var countObj = { val: 0 };
+    // № 200 (индекс 0) должна прилететь в стопку ПОСЛЕДНЕЙ (быть сверху стопки)!
+    // Поэтому собираем от нижней карты (N-1) к верхней (0):
+    var n = loumCards.length;
     var tl = window.gsap.timeline({
       onComplete: finishIntroImmediately
     });
 
-    // Фаза 1 (в 2 раза медленнее): Счётчик 000 -> 100 крутится всё время сбора стопки (3.1 с)
-    tl.to(countObj, {
-      val: 100,
-      duration: 3.1,
-      ease: 'power2.inOut',
-      onUpdate: function () {
-        if (!counterEl) return;
-        var n = Math.round(countObj.val);
-        counterEl.textContent = (n < 10 ? '00' : (n < 100 ? '0' : '')) + n;
-      }
-    }, 0);
+    for (var step = 0; step < n; step++) {
+      var cardIdx = (n - 1) - step; // n-1 -> ... -> 0 (#200 последняя!)
+      var card = loumCards[cardIdx];
+      var org = origins[cardIdx % origins.length];
+      var rot = angles[cardIdx % angles.length];
+      card.style.zIndex = String(step + 1); // № 200 получает максимальный z-index
 
-    loumCards.forEach(function (card, idx) {
-      var org = origins[idx % origins.length];
-      var rot = angles[idx % angles.length];
-      card.style.zIndex = String(idx + 1);
       tl.fromTo(
         card,
         {
@@ -5983,34 +5838,29 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           yPercent: -50,
           x: org.x,
           y: org.y,
-          rotation: rot * 2.4,
-          scale: 0.84,
+          rotation: rot * 2.2,
+          scale: 0.86,
           opacity: 0
         },
         {
           xPercent: -50,
           yPercent: -50,
-          x: (idx % 2 === 0 ? -1 : 1) * (idx * 1.5),
-          y: idx * -1.5,
+          x: (step % 2 === 0 ? -1 : 1) * (step * 1.2),
+          y: step * -1.4,
           rotation: rot,
-          scale: 1 - (loumCards.length - 1 - idx) * 0.008,
+          scale: 1 - (n - 1 - step) * 0.008,
           opacity: 1,
-          duration: 1.1,
+          duration: 0.95,
           ease: 'power3.out'
         },
-        idx * 0.22
+        step * 0.18
       );
-    });
-
-    // Небольшая пауза на собранной стопке
-    tl.to({}, { duration: 0.45 });
-
-    // Плавно скрываем счётчик перед разлётом
-    if (loumHead) {
-      tl.to(loumHead, { opacity: 0, duration: 0.25, ease: 'power1.out' });
     }
 
-    // Фаза 2: Разлёт каждой карточки из стопки точно в свою ячейку сетки
+    // Пауза на собранной стопке (№ 200 сверху!)
+    tl.to({}, { duration: 0.4 });
+
+    // Фаза 2: Раздача карт со стопки (как на studioloum.com: верхняя карта № 200 сходит первой!)
     tl.add(function () {
       var curVw = window.innerWidth;
       var curVh = window.innerHeight;
@@ -6032,24 +5882,26 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           y: dy,
           scale: targetScale,
           rotation: 0,
-          duration: 1.15,
-          delay: idx * 0.055,
+          duration: 0.95,
+          delay: idx * 0.06,
           ease: 'power3.inOut'
         });
       });
     });
 
-    // Ждём завершения разлёта и мягко открываем живую сетку
-    tl.to({}, { duration: 1.45 });
+    // По завершении разлёта открываем реальную сетку под сценой и мягко растворяем оверлей
+    tl.to({}, { duration: 1.35 });
+    tl.add(function () {
+      htmlEl.classList.remove('bc-intro-active');
+    });
     tl.to(stage, {
       opacity: 0,
-      duration: 0.35,
+      duration: 0.3,
       ease: 'power1.out'
     });
   }
 
-  // Таймаут-страховка на случай проблем с CDN (больше длины анимации)
-  setTimeout(finishIntroImmediately, 7500);
+  setTimeout(finishIntroImmediately, 8000);
 
   if (document.readyState === 'complete') {
     runLoumIntro();
