@@ -4829,6 +4829,55 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     text-transform: uppercase;
     cursor: pointer;
   }
+
+  /* Статус рядом с номером под фото */
+  #bc-toteme-home .tg-card-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    gap: 4px 10px !important;
+    padding-top: 10px !important;
+  }
+  #bc-toteme-home .tg-card-no {
+    display: inline-block !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    color: #1A1918 !important;
+    letter-spacing: 0.02em !important;
+  }
+  #bc-toteme-home .tg-card-status {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    color: #625B55 !important;
+  }
+  #bc-toteme-home .tg-card-status--avail {
+    color: #B6452C !important;
+  }
+  #bc-toteme-home .tg-dot {
+    width: 6px !important;
+    height: 6px !important;
+    border-radius: 50% !important;
+    display: inline-block !important;
+    flex-shrink: 0 !important;
+  }
+  #bc-toteme-home .tg-dot--avail {
+    background: #B6452C !important;
+  }
+  #bc-toteme-home .tg-dot--sold {
+    border: 1.5px solid #625B55 !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+  }
+  @media (max-width: 420px) {
+    #bc-toteme-home .tg-card-status {
+      font-size: 11px !important;
+    }
+  }
+
 </style>
 </head>
 <body class="page-home page-cube">
@@ -4874,6 +4923,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 200</span>
+              <span class="tg-card-status tg-card-status--avail"><span class="tg-dot tg-dot--avail" aria-hidden="true"></span><span>в наличии</span></span>
             </div>
           </a>
         </article>
@@ -4888,6 +4938,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 188</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
@@ -4902,6 +4953,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 197</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
@@ -4916,6 +4968,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 192</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
@@ -4930,6 +4983,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 248</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
@@ -4944,6 +4998,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 247</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
@@ -4958,6 +5013,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 253</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
@@ -4972,44 +5028,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             </div>
             <div class="tg-card-meta">
               <span class="tg-card-no">№ 254</span>
+              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
             </div>
           </a>
         </article>
       </div>
-
-      <div class="tg-all-row">
-        <a href="/works/" class="tg-all-link">Смотреть всю коллекцию →</a>
-        <a href="/events/" class="tg-all-link">Выставки и события →</a>
-      </div>
     </div>
-
-    <section class="tg-atelier-dark" id="workshop" aria-labelledby="tgAtelierTitle">
-      <div class="tg-atelier-inner">
-        <div class="tg-atelier-copy">
-          <span class="tg-atelier-kicker">Мастерская · Минский район</span>
-          <h2 id="tgAtelierTitle" class="tg-atelier-title">Из нароста — в скульптуру</h2>
-          <p class="tg-atelier-text">
-            Сувель берёзы нельзя просчитать по линейке — форма открывается резцами, 8-часовой варкой в солевом растворе и обжигом огнём. Более 50 часов ручной работы над каждым объектом.
-          </p>
-          <div class="tg-atelier-actions">
-            <button type="button" class="tg-btn-terracotta" data-form-title="Записаться на визит в мастерскую" data-form-sub="20 км от Минска · по предварительной записи" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться на визит</button>
-            <a href="/workshop/" class="tg-atelier-link">В мастерскую →</a>
-          </div>
-        </div>
-
-        <div class="tg-atelier-video-col">
-          <div class="tg-video-frame">
-            <video id="tgWorkshopVideo" autoplay muted loop playsinline preload="metadata">
-              <source src="/images/workshop/process-video.mp4#t=0.05" type="video/mp4">
-            </video>
-            <div class="tg-video-ui">
-              <button type="button" class="tg-video-btn" id="tgMuteBtn">Звук: выкл</button>
-              <button type="button" class="tg-video-btn" id="tgPlayBtn">Пауза</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
@@ -5837,30 +5861,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     runLoumIntro();
   } else {
     window.addEventListener('load', runLoumIntro);
-  }
-
-  // Видео в блоке Мастерская (#121110)
-  var v = document.getElementById('tgWorkshopVideo');
-  var muteBtn = document.getElementById('tgMuteBtn');
-  var playBtn = document.getElementById('tgPlayBtn');
-  if (v) {
-    function togglePlay() {
-      if (v.paused) {
-        v.play();
-        if (playBtn) playBtn.textContent = 'Пауза';
-      } else {
-        v.pause();
-        if (playBtn) playBtn.textContent = 'Смотреть';
-      }
-    }
-    v.addEventListener('click', togglePlay);
-    if (playBtn) playBtn.addEventListener('click', togglePlay);
-    if (muteBtn) {
-      muteBtn.addEventListener('click', function () {
-        v.muted = !v.muted;
-        muteBtn.textContent = v.muted ? 'Звук: выкл' : 'Звук: вкл';
-      });
-    }
   }
 })();
 </script>
