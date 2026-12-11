@@ -1,6 +1,6 @@
 /* BYCRAFT: «Зал» на главной (генерируется update_hall.py) */
 .bh{--bh-pad:clamp(16px,4vw,72px);--bh-ember:#B6452C;--bh-cap:9999px;
-  position:relative;scroll-margin-top:var(--bc-nav-h,64px);box-sizing:border-box;background:var(--bc-paper,#F7F6F2);color:var(--bc-ink,#1A1918);
+  position:relative;scroll-margin-top:var(--bc-nav-h,64px);box-sizing:border-box;background:var(--bc-paper,#F8F8F6);color:var(--bc-ink,#1A1918);
   font-family:var(--bc-sans,system-ui,sans-serif);-webkit-font-smoothing:antialiased;
   padding:clamp(40px,5vw,80px) 0 clamp(48px,7vw,96px)}
 .bh *,.bh *::before,.bh *::after{box-sizing:border-box}
