@@ -4490,7 +4490,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
   <style id="bc-toteme-home-style">
-  /* === ГЛАВНАЯ: STUDIO LOUM (СБОР -> РАСКРЫТИЕ) + TOTEME 2+4 (#F4F1EA) + #121110 МАСТЕРСКАЯ === */
+  /* === ГЛАВНАЯ: STUDIO LOUM PRELOADER (СЧЁТЧИК + ЛОГО СЛЕВА + СТОПКА +40%) + TOTEME 2+4 (#F4F1EA) === */
   html,
   body.page-home,
   html body.page-home main,
@@ -4504,6 +4504,92 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     background-color: rgba(244, 241, 234, 0.92) !important;
   }
 
+  /* Сцена Studio Loum поверх страницы (видна только пока на <html> есть .bc-intro-active) */
+  #bcLoumStage {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background: #F4F1EA;
+    z-index: 9999999;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  html.bc-intro-active #bcLoumStage {
+    display: block;
+    pointer-events: auto;
+  }
+  html.bc-intro-active body.page-home {
+    overflow: hidden !important;
+  }
+  html.bc-intro-active #bc-toteme-home .tg-card,
+  html.bc-intro-active #bc-toteme-home .tg-all-row,
+  html.bc-intro-active #bc-toteme-home .tg-atelier-dark,
+  html.bc-intro-active body.page-home header.bc-nav,
+  html.bc-intro-active footer.site-footer {
+    opacity: 0;
+  }
+
+  /* Логотип BYCRAFT слева и счётчик 000 -> 100 слева, как на studioloum.com */
+  #bcLoumStage .loum-head {
+    position: absolute;
+    top: 26px;
+    left: max(80px, calc(50% - 720px));
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    z-index: 20;
+  }
+  #bcLoumStage .loum-brand {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #1A1918;
+  }
+  #bcLoumStage .loum-counter {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0.12em;
+    font-variant-numeric: tabular-nums;
+    color: #625B55;
+  }
+  @media (max-width: 1024px) and (min-width: 768px) {
+    #bcLoumStage .loum-head { left: 40px; top: 24px; }
+  }
+  @media (max-width: 767px) {
+    #bcLoumStage .loum-head { left: 20px; top: 22px; gap: 8px; }
+    #bcLoumStage .loum-brand { font-size: 22px; }
+  }
+
+  /* Карточки стопки: на 35-40% крупнее (420px десктоп, 78vw мобильный) */
+  #bcLoumStage .loum-card {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    width: min(420px, 78vw);
+    aspect-ratio: 4 / 5;
+    background: #EAE5DB;
+    overflow: hidden;
+    opacity: 0;
+    will-change: transform, opacity;
+  }
+  #bcLoumStage .loum-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* Основная галерея TOTEME */
   #bc-toteme-home {
     display: block !important;
     width: 100% !important;
@@ -4531,7 +4617,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     #bc-toteme-home .tg-container { padding: 24px 20px 64px; }
   }
 
-  /* Сетка TOTEME: первый ряд — 2 монументальных кадра, со 2-го ряда — 4 колонки */
   #bc-toteme-home .tg-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -4567,7 +4652,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   }
 
-  /* Карточка работы: чистое фото 4:5 без рамок и технических меток */
   #bc-toteme-home .tg-card {
     display: block;
     margin: 0;
@@ -4612,7 +4696,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     justify-content: space-between;
     gap: 4px 12px;
     padding-top: 10px;
-    transition: opacity 400ms ease;
   }
   #bc-toteme-home .tg-card-no {
     font-size: 13px;
@@ -4654,7 +4737,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: center;
     flex-wrap: wrap;
     gap: 16px;
-    transition: opacity 400ms ease;
   }
   #bc-toteme-home .tg-all-link {
     font-size: 14px;
@@ -4670,43 +4752,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border-color: #B6452C;
   }
 
-  /* === СТОПКА STUDIO LOUM: БЕЗ !important НА transform/opacity, ЧТОБЫ GSAP АНИМИРОВАЛ СБОР === */
-  html.bc-intro-active body.page-home {
-    overflow: hidden !important;
-  }
-  html.bc-intro-active body.page-home header.bc-nav,
-  html.bc-intro-active #bc-toteme-home .tg-card-meta,
-  html.bc-intro-active #bc-toteme-home .tg-all-row,
-  html.bc-intro-active #bc-toteme-home .tg-atelier-dark,
-  html.bc-intro-active footer.site-footer {
-    opacity: 0;
-    pointer-events: none;
-  }
-  html.bc-intro-active #bc-toteme-home .tg-grid {
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    height: 100dvh;
-    display: block;
-    z-index: 60;
-    pointer-events: none;
-  }
-  html.bc-intro-active #bc-toteme-home .tg-card {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: min(300px, 64vw);
-    margin: 0;
-    opacity: 0;
-  }
-
   /* === ЕДИНСТВЕННЫЙ ТЁМНЫЙ БЛОК (#121110) — «МАСТЕРСКАЯ» С ВИДЕО === */
   #bc-toteme-home .tg-atelier-dark {
     width: 100%;
     background: #121110;
     color: #F4F1EA;
-    transition: opacity 450ms ease;
   }
   #bc-toteme-home .tg-atelier-inner {
     width: 100%;
@@ -4879,10 +4929,28 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   </nav>
 </header>
 
+  <!-- Отдельная сцена интро Studio Loum (управляется без изменения сетки) -->
+  <div id="bcLoumStage" aria-hidden="true">
+    <div class="loum-head">
+      <div class="loum-brand">BYCRAFT</div>
+      <div class="loum-counter" id="loumCounter">000</div>
+    </div>
+    <div class="loum-card"><img src="/images/works/work-200.jpg?v=3" alt=""></div>
+    <div class="loum-card"><img src="/images/home/grid-05.jpg?v=2" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-248.jpg?v=2" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-247.jpg" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-197.jpg?v=4" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-192.jpg?v=2" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-253.jpg" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-254.jpg" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-255.jpg" alt=""></div>
+    <div class="loum-card"><img src="/images/works/work-192-detail.jpg" alt=""></div>
+  </div>
+
   <main id="bc-toteme-home">
     <div class="tg-container">
 
-      <!-- Галерея без фильтров и переключателей: первый ряд 2 монументальных кадра, со 2-го ряда 4 колонки -->
+      <!-- Галерея только из работ (без выставочных): первый ряд 2 монументальных кадра, со 2-го ряда 4 колонки -->
       <div class="tg-grid" id="tgGrid">
 
         <!-- 1. № 200 (в наличии) -->
@@ -5000,33 +5068,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </a>
         </article>
 
-        <!-- 7. Перед лицом -->
+        <!-- 7. № 253 -->
         <article class="tg-card">
-          <a href="/works/pered-licom/" class="tg-card-link">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="tg-media">
               <picture>
-                <source srcset="/images/works/work-exhibit-02.webp" type="image/webp">
-                <img src="/images/works/work-exhibit-02.jpg" alt="Скульптура «Перед лицом», 2026" loading="eager" decoding="async">
+                <source srcset="/images/works/work-253.webp" type="image/webp">
+                <img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="tg-card-meta">
-              <span class="tg-card-no">«Перед лицом»</span>
-              <span class="tg-card-status">В продаже с 2027</span>
-            </div>
-          </a>
-        </article>
-
-        <!-- 8. Волк -->
-        <article class="tg-card">
-          <a href="/works/volk/" class="tg-card-link">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-exhibit-05.webp" type="image/webp">
-                <img src="/images/works/work-exhibit-05.jpg" alt="Скульптура «Волк», 2026" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">«Волк»</span>
+              <span class="tg-card-no">№ 253</span>
               <span class="tg-card-status">
                 <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
                 <span>Продана</span>
@@ -5035,17 +5087,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </a>
         </article>
 
-        <!-- 9. Исповедь -->
+        <!-- 8. № 254 -->
         <article class="tg-card">
-          <a href="/works/ispoved/" class="tg-card-link">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="tg-media">
               <picture>
-                <source srcset="/images/works/work-exhibit-03.webp" type="image/webp">
-                <img src="/images/works/work-exhibit-03.jpg" alt="Скульптура «Исповедь», 2026" loading="lazy" decoding="async">
+                <source srcset="/images/works/work-254.webp" type="image/webp">
+                <img src="/images/works/work-254.jpg" alt="Скульптура из сувеля берёзы № 254" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="tg-card-meta">
-              <span class="tg-card-no">«Исповедь»</span>
+              <span class="tg-card-no">№ 254</span>
               <span class="tg-card-status">
                 <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
                 <span>Продана</span>
@@ -5054,17 +5106,36 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </a>
         </article>
 
-        <!-- 10. Основание -->
+        <!-- 9. № 255 -->
         <article class="tg-card">
-          <a href="/works/osnovanie/" class="tg-card-link">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 255 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="tg-media">
               <picture>
-                <source srcset="/images/works/work-exhibit-01.webp" type="image/webp">
-                <img src="/images/works/work-exhibit-01.jpg" alt="Скульптура «Основание», 2025" loading="lazy" decoding="async">
+                <source srcset="/images/works/work-255.webp" type="image/webp">
+                <img src="/images/works/work-255.jpg" alt="Скульптура из сувеля берёзы № 255" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="tg-card-meta">
-              <span class="tg-card-no">«Основание»</span>
+              <span class="tg-card-no">№ 255</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 10. № 192 макро текстуры -->
+        <article class="tg-card">
+          <a href="/works/work-192/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-192-detail.webp" type="image/webp">
+                <img src="/images/works/work-192-detail.jpg" alt="Макро текстуры сувеля берёзы — работа № 192" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 192 · деталь</span>
               <span class="tg-card-status">
                 <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
                 <span>Продана</span>
@@ -5772,96 +5843,94 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
 
   <script id="bc-toteme-home-script-gsap" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script id="bc-toteme-home-script-flip" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js" defer></script>
 <script id="bc-toteme-home-script">
 (function () {
   var htmlEl = document.documentElement;
+  var stage = document.getElementById('bcLoumStage');
+  var counterEl = document.getElementById('loumCounter');
   var grid = document.getElementById('tgGrid');
-  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.tg-card')) : [];
+  var realMedias = grid ? Array.prototype.slice.call(grid.querySelectorAll('.tg-media')) : [];
+  var finished = false;
   var started = false;
 
-  function markIntroDone() {
+  function finishIntroImmediately() {
+    if (finished) return;
+    finished = true;
     htmlEl.classList.remove('bc-intro-active');
-    for (var i = 0; i < cards.length; i++) {
-      cards[i].style.transform = '';
-      cards[i].style.opacity = '';
-      cards[i].style.zIndex = '';
+    if (stage && stage.parentNode) {
+      stage.parentNode.removeChild(stage);
     }
     try {
       if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
     } catch (e) {}
   }
 
-  // Если пользователь вернулся через кнопку «Назад» (bfcache), мгновенно открываем сетку
+  // Возврат кнопкой «Назад» (bfcache) — всегда мгновенно без заставки
   window.addEventListener('pageshow', function (e) {
     if (e.persisted) {
-      markIntroDone();
+      finishIntroImmediately();
     }
   });
 
-  function runIntroLoum() {
-    if (started) return;
-    if (!htmlEl.classList.contains('bc-intro-active') || !grid || !cards.length) return;
-    if (!window.gsap || !window.Flip) {
-      markIntroDone();
+  function runLoumIntro() {
+    if (started || finished) return;
+    if (!htmlEl.classList.contains('bc-intro-active') || !stage || !grid) {
+      finishIntroImmediately();
+      return;
+    }
+    if (!window.gsap) {
+      finishIntroImmediately();
       return;
     }
     started = true;
 
-    // Сразу фиксируем просмотр в sessionStorage до окончания анимации
+    // Ставим флаг в sessionStorage сразу при старте
     try {
       if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
     } catch (e) {}
 
-    window.gsap.registerPlugin(window.Flip);
+    var loumCards = Array.prototype.slice.call(stage.querySelectorAll('.loum-card'));
+    var loumHead = stage.querySelector('.loum-head');
+    if (!loumCards.length) {
+      finishIntroImmediately();
+      return;
+    }
 
-    var stackCards = cards.slice(0, 7);
-    var restCards = cards.slice(7);
-    var angles = [-4, 3.2, -2.5, 4.2, -1.5, 2.2, -0.5];
+    var vw = window.innerWidth;
+    var vh = window.innerHeight;
+    var angles = [-4.2, 3.4, -2.6, 4.0, -1.8, 2.8, -3.1, 1.9, -1.2, 0.4];
     var origins = [
-      { x: -240, y: -150 },
-      { x: 250, y: -120 },
-      { x: -210, y: 160 },
-      { x: 230, y: 140 },
-      { x: 0, y: -230 },
-      { x: -170, y: 30 },
-      { x: 190, y: -30 }
+      { x: -vw * 0.28, y: -vh * 0.22 },
+      { x:  vw * 0.28, y: -vh * 0.18 },
+      { x: -vw * 0.26, y:  vh * 0.22 },
+      { x:  vw * 0.26, y:  vh * 0.20 },
+      { x:  0,         y: -vh * 0.30 },
+      { x: -vw * 0.24, y:  0 },
+      { x:  vw * 0.24, y:  0 },
+      { x: -vw * 0.14, y:  vh * 0.26 },
+      { x:  vw * 0.14, y: -vh * 0.26 },
+      { x:  0,         y:  vh * 0.28 }
     ];
 
-    // Фаза 1: Фотографии по одной слетаются и собираются в стопку в центре
+    var countObj = { val: 0 };
     var tl = window.gsap.timeline({
-      onComplete: function () {
-        // Снимаем точные координаты собранной стопки
-        var state = window.Flip.getState(cards);
-        htmlEl.classList.remove('bc-intro-active');
-
-        for (var j = 0; j < stackCards.length; j++) {
-          stackCards[j].style.transform = '';
-          stackCards[j].style.zIndex = '';
-        }
-        if (restCards.length) {
-          window.gsap.set(restCards, { opacity: 0 });
-        }
-
-        // Фаза 2: Стопка по одной раскрывается в ячейки сетки 2+4
-        window.Flip.from(state, {
-          duration: 1.2,
-          ease: 'power3.inOut',
-          stagger: 0.075,
-          absolute: true,
-          simple: true,
-          onStart: function () {
-            if (restCards.length) {
-              window.gsap.to(restCards, { opacity: 1, duration: 0.75, stagger: 0.06, delay: 0.25 });
-            }
-          },
-          onComplete: markIntroDone
-        });
-      }
+      onComplete: finishIntroImmediately
     });
 
-    stackCards.forEach(function (card, idx) {
-      var orig = origins[idx % origins.length];
+    // Фаза 1: Счётчик 000 -> 100 и сбор 10 фото в центральную стопку
+    tl.to(countObj, {
+      val: 100,
+      duration: 1.55,
+      ease: 'power2.inOut',
+      onUpdate: function () {
+        if (!counterEl) return;
+        var n = Math.round(countObj.val);
+        counterEl.textContent = (n < 10 ? '00' : (n < 100 ? '0' : '')) + n;
+      }
+    }, 0);
+
+    loumCards.forEach(function (card, idx) {
+      var org = origins[idx % origins.length];
       var rot = angles[idx % angles.length];
       card.style.zIndex = String(idx + 1);
       tl.fromTo(
@@ -5869,42 +5938,80 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         {
           xPercent: -50,
           yPercent: -50,
-          x: orig.x,
-          y: orig.y,
-          rotation: rot * 2.5,
-          scale: 0.86,
+          x: org.x,
+          y: org.y,
+          rotation: rot * 2.4,
+          scale: 0.84,
           opacity: 0
         },
         {
           xPercent: -50,
           yPercent: -50,
-          x: (idx % 2 === 0 ? -1 : 1) * (idx * 2),
-          y: idx * -2,
+          x: (idx % 2 === 0 ? -1 : 1) * (idx * 1.5),
+          y: idx * -1.5,
           rotation: rot,
-          scale: 1 - idx * 0.012,
+          scale: 1 - (loumCards.length - 1 - idx) * 0.008,
           opacity: 1,
-          duration: 0.58,
+          duration: 0.55,
           ease: 'power3.out'
         },
-        idx * 0.13
+        idx * 0.11
       );
     });
 
-    // Небольшая пауза на собранной стопке перед раскрытием
-    tl.to({}, { duration: 0.35 });
+    // Пауза на собранной стопке
+    tl.to({}, { duration: 0.3 });
+
+    // Плавно скрываем счётчик/заголовок интро
+    if (loumHead) {
+      tl.to(loumHead, { opacity: 0, duration: 0.25, ease: 'power1.out' });
+    }
+
+    // Фаза 2: Разлёт каждой карточки из стопки точно в свою ячейку сетки (без Flip и зависаний)
+    tl.add(function () {
+      var curVw = window.innerWidth;
+      var curVh = window.innerHeight;
+      var cardRect0 = loumCards[0].getBoundingClientRect();
+      var baseW = cardRect0.width || 300;
+
+      loumCards.forEach(function (card, idx) {
+        var targetMedia = realMedias[idx];
+        if (!targetMedia) return;
+        var r = targetMedia.getBoundingClientRect();
+        var dx = (r.left + r.width / 2) - (curVw / 2);
+        var dy = (r.top + r.height / 2) - (curVh / 2);
+        var targetScale = r.width / baseW;
+
+        window.gsap.to(card, {
+          xPercent: -50,
+          yPercent: -50,
+          x: dx,
+          y: dy,
+          scale: targetScale,
+          rotation: 0,
+          duration: 0.95,
+          delay: idx * 0.045,
+          ease: 'power3.inOut'
+        });
+      });
+    });
+
+    // Ждём завершения разлёта и мягко открываем живую сетку
+    tl.to({}, { duration: 1.2 });
+    tl.to(stage, {
+      opacity: 0,
+      duration: 0.35,
+      ease: 'power1.out'
+    });
   }
 
-  // Страховка: если CDN GSAP не загрузился, снимаем блокировку через 2.2 сек
-  setTimeout(function () {
-    if (!started && htmlEl.classList.contains('bc-intro-active')) {
-      markIntroDone();
-    }
-  }, 2200);
+  // Жёсткая страховка: максимум через 4.2 сек интро гарантированно снимается
+  setTimeout(finishIntroImmediately, 4200);
 
   if (document.readyState === 'complete') {
-    runIntroLoum();
+    runLoumIntro();
   } else {
-    window.addEventListener('load', runIntroLoum);
+    window.addEventListener('load', runLoumIntro);
   }
 
   // Видео в блоке Мастерская (#121110)
