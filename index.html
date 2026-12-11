@@ -4490,20 +4490,294 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
   <style id="bc-toteme-home-style">
-  /* === ГЛАВНАЯ: STUDIO LOUM (РАВНОМЕРНАЯ СЕТКА 4 КОЛОНКИ, ТОЛЬКО ФОТО С НОМЕРАМИ) + #121110 МАСТЕРСКАЯ === */
+  /* === ГЛАВНАЯ: МИНЕРАЛЬНЫЙ ИЗВЕСТНЯК #EFEDE8, 3 ВОЛНЫ (12 КОЛОНОК / 48px / 24px GAP), ШАПКА С ГАМБУРГЕРОМ #141312 === */
   html,
   body.page-home,
   html body.page-home main,
   html body.page-home footer.site-footer {
-    background: #F4F1EA !important;
-    background-color: #F4F1EA !important;
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
   }
 
-  html body.page-home header.bc-nav.bc-nav--scrolled {
-    background: rgba(244, 241, 234, 0.92) !important;
-    background-color: rgba(244, 241, 234, 0.92) !important;
+  /* 1. ШАПКА (height: 76px, без фона, без нижней линии, 48px от края) */
+  html body.page-home header.bc-nav.bc-home-header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    height: 76px !important;
+    min-height: 76px !important;
+    margin: 0 auto !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    z-index: 2000000 !important;
+    box-sizing: border-box !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled {
+    background: rgba(239, 237, 232, 0.9) !important;
+    background-color: rgba(239, 237, 232, 0.9) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    backdrop-filter: blur(12px) !important;
+    border-bottom: none !important;
+    max-width: 100% !important;
+    padding-left: max(48px, calc(50% - 672px)) !important;
+    padding-right: max(48px, calc(50% - 672px)) !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
+    transform: translateY(-100%) !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open {
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    transform: none !important;
+    max-width: 1440px !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
   }
 
+  html body.page-home header.bc-nav.bc-home-header .bc-nav__brand {
+    position: relative !important;
+    z-index: 2000005 !important;
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 600 !important;
+    font-size: 26px !important;
+    line-height: 1 !important;
+    letter-spacing: 0.14em !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    transition: color 250ms ease !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-nav__brand {
+    color: #EFEDE8 !important;
+    -webkit-text-fill-color: #EFEDE8 !important;
+  }
+
+  /* Правая группа в шапке: EN/RU + 32px + кнопка Меню = */
+  html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
+    position: relative !important;
+    z-index: 2000005 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-lang {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.06em !important;
+    line-height: 1 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-lang a,
+  html body.page-home header.bc-nav.bc-home-header .bc-lang span {
+    font-size: 12px !important;
+    letter-spacing: 0.06em !important;
+    padding: 6px 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-lang a {
+    color: #8A847E !important;
+    -webkit-text-fill-color: #8A847E !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-lang [aria-current] {
+    font-weight: 600 !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang [aria-current] {
+    color: #EFEDE8 !important;
+    -webkit-text-fill-color: #EFEDE8 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang a {
+    color: rgba(239, 237, 232, 0.58) !important;
+    -webkit-text-fill-color: rgba(239, 237, 232, 0.58) !important;
+  }
+
+  /* Кнопка Меню = (слово Меню 12px + 2 линии 18x1px с интервалом 5px) */
+  html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 10px !important;
+    width: auto !important;
+    height: 44px !important;
+    margin: 0 0 0 32px !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    color: #1A1918 !important;
+    -webkit-text-fill-color: #1A1918 !important;
+    position: relative !important;
+    z-index: 2000005 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+    color: #EFEDE8 !important;
+    -webkit-text-fill-color: #EFEDE8 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__label {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.04em !important;
+    line-height: 1 !important;
+    color: inherit !important;
+    pointer-events: none !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__lines {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    width: 18px !important;
+    height: 14px !important;
+    position: relative !important;
+    pointer-events: none !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__lines i {
+    position: static !important;
+    display: block !important;
+    width: 18px !important;
+    height: 1px !important;
+    background: currentColor !important;
+    transition: transform 260ms ease !important;
+    transform-origin: center !important;
+    pointer-events: none !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-menu-trigger__lines i:nth-child(1) {
+    transform: translateY(3px) rotate(45deg) !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-menu-trigger__lines i:nth-child(2) {
+    transform: translateY(-3px) rotate(-45deg) !important;
+  }
+
+  /* 2. ПОЛНОЭКРАННОЕ МЕНЮ #141312 (ОБОЖЖЁННОЕ ДЕРЕВО) НА ВСЕХ ЭКРАНАХ */
+  html body.page-home header.bc-nav.bc-home-header #bc-menu,
+  html.bc-js body.page-home header.bc-nav.bc-home-header #bc-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    position: fixed !important;
+    inset: 0 !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    background: #141312 !important;
+    background-color: #141312 !important;
+    color: #EFEDE8 !important;
+    padding: 96px max(48px, calc(50% - 672px)) 48px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    z-index: 2000001 !important;
+    transition: opacity 300ms ease, visibility 300ms ease !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open #bc-menu,
+  html.bc-js body.page-home header.bc-nav.bc-home-header.is-open #bc-menu {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-inner {
+    width: 100% !important;
+    max-width: 1344px !important;
+    margin: auto 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 36px !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links {
+    position: static !important;
+    transform: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a {
+    display: inline-block !important;
+    padding: 4px 0 !important;
+    margin: 0 !important;
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 500 !important;
+    font-size: clamp(30px, 3.6vw, 48px) !important;
+    line-height: 1.18 !important;
+    letter-spacing: -0.01em !important;
+    color: #EFEDE8 !important;
+    -webkit-text-fill-color: #EFEDE8 !important;
+    text-decoration: none !important;
+    transition: opacity 200ms ease !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a::after,
+  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a::before {
+    display: none !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a:hover {
+    opacity: 0.65 !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 12px 28px !important;
+    padding-top: 24px !important;
+    border-top: 1px solid rgba(239, 237, 232, 0.14) !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials a {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.04em !important;
+    color: rgba(239, 237, 232, 0.72) !important;
+    -webkit-text-fill-color: rgba(239, 237, 232, 0.72) !important;
+    text-decoration: none !important;
+    transition: color 200ms ease !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials a:hover {
+    color: #EFEDE8 !important;
+    -webkit-text-fill-color: #EFEDE8 !important;
+  }
+
+  /* 3. ПРЕЛОАДЕР-СТОПКА STUDIO LOUM (#EFEDE8) */
   #bcLoumStage {
     display: none;
     position: fixed;
@@ -4511,27 +4785,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     width: 100vw;
     height: 100vh;
     height: 100dvh;
-    background: #F4F1EA;
+    background: #EFEDE8;
     z-index: 9999999;
     overflow: hidden;
     pointer-events: none;
   }
-  html.bc-intro-active #bcLoumStage {
-    display: block;
-    pointer-events: auto;
-  }
-  html.bc-intro-active body.page-home {
-    overflow: hidden !important;
-  }
-  html.bc-intro-active #bc-toteme-home .tg-card,
-  html.bc-intro-active #bc-toteme-home .tg-all-row,
-  html.bc-intro-active #bc-toteme-home .tg-atelier-dark,
+  html.bc-intro-active #bcLoumStage { display: block; pointer-events: auto; }
+  html.bc-intro-active body.page-home { overflow: hidden !important; }
+  html.bc-intro-active #bc-wave-home .w-card,
   html.bc-intro-active body.page-home header.bc-nav,
-  html.bc-intro-active footer.site-footer {
-    opacity: 0;
-  }
+  html.bc-intro-active footer.site-footer { opacity: 0; }
 
-  /* Карточки стопки (+40%: 420px десктоп, 78vw мобильный), без рамок и фоновых полос */
   #bcLoumStage .loum-card {
     position: fixed;
     left: 50%;
@@ -4543,493 +4807,363 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     box-shadow: none !important;
     overflow: hidden;
     opacity: 0;
-    will-change: transform, opacity;
+    will-change: transform, width, height, opacity;
   }
-  #bcLoumStage .loum-card img,
-  #bc-toteme-home .tg-media img {
+  #bcLoumStage .loum-card img {
     display: block !important;
     width: 100% !important;
     height: 100% !important;
     max-width: none !important;
     max-height: none !important;
-    aspect-ratio: 4 / 5 !important;
     object-fit: cover !important;
-    object-position: center center !important;
-    margin: 0 !important;
-    padding: 0 !important;
+    object-position: center !important;
   }
 
-  /* Основная галерея: равные 4 колонки с первого ряда */
-  #bc-toteme-home {
+  /* 4. ТРИ ВОЛНЫ РАЗВЕСКИ (12 КОЛОНОК, max-width 1440px, padding-inline 48px, gap 24px) */
+  #bc-wave-home {
     display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     margin: 0 !important;
-    padding: var(--bc-nav-h, 76px) 0 0 0 !important;
-    background: #F4F1EA !important;
+    padding: 76px 0 0 0 !important;
+    background: #EFEDE8 !important;
     color: #1A1918 !important;
     font-family: 'Manrope', system-ui, -apple-system, sans-serif !important;
     box-sizing: border-box !important;
   }
-  #bc-toteme-home * { box-sizing: border-box; }
+  #bc-wave-home * { box-sizing: border-box; }
 
-  #bc-toteme-home .tg-container {
+  #bc-wave-home .w-container {
     width: 100%;
-    max-width: 1600px;
+    max-width: 1440px;
     margin: 0 auto;
-    padding: 40px 80px 96px;
+    padding: 36px 48px 112px;
   }
-  @media (max-width: 1024px) and (min-width: 768px) {
-    #bc-toteme-home .tg-container { padding: 32px 40px 72px; }
-  }
-  @media (max-width: 767px) {
-    #bc-toteme-home { padding-top: 64px !important; }
-    #bc-toteme-home .tg-container { padding: 24px 20px 64px; }
-  }
-
-  #bc-toteme-home .tg-grid {
+  #bc-wave-home .w-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: 24px;
-    row-gap: 40px;
+    row-gap: 0;
     align-items: start;
   }
-  @media (max-width: 1024px) and (min-width: 768px) {
-    #bc-toteme-home .tg-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      column-gap: 20px;
-      row-gap: 32px;
-    }
-  }
-  @media (max-width: 767px) {
-    #bc-toteme-home .tg-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      column-gap: 16px;
-      row-gap: 24px;
-    }
-  }
 
-  #bc-toteme-home .tg-card {
-    display: block;
+  #bc-wave-home .w-card {
     margin: 0;
     padding: 0;
     min-width: 0;
   }
-  #bc-toteme-home .tg-card-link {
+  #bc-wave-home .w-card-link {
     display: block;
     color: inherit;
     text-decoration: none;
   }
-  #bc-toteme-home .tg-media {
-    position: relative;
+  #bc-wave-home .w-media {
     width: 100%;
-    aspect-ratio: 4 / 5;
-    background: #EAE5DB;
     overflow: hidden;
+    background: transparent;
   }
-  #bc-toteme-home .tg-media picture {
+  #bc-wave-home .w-media picture {
     display: block;
     width: 100%;
     height: 100%;
+  }
+  #bc-wave-home .w-media img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    transition: transform 600ms cubic-bezier(.2,.7,.2,1);
   }
   @media (hover: hover) {
-    #bc-toteme-home .tg-media img { transition: transform 600ms cubic-bezier(.2,.7,.2,1); }
-    #bc-toteme-home .tg-card-link:hover .tg-media img { transform: scale(1.025); }
-  }
-
-  /* Под фото только номер работы */
-  #bc-toteme-home .tg-card-meta {
-    padding-top: 10px;
-  }
-  #bc-toteme-home .tg-card-no {
-    display: block;
-    font-size: 13px;
-    font-weight: 500;
-    color: #1A1918;
-    letter-spacing: 0.02em;
-  }
-
-  #bc-toteme-home .tg-all-row {
-    margin-top: 56px;
-    padding-top: 24px;
-    border-top: 1px solid rgba(26, 25, 24, 0.1);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-  #bc-toteme-home .tg-all-link {
-    font-size: 14px;
-    font-weight: 500;
-    color: #1A1918;
-    border-bottom: 1px solid #1A1918;
-    padding-bottom: 2px;
-    text-decoration: none;
-    transition: color 200ms ease, border-color 200ms ease;
-  }
-  #bc-toteme-home .tg-all-link:hover {
-    color: #B6452C;
-    border-color: #B6452C;
-  }
-
-  /* === ЕДИНСТВЕННЫЙ ТЁМНЫЙ БЛОК (#121110) — «МАСТЕРСКАЯ» С ВИДЕО === */
-  #bc-toteme-home .tg-atelier-dark {
-    width: 100%;
-    background: #121110;
-    color: #F4F1EA;
-  }
-  #bc-toteme-home .tg-atelier-inner {
-    width: 100%;
-    max-width: 1600px;
-    margin: 0 auto;
-    padding: 96px 80px;
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    column-gap: 24px;
-    row-gap: 36px;
-    align-items: center;
-  }
-  @media (max-width: 1024px) and (min-width: 768px) {
-    #bc-toteme-home .tg-atelier-inner {
-      padding: 72px 40px;
-      grid-template-columns: repeat(8, minmax(0, 1fr));
-      column-gap: 20px;
-    }
-  }
-  @media (max-width: 767px) {
-    #bc-toteme-home .tg-atelier-inner {
-      padding: 64px 20px;
-      grid-template-columns: 1fr;
-      gap: 28px;
+    #bc-wave-home .w-card-link:hover .w-media img {
+      transform: scale(1.02);
     }
   }
 
-  #bc-toteme-home .tg-atelier-copy {
-    grid-column: 1 / 6;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-  }
-  #bc-toteme-home .tg-atelier-video-col {
-    grid-column: 7 / 13;
-    display: flex;
-    justify-content: flex-end;
-  }
-  @media (max-width: 1024px) and (min-width: 768px) {
-    #bc-toteme-home .tg-atelier-copy { grid-column: 1 / 5; }
-    #bc-toteme-home .tg-atelier-video-col { grid-column: 5 / 9; }
-  }
-  @media (max-width: 767px) {
-    #bc-toteme-home .tg-atelier-copy,
-    #bc-toteme-home .tg-atelier-video-col {
-      grid-column: 1 / -1;
-      justify-content: flex-start;
-    }
-  }
+  /* Точные колонки, пропорции и воздушные смещения по таблице (десктоп >= 768px) */
+  /* Волна 1 */
+  #bc-wave-home .w-card--200 { grid-row: 1; grid-column: 1 / 6; margin-top: 0; }
+  #bc-wave-home .w-card--200 .w-media { aspect-ratio: 1 / 1; }
 
-  #bc-toteme-home .tg-atelier-kicker {
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.6px;
-    text-transform: uppercase;
-    color: rgba(244, 241, 234, 0.6);
-  }
-  #bc-toteme-home .tg-atelier-title {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-weight: 500;
-    font-size: 36px;
-    line-height: 1.15;
-    color: #F4F1EA !important;
-    -webkit-text-fill-color: #F4F1EA !important;
-    margin: 0;
-  }
-  #bc-toteme-home .tg-atelier-text {
-    font-size: 15px;
-    line-height: 1.65;
-    color: rgba(244, 241, 234, 0.78);
-    max-width: 44ch;
-  }
-  #bc-toteme-home .tg-atelier-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 16px 24px;
-    margin-top: 8px;
-  }
-  #bc-toteme-home .tg-btn-terracotta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    height: 46px;
-    padding: 0 26px;
-    background: #B6452C;
-    border: 1px solid #B6452C;
-    color: #F4F1EA !important;
-    font-family: 'Manrope', sans-serif;
-    font-size: 13px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: opacity 200ms ease;
-  }
-  #bc-toteme-home .tg-btn-terracotta:hover { opacity: 0.9; }
-  #bc-toteme-home .tg-atelier-link {
-    font-size: 14px;
-    font-weight: 500;
-    color: #F4F1EA !important;
-    border-bottom: 1px solid rgba(244, 241, 234, 0.45);
-    padding-bottom: 2px;
-    text-decoration: none;
-  }
-  #bc-toteme-home .tg-atelier-link:hover { border-color: #F4F1EA; }
+  #bc-wave-home .w-card--248 { grid-row: 1; grid-column: 7 / 10; margin-top: 96px; }
+  #bc-wave-home .w-card--248 .w-media { aspect-ratio: 1 / 1; }
 
-  #bc-toteme-home .tg-video-frame {
-    position: relative;
-    width: 100%;
-    max-width: 440px;
-    aspect-ratio: 4 / 5;
-    background: #121110;
-    overflow: hidden;
-  }
-  @media (max-width: 767px) {
-    #bc-toteme-home .tg-video-frame { max-width: 100%; }
-  }
-  #bc-toteme-home .tg-video-frame video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    cursor: pointer;
-  }
-  #bc-toteme-home .tg-video-ui {
-    position: absolute;
-    right: 12px;
-    bottom: 12px;
-    z-index: 3;
-    display: flex;
-    gap: 6px;
-  }
-  #bc-toteme-home .tg-video-btn {
-    display: inline-flex;
-    align-items: center;
-    height: 32px;
-    padding: 0 11px;
-    background: rgba(18, 17, 16, 0.78);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    color: #F4F1EA;
-    border: 1px solid rgba(244, 241, 234, 0.28);
-    font-family: 'Manrope', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    cursor: pointer;
-  }
+  #bc-wave-home .w-card--197 { grid-row: 1; grid-column: 10 / 13; margin-top: 24px; }
+  #bc-wave-home .w-card--197 .w-media { aspect-ratio: 3 / 4; }
 
-  /* Статус рядом с номером под фото */
-  #bc-toteme-home .tg-card-meta {
+  /* Волна 2 */
+  #bc-wave-home .w-card--188 { grid-row: 2; grid-column: 2 / 6; margin-top: 110px; }
+  #bc-wave-home .w-card--188 .w-media { aspect-ratio: 4 / 5; }
+
+  #bc-wave-home .w-card--247 { grid-row: 2; grid-column: 8 / 11; margin-top: 50px; }
+  #bc-wave-home .w-card--247 .w-media { aspect-ratio: 1 / 1; }
+
+  /* Волна 3 */
+  #bc-wave-home .w-card--254 { grid-row: 3; grid-column: 1 / 6; margin-top: 100px; }
+  #bc-wave-home .w-card--254 .w-media { aspect-ratio: 4 / 3; }
+
+  #bc-wave-home .w-card--253 { grid-row: 3; grid-column: 6 / 9; margin-top: 150px; }
+  #bc-wave-home .w-card--253 .w-media { aspect-ratio: 4 / 5; }
+
+  #bc-wave-home .w-card--192 { grid-row: 3; grid-column: 9 / 13; margin-top: 64px; }
+  #bc-wave-home .w-card--192 .w-media { aspect-ratio: 4 / 3; }
+
+  /* Подписи под фото: отступ 8px, слева, 11px, 0.02em, #1A1918 55% (100% при наведении) */
+  #bc-wave-home .w-caption {
     display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: baseline !important;
-    justify-content: space-between !important;
-    gap: 4px 10px !important;
-    padding-top: 10px !important;
-  }
-  #bc-toteme-home .tg-card-no {
-    display: inline-block !important;
-    font-size: 13px !important;
-    font-weight: 500 !important;
-    color: #1A1918 !important;
-    letter-spacing: 0.02em !important;
-  }
-  #bc-toteme-home .tg-card-status {
-    display: inline-flex !important;
     align-items: center !important;
-    gap: 6px !important;
-    font-size: 12px !important;
+    justify-content: flex-start !important;
+    gap: 5px !important;
+    padding: 8px 0 0 0 !important;
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
     font-weight: 500 !important;
-    color: #625B55 !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0.02em !important;
+    color: rgba(26, 25, 24, 0.55) !important;
+    -webkit-text-fill-color: rgba(26, 25, 24, 0.55) !important;
+    transition: color 220ms ease, -webkit-text-fill-color 220ms ease !important;
   }
-  #bc-toteme-home .tg-card-status--avail {
-    color: #B6452C !important;
+  #bc-wave-home .w-card-link:hover .w-caption {
+    color: rgba(26, 25, 24, 1) !important;
+    -webkit-text-fill-color: rgba(26, 25, 24, 1) !important;
   }
-  #bc-toteme-home .tg-dot {
-    width: 6px !important;
-    height: 6px !important;
-    border-radius: 50% !important;
+  #bc-wave-home .w-avail-dot {
     display: inline-block !important;
+    width: 4px !important;
+    height: 4px !important;
+    border-radius: 50% !important;
+    background: #A64B2A !important;
     flex-shrink: 0 !important;
   }
-  #bc-toteme-home .tg-dot--avail {
-    background: #B6452C !important;
-  }
-  #bc-toteme-home .tg-dot--sold {
-    border: 1.5px solid #625B55 !important;
-    background: transparent !important;
-    box-sizing: border-box !important;
-  }
-  @media (max-width: 420px) {
-    #bc-toteme-home .tg-card-status {
-      font-size: 11px !important;
-    }
+
+  /* Футер на главной выровнен по контейнеру 1440px / 48px на фоне #EFEDE8 */
+  html body.page-home footer.site-footer > .container {
+    max-width: 1440px !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
   }
 
+  /* === МОБИЛЬНАЯ ВЕРСИЯ (< 768px): L 100%, M 82% влево/вправо, S 68% влево/вправо, шаг 56px === */
+  @media (max-width: 767px) {
+    html body.page-home header.bc-nav.bc-home-header,
+    html body.page-home header.bc-nav.bc-home-header.is-open,
+    html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header .bc-nav__brand {
+      font-size: 22px !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
+      margin-left: 20px !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header #bc-menu,
+    html.bc-js body.page-home header.bc-nav.bc-home-header #bc-menu {
+      padding: 88px 20px 36px !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a {
+      font-size: 28px !important;
+    }
+
+    #bc-wave-home .w-container {
+      padding: 20px 20px 64px !important;
+    }
+    #bc-wave-home .w-grid {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0 !important;
+    }
+    #bc-wave-home .w-card {
+      grid-row: auto !important;
+      grid-column: auto !important;
+      margin-top: 56px !important;
+    }
+    #bc-wave-home .w-card--200 {
+      margin-top: 0 !important;
+    }
+    /* L: 100% */
+    #bc-wave-home .w-card--200,
+    #bc-wave-home .w-card--254 {
+      width: 100% !important;
+    }
+    /* M: 82% с прижатием влево/вправо */
+    #bc-wave-home .w-card--188 {
+      width: 82% !important;
+      margin-right: auto !important;
+      margin-left: 0 !important;
+    }
+    #bc-wave-home .w-card--192 {
+      width: 82% !important;
+      margin-left: auto !important;
+      margin-right: 0 !important;
+    }
+    /* S: 68% с поочерёдным смещением */
+    #bc-wave-home .w-card--248,
+    #bc-wave-home .w-card--247 {
+      width: 68% !important;
+      margin-left: auto !important;
+      margin-right: 0 !important;
+    }
+    #bc-wave-home .w-card--197,
+    #bc-wave-home .w-card--253 {
+      width: 68% !important;
+      margin-right: auto !important;
+      margin-left: 0 !important;
+    }
+
+    html body.page-home footer.site-footer > .container {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+  }
 </style>
 </head>
 <body class="page-home page-cube">
 <!-- BYCRAFT:BODY:START -->
-<header class="bc-nav">
+<header class="bc-nav bc-home-header">
   <a class="bc-nav__brand" href="/" aria-label="BYCRAFT: на главную">BYCRAFT</a>
-  <button class="bc-nav__toggle" type="button" aria-expanded="false" aria-controls="bc-menu" aria-label="Меню"><i></i><i></i></button>
-  <nav class="bc-nav__menu" id="bc-menu" aria-label="Основная навигация">
-    <ul>
-        <li><a href="/works/">Работы</a></li>
-        <li><a href="/workshop/">Мастерская</a></li>
-        <li><a href="/events/">События</a></li>
-        <li><a href="/contacts/">Контакты</a></li>
-    </ul>
+
+  <div class="bc-home-header__right">
     <div class="bc-lang" role="group" aria-label="Язык / Language">
       <a href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a><span class="bc-lang__sep" aria-hidden="true">/</span><span aria-current="true" lang="ru">RU</span>
     </div>
-    <a class="bc-nav__tg" href="https://t.me/bycraft" target="_blank" rel="noopener">Telegram-канал</a>
+
+    <button class="bc-nav__toggle bc-menu-trigger" type="button" aria-expanded="false" aria-controls="bc-menu" aria-label="Меню">
+      <span class="bc-menu-trigger__label">Меню</span>
+      <span class="bc-menu-trigger__lines" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+
+  <nav class="bc-nav__menu" id="bc-menu" aria-label="Основная навигация">
+    <div class="bc-overlay-inner">
+      <ul class="bc-overlay-links">
+        <li><a href="/works/">Работы</a></li>
+        <li><a href="/workshop/">Мастерская</a></li>
+        <li><a href="/events/">События</a></li>
+        <li><a href="/designers/">Дизайнерам интерьеров</a></li>
+        <li><a href="/curators/">Кураторам</a></li>
+        <li><a href="/contacts/">Контакты</a></li>
+      </ul>
+      <div class="bc-overlay-socials">
+        <a href="https://t.me/bycraft" target="_blank" rel="noopener">Telegram-канал ↗</a>
+        <a href="https://www.instagram.com/bycraft.by/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
   </nav>
 </header>
 
   <div id="bcLoumStage" aria-hidden="true">
-    <div class="loum-card"><img src="/images/works/work-200.webp?v=3" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/home/grid-05.webp?v=2" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/works/work-197.webp?v=4" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/works/work-192.webp?v=2" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/works/work-248.webp?v=2" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/works/work-247.webp" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/works/work-253.webp" alt="" decoding="async"></div>
-    <div class="loum-card"><img src="/images/works/work-254.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="0"><img src="/images/works/work-200.webp?v=3" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="1"><img src="/images/works/work-248.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="2"><img src="/images/works/work-197.webp?v=4" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="3"><img src="/images/home/grid-05.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="4"><img src="/images/works/work-247.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="5"><img src="/images/works/work-254.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="6"><img src="/images/works/work-253.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="7"><img src="/images/works/work-192.webp?v=2" alt="" decoding="async"></div>
   </div>
 
-  <main id="bc-toteme-home">
-    <div class="tg-container">
-      <div class="tg-grid" id="tgGrid">
-        <article class="tg-card">
-          <a href="/works/work-200/" class="tg-card-link">
-            <div class="tg-media">
+  <main id="bc-wave-home">
+    <div class="w-container">
+      <div class="w-grid" id="wWaveGrid">
+        <article class="w-card w-card--200" data-slot="0">
+          <a href="/works/work-200/" class="w-card-link">
+            <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-200.webp?v=3" type="image/webp">
-                <img src="/images/works/work-200.jpg?v=3" alt="Работа № 200" loading="eager" decoding="async">
+                <img src="/images/works/work-200.jpg?v=3" alt="Скульптура из сувеля берёзы № 200" loading="eager" decoding="async">
               </picture>
             </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 200</span>
-              <span class="tg-card-status tg-card-status--avail"><span class="tg-dot tg-dot--avail" aria-hidden="true"></span><span>в наличии</span></span>
-            </div>
+            <div class="w-caption w-caption--avail"><span>№ 200</span><span class="w-avail-sep" aria-hidden="true">·</span><span class="w-avail-dot" aria-hidden="true"></span><span>В наличии</span></div>
           </a>
         </article>
 
-        <article class="tg-card">
-          <a href="/works/work-188/" class="tg-card-link">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
-                <img src="/images/home/grid-05.jpg?v=2" alt="Работа № 188 в интерьере" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 188</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
-            </div>
-          </a>
-        </article>
-
-        <article class="tg-card">
-          <a href="/works/work-197/" class="tg-card-link">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
-                <img src="/images/works/work-197.jpg?v=4" alt="Работа № 197" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 197</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
-            </div>
-          </a>
-        </article>
-
-        <article class="tg-card">
-          <a href="/works/work-192/" class="tg-card-link">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-192.webp?v=2" type="image/webp">
-                <img src="/images/works/work-192.jpg?v=2" alt="Работа № 192" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 192</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
-            </div>
-          </a>
-        </article>
-
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
+        <article class="w-card w-card--248" data-slot="1">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
-                <img src="/images/works/work-248.jpg?v=2" alt="Работа № 248" loading="eager" decoding="async">
+                <img src="/images/works/work-248.jpg?v=2" alt="Скульптура № 248 (вид сверху)" loading="eager" decoding="async">
               </picture>
             </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 248</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
-            </div>
+            <div class="w-caption"><span>№ 248</span></div>
           </a>
         </article>
 
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
+        <article class="w-card w-card--197" data-slot="2">
+          <a href="/works/work-197/" class="w-card-link">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
+                <img src="/images/works/work-197.jpg?v=4" alt="Скульптура № 197 на бетонном кубе" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="w-caption"><span>№ 197</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--188" data-slot="3">
+          <a href="/works/work-188/" class="w-card-link">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
+                <img src="/images/home/grid-05.jpg?v=2" alt="Скульптура № 188 в интерьере" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="w-caption"><span>№ 188</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--247" data-slot="4">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-247.webp" type="image/webp">
-                <img src="/images/works/work-247.jpg" alt="Работа № 247" loading="eager" decoding="async">
+                <img src="/images/works/work-247.jpg" alt="Скульптура № 247 на чёрном фоне" loading="eager" decoding="async">
               </picture>
             </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 247</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
-            </div>
+            <div class="w-caption"><span>№ 247</span></div>
           </a>
         </article>
 
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
-              <picture>
-                <source srcset="/images/works/work-253.webp" type="image/webp">
-                <img src="/images/works/work-253.jpg" alt="Работа № 253" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 253</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
-            </div>
-          </a>
-        </article>
-
-        <article class="tg-card">
-          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="tg-media">
+        <article class="w-card w-card--254" data-slot="5">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-254.webp" type="image/webp">
-                <img src="/images/works/work-254.jpg" alt="Работа № 254" loading="eager" decoding="async">
+                <img src="/images/works/work-254.jpg" alt="Скульптура № 254" loading="eager" decoding="async">
               </picture>
             </div>
-            <div class="tg-card-meta">
-              <span class="tg-card-no">№ 254</span>
-              <span class="tg-card-status"><span class="tg-dot tg-dot--sold" aria-hidden="true"></span><span>в частной коллекции</span></span>
+            <div class="w-caption"><span>№ 254</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--253" data-slot="6">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/works/work-253.webp" type="image/webp">
+                <img src="/images/works/work-253.jpg" alt="Скульптура № 253 на сером блоке" loading="eager" decoding="async">
+              </picture>
             </div>
+            <div class="w-caption"><span>№ 253</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--192" data-slot="7">
+          <a href="/works/work-192/" class="w-card-link">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/works/work-192.webp?v=2" type="image/webp">
+                <img src="/images/works/work-192.jpg?v=2" alt="Скульптура № 192 на тёмном столе" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="w-caption"><span>№ 192</span></div>
           </a>
         </article>
       </div>
@@ -5700,8 +5834,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 (function () {
   var htmlEl = document.documentElement;
   var stage = document.getElementById('bcLoumStage');
-  var grid = document.getElementById('tgGrid');
-  var realMedias = grid ? Array.prototype.slice.call(grid.querySelectorAll('.tg-media')) : [];
+  var grid = document.getElementById('wWaveGrid');
   var finished = false;
   var started = false;
 
@@ -5718,9 +5851,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 
   window.addEventListener('pageshow', function (e) {
-    if (e.persisted) {
-      finishIntroImmediately();
-    }
+    if (e.persisted) finishIntroImmediately();
   });
 
   function runLoumIntro() {
@@ -5749,7 +5880,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     var vh = window.innerHeight;
     var angles = [0.5, -3.2, 2.8, -2.1, 3.6, -1.6, 2.2, -3.5];
     var origins = [
-      { x: 0,         y: -vh * 0.28 },
+      { x: 0,          y: -vh * 0.28 },
       { x: -vw * 0.28, y: -vh * 0.20 },
       { x:  vw * 0.28, y: -vh * 0.16 },
       { x: -vw * 0.26, y:  vh * 0.22 },
@@ -5760,11 +5891,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     ];
 
     var n = loumCards.length;
-    var tl = window.gsap.timeline({
-      onComplete: finishIntroImmediately
-    });
+    var tl = window.gsap.timeline({ onComplete: finishIntroImmediately });
 
-    // Фаза 1: Фотографии по одной собираются в центральную стопку; № 200 (индекс 0) ложится сверху последней
+    // Фаза 1: Сбор не-белых фото в стопку, № 200 (slot 0, индекс 0) ложится сверху последней
     for (var step = 0; step < n; step++) {
       var cardIdx = (n - 1) - step;
       var card = loumCards[cardIdx];
@@ -5791,60 +5920,64 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           rotation: rot,
           scale: 1 - (n - 1 - step) * 0.008,
           opacity: 1,
-          duration: 0.85,
+          duration: 0.82,
           ease: 'power3.out'
         },
         step * 0.18
       );
     }
 
-    // Пауза на собранной стопке
     tl.to({}, { duration: 0.38 });
 
-    // Фаза 2 (как на studioloum.com): сначала нижние карты вылетают в разные стороны, затем верхние хаотично
+    // Фаза 2: Сначала нижние разлетаются в разные стороны, потом верхние хаотично точно в свои пропорции и позиции 3 волн
     tl.add(function () {
       var curVw = window.innerWidth;
       var curVh = window.innerHeight;
-      var cardRect0 = loumCards[0].getBoundingClientRect();
-      var baseW = cardRect0.width || 300;
 
-      // Сначала нижние (7, 4, 6, 5) в разные стороны, потом верхние (3, 1, 2, 0) хаотично
-      var dealPlan = [
-        { idx: 7, delay: 0.00, dur: 0.82 },
-        { idx: 4, delay: 0.05, dur: 0.85 },
-        { idx: 6, delay: 0.11, dur: 0.80 },
-        { idx: 5, delay: 0.16, dur: 0.84 },
-        { idx: 3, delay: 0.34, dur: 0.86 },
-        { idx: 1, delay: 0.43, dur: 0.80 },
-        { idx: 2, delay: 0.54, dur: 0.88 },
-        { idx: 0, delay: 0.62, dur: 0.90 }
-      ];
+      // Разлёт от нижних к верхним с учётом их индексов в стопке
+      var order = [];
+      for (var i = n - 1; i >= 0; i--) order.push(i);
+      // Перемешиваем нижние (n-1..ceil(n/2)) в разные стороны, затем верхние хаотично
+      var mid = Math.ceil(n / 2);
+      var lower = order.slice(0, n - mid);
+      var upper = order.slice(n - mid);
+      if (upper.length >= 2) {
+        // Убедимся что idx=0 (#200) уходит финальной хаотично
+        upper = upper.filter(function (v) { return v !== 0; });
+        if (upper.length >= 2) {
+          var tmp = upper[0]; upper[0] = upper[1]; upper[1] = tmp;
+        }
+        upper.push(0);
+      }
+      var planOrder = lower.concat(upper);
 
-      dealPlan.forEach(function (item) {
-        var card = loumCards[item.idx];
-        var targetMedia = realMedias[item.idx];
-        if (!card || !targetMedia) return;
-        var r = targetMedia.getBoundingClientRect();
+      planOrder.forEach(function (cardIdx, posIdx) {
+        var card = loumCards[cardIdx];
+        var slot = card.getAttribute('data-target-slot');
+        var targetCard = grid.querySelector('.w-card[data-slot="' + slot + '"] .w-media');
+        if (!targetCard) return;
+
+        var r = targetCard.getBoundingClientRect();
         var dx = (r.left + r.width / 2) - (curVw / 2);
         var dy = (r.top + r.height / 2) - (curVh / 2);
-        var targetScale = r.width / baseW;
+        var delay = posIdx < lower.length ? posIdx * 0.06 : 0.34 + (posIdx - lower.length) * 0.10;
 
         window.gsap.to(card, {
           xPercent: -50,
           yPercent: -50,
           x: dx,
           y: dy,
-          scale: targetScale,
+          width: r.width,
+          height: r.height,
           rotation: 0,
-          duration: item.dur,
-          delay: item.delay,
+          duration: 0.84,
+          delay: delay,
           ease: 'expo.inOut'
         });
       });
     });
 
-    // Дожидаемся последнего приземления (0.62 + 0.90 = 1.52s)
-    tl.to({}, { duration: 1.58 });
+    tl.to({}, { duration: 1.55 });
     tl.add(function () {
       htmlEl.classList.remove('bc-intro-active');
     });
