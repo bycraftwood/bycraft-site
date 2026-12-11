@@ -1,6 +1,6 @@
 /* BYCRAFT: Вход + Hero (генерируется update_site.py) */
 :root{
-  --bc-paper:#F8F8F6;--bc-ink:#1A1918;--bc-ember:#B6452C;--bc-nav-h:64px;
+  --bc-paper:#FAFAFA;--bc-ink:#1A1918;--bc-ember:#B6452C;--bc-nav-h:64px;
   --bc-chip-h:44px;                      /* единая высота кнопки и подписи к фото */
   --bc-chip-w:20.5rem;                   /* запасная ширина; точную ставит скрипт по ширине подписи */
   --bc-edge:clamp(16px,2.4vw,40px);      /* общий отступ от низа: кнопка и подпись на одной линии */

@@ -299,7 +299,7 @@
 /* ================= КОНЕЦ ШРИФТОВ ================= */
 
 :root {
-  --color-bg: #F8F8F6;
+  --color-bg: #FAFAFA;
   --color-primary: #1A1918;
   --color-secondary: #625B55;
   --color-muted: #625B55;
@@ -941,7 +941,7 @@ img, video {
 .site-footer {
   margin-top: auto;
   padding: 50px 0;
-  background-color: #F8F8F6;
+  background-color: #FAFAFA;
   color: #1A1918;
   font-size: 14px;
   line-height: 1.7;
@@ -1909,7 +1909,7 @@ picture img {
     height: calc(100vh - 53px) !important;
     max-height: calc(100vh - 53px) !important;
     overflow-y: auto !important;
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
     z-index: 99998 !important;
     padding: 24px 20px 48px !important;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
@@ -2809,7 +2809,7 @@ main > section.container {
 /* Cookie — читаемый контраст */
 .cookie-banner {
   color: #222629 !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   z-index: 100001 !important;
 }
 
@@ -2911,7 +2911,7 @@ html, body {
   color: var(--color-primary, #1A1918) !important;
 }
 .site-header {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border-bottom-color: #E5E0D8 !important;
 }
 .brand-logo, .nav-link, .section-title, .lead-text, h1, h2, h3 {
@@ -5511,13 +5511,13 @@ i .work-subtitle-muted,
 
 /* === BYCRAFT PALETTE 2026-10 === */
 :root {
-  --color-bg: #F8F8F6 !important;
+  --color-bg: #FAFAFA !important;
   --color-primary: #1A1918 !important;
   --color-secondary: #625B55 !important;
   --color-muted: #625B55 !important;
   --color-border: #E5DFD4 !important;
   --color-dark: #241C18 !important;
-  --color-footer: #F8F8F6 !important;
+  --color-footer: #FAFAFA !important;
   --color-accent: #B6452C !important;
 }
 
@@ -6022,7 +6022,7 @@ main {
 /* layout: карта сверху, страны сеткой снизу */
 .geography-section .map-svg-wrap {
   width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border: 1px solid rgba(42, 33, 28, 0.12) !important;
   padding: 12px !important;
   margin-bottom: 0 !important;
@@ -6044,7 +6044,7 @@ main {
   margin: 0 !important;
   border: 1px solid rgba(42, 33, 28, 0.14) !important;
   border-top: none !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   box-sizing: border-box !important;
 }
 .geography-section .continent-group {
@@ -6233,15 +6233,15 @@ h2.section-title,
 
 /* === TYPO + COLOR SYSTEM 2026-10-31 === */
 :root {
-  --color-bg: #F8F8F6 !important;
+  --color-bg: #FAFAFA !important;
   --color-primary: #1A1918 !important;
   --color-secondary: #625B55 !important;
   --color-muted: #625B55 !important;
   --color-dark: #241C18 !important;
-  --color-footer: #F8F8F6 !important;
+  --color-footer: #FAFAFA !important;
   --color-accent: #B6452C !important;
   --color-soft: #EDE3D3 !important;
-  --color-on-dark: #F8F8F6 !important;
+  --color-on-dark: #FAFAFA !important;
   --color-footer-muted: #B5A898 !important;
   --font-base: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif !important;
   --font-serif: 'Cormorant Garamond', Georgia, serif !important;
@@ -6359,7 +6359,7 @@ h2.section-title,
 /* 6. мобильная шапка */
 @media (max-width: 900px) {
   .site-header {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   .mobile-toggle {
     color: #1A1918 !important;
@@ -6370,7 +6370,7 @@ h2.section-title,
 
 /* 7. подвал */
 .site-footer {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 .site-footer a {
@@ -6398,7 +6398,7 @@ h2.section-title,
 .cookie-banner,
 .cookie-banner--v2,
 #cookieBanner {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border-color: rgba(42,33,28,0.15) !important;
   color: #1A1918 !important;
 }
@@ -6415,7 +6415,7 @@ h2.section-title,
   color: #F7F3EC !important;
 }
 .cookie-settings__box {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 
 /* 9. placeholder под фото */
@@ -6500,7 +6500,7 @@ h3.event-name {
 .filter-select,
 select.works-filter,
 .works-toolbar select {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border: 1px solid #1A1918 !important;
   color: #1A1918 !important;
 }
@@ -6570,7 +6570,7 @@ blockquote,
 .contacts-hero,
 body.page-contacts main,
 .contacts-dark {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 .contacts-dark p,
@@ -6619,7 +6619,7 @@ body.page-contacts main,
 /* mobile header */
 @media (max-width: 900px) {
   .site-header {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   .mobile-toggle {
     color: #1A1918 !important;
@@ -6707,7 +6707,7 @@ select.works-filter,
   min-width: 280px !important;
   width: auto !important;
   max-width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border: 1px solid #1A1918 !important;
   color: #1A1918 !important;
   padding: 10px 36px 10px 14px !important;
@@ -6765,7 +6765,7 @@ select.works-filter,
 /* === FIXES 2026-10-31c === */
 
 @media (max-width: 900px) {
-  .site-header { background: #F8F8F6 !important; }
+  .site-header { background: #FAFAFA !important; }
   .mobile-toggle {
     color: #1A1918 !important;
     border: 1px solid #1A1918 !important;
@@ -6832,7 +6832,7 @@ h1.page-h1 {
 select.works-filter {
   appearance: none !important;
   -webkit-appearance: none !important;
-  background-color: #F8F8F6 !important;
+  background-color: #FAFAFA !important;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%232A211C' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") !important;
   background-repeat: no-repeat !important;
   background-position: right 12px center !important;
@@ -7018,7 +7018,7 @@ select.works-filter {
 /* mobile header / menu */
 @media (max-width: 900px) {
   .site-header {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   .mobile-toggle {
     background: transparent !important;
@@ -7029,7 +7029,7 @@ select.works-filter {
     letter-spacing: normal;
   }
   .main-nav {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
     border-color: #E5DFD4 !important;
   }
   .main-nav .nav-link,
@@ -7164,7 +7164,7 @@ h2.section-title,
 
 /* cookie */
 .cookie-banner, .cookie-banner--v2, #cookieBanner, .cookie-settings__box {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 .cookie-btn {
   font-size: 13px !important;
@@ -7587,7 +7587,7 @@ a.nav-how-to-buy:hover {
 body.page-contacts,
 .page-contacts main,
 .contacts-page {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 .contacts-dark {
   background: transparent !important;
@@ -7615,7 +7615,7 @@ body.page-contacts,
   color: #F7F3EC !important;
 }
 .contact-card .btn-telegram {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #241C18 !important;
   border-color: #F7F3EC !important;
 }
@@ -7648,7 +7648,7 @@ body.page-contacts,
 .page-contacts,
 .page-contacts main,
 .page-contacts .container {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 .page-contacts .contact-card,
@@ -7699,14 +7699,14 @@ p.geo-before-intro {
 /* 1 mobile menu — no white panel */
 @media (max-width: 900px) {
   .site-header {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   .main-nav,
   .main-nav.open,
   nav.main-nav,
   .site-header .main-nav {
-    background: #F8F8F6 !important;
-    background-color: #F8F8F6 !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
     box-shadow: 0 8px 24px rgba(42, 33, 28, 0.08) !important;
   }
   .mobile-toggle {
@@ -7723,8 +7723,8 @@ body.page-contacts main,
 html body.page-contacts main,
 body.page-contacts main.container,
 .page-contacts main {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
 }
 body.page-contacts .contact-card,
@@ -7840,7 +7840,7 @@ a.workshop-works-link {
 .cookie-banner,
 .cookie-banner--v2,
 #cookieBanner {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border: 1px solid #E5DFD4 !important;
   box-shadow: 0 8px 24px rgba(42, 33, 28, 0.08) !important;
 }
@@ -7955,15 +7955,15 @@ h2.home-block-title a,
 /* 1 mobile menu — no white sheet */
 @media (max-width: 900px) {
   .site-header {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   .main-nav,
   .main-nav.open,
   nav.main-nav,
   .site-header nav.main-nav,
   .header-inner .main-nav {
-    background: #F8F8F6 !important;
-    background-color: #F8F8F6 !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
     box-shadow: 0 8px 20px rgba(42, 33, 28, 0.08) !important;
   }
   .mobile-toggle {
@@ -8006,7 +8006,7 @@ h2.home-block-title a,
 .cookie-banner,
 .cookie-banner--v2,
 #cookieBanner {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   border: 1px solid #E5DFD4 !important;
 }
 .cookie-banner__text strong,
@@ -8081,10 +8081,10 @@ h2.home-block-title a,
 /* === WORK PAGES + UI v1800 === */
 
 @media (max-width: 900px) {
-  .site-header { background: #F8F8F6 !important; }
+  .site-header { background: #FAFAFA !important; }
   .main-nav, .main-nav.open, nav.main-nav {
-    background: #F8F8F6 !important;
-    background-color: #F8F8F6 !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
   }
   .mobile-toggle {
     background: transparent !important;
@@ -8216,13 +8216,13 @@ a.btn-telegram,
 /* mobile menu */
 @media (max-width: 900px) {
   .site-header {
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   .main-nav,
   .main-nav.open,
   nav.main-nav {
-    background: #F8F8F6 !important;
-    background-color: #F8F8F6 !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
     box-shadow: 0 8px 24px rgba(42, 33, 28, 0.08) !important;
   }
   .mobile-toggle {
@@ -8301,8 +8301,8 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
 @media (max-width: 900px) {
   .site-header,
   header.site-header {
-    background: #F8F8F6 !important;
-    background-color: #F8F8F6 !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
   }
   .main-nav,
   .main-nav.open,
@@ -8310,8 +8310,8 @@ body.page-contacts .site-footer a:not(.btn-footer-outline) {
   .site-header .main-nav,
   .header-inner .main-nav,
   header .main-nav.open {
-    background: #F8F8F6 !important;
-    background-color: #F8F8F6 !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
     background-image: none !important;
   }
   .mobile-toggle {
@@ -8607,7 +8607,7 @@ html body.page-contacts .btn-tg-solid {
 /* === v1900 === */
 html body.page-contacts .site-footer,
 html body.page-contacts footer.site-footer {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 html body.page-contacts .site-footer,
@@ -9072,7 +9072,7 @@ h1.work-stock-title,
 
 #bycraft-modal .bc-modal__container,
 .bc-modal .bc-modal__container {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 #bycraft-modal .bc-modal__title,
@@ -10003,7 +10003,7 @@ section.home-author {
 
 /* === v2050 footer 4 columns — light === */
 .site-footer {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
   padding: 56px 0 28px !important;
   margin-top: auto !important;
@@ -11429,7 +11429,7 @@ html body .product-detail .pd-other-grid {
 
 /* === v2090 white cube home hero === */
 body.page-cube {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 body.page-cube > .site-header,
 body.page-cube > header.site-header {
@@ -11449,7 +11449,7 @@ body.page-cube .home-hero-split {
   width: 100% !important;
   height: 100dvh !important;
   min-height: 100vh !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   overflow: hidden !important;
   color: #1A1918 !important;
   box-sizing: border-box !important;
@@ -11626,7 +11626,7 @@ body.page-cube .home-hero-split {
     flex-direction: column !important;
     gap: 14px !important;
     padding: 18px !important;
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
     border: 1px solid #E5DFD4 !important;
   }
   .cube-stage { padding: 72px 20px 88px !important; }
@@ -11666,7 +11666,7 @@ html body.page-cube,
 html body.page-home,
 html body.page-cube main,
 html body.page-home main {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 html body.page-cube main > section,
 html body.page-cube main > .container {
@@ -11681,7 +11681,7 @@ html body.page-cube main > .container {
 :root {
   --g12-pad: clamp(40px, 4.5vw, 72px);
   --g12-gap: clamp(16px, 1.6vw, 28px);
-  --paper: #F8F8F6;
+  --paper: #FAFAFA;
 }
 html body.page-cube,
 html body.page-cube main {
@@ -11973,7 +11973,7 @@ html body .cube-expo .expo-figure img {
 /* === v2102 lookbook 2x2 matrix === */
 html body .cube-expo {
   width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   padding: 100px 0 90px !important;
 }
 html body .cube-expo .g12 {
@@ -12025,7 +12025,7 @@ html body .cube-expo .lookbook-img {
   width: 100% !important;
   aspect-ratio: 4 / 5 !important;
   overflow: hidden !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   margin-bottom: 16px !important;
   text-decoration: none !important;
 }
@@ -12035,7 +12035,7 @@ html body .cube-expo .lookbook-img img {
   object-fit: cover !important;
   object-position: center center !important;
   display: block !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 
 html body .cube-expo .lookbook-num {
@@ -12097,7 +12097,7 @@ html body .cube-expo .lookbook-discuss:hover {
 /* === v2103 craft material triptych === */
 html body .cube-craft {
   width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   padding: 100px 0 110px !important;
   box-sizing: border-box !important;
 }
@@ -12257,7 +12257,7 @@ html body .cube-craft .craft-atelier-quote {
 /* === v2104 recognition two wings === */
 html body .cube-recog {
   width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   padding: 100px 0 120px !important;
   box-sizing: border-box !important;
 }
@@ -12460,7 +12460,7 @@ html body .cube-recog .recog-visit-text {
 /* === v2106 central contact CTA === */
 html body .cube-cta {
   width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   padding: 100px 0 0 !important;
   box-sizing: border-box !important;
   text-align: center !important;
@@ -12573,7 +12573,7 @@ html body.page-cube header.site-header {
 html body.page-cube .cube-hero {
   padding-top: 0 !important;
   margin-top: 0 !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 html body.page-cube .cube-top {
   position: absolute !important;
@@ -12626,7 +12626,7 @@ html body.page-cube .home-quote {
 /* === v2108 cube body class + 2x hero === */
 html body.page-home.page-cube,
 html body.page-cube {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 html body.page-cube header.site-header,
 html body.page-cube .site-header {
@@ -12639,7 +12639,7 @@ html body.page-cube .site-header {
 html body.page-cube main {
   margin: 0 !important;
   padding: 0 !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 html body.page-cube .cube-hero {
   position: relative !important;
@@ -12648,7 +12648,7 @@ html body.page-cube .cube-hero {
   min-height: 100vh !important;
   margin: 0 !important;
   padding: 0 !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   overflow: hidden !important;
 }
 html body.page-cube .cube-top {
@@ -13157,7 +13157,7 @@ html body.page-cube .cube-caption {
     right: 22px !important;
     max-width: none !important;
     padding: 16px !important;
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
     border: 1px solid #E5E2DC !important;
   }
   body.cube-nav-open .cube-nav a { font-size: 14px !important; }
@@ -13236,7 +13236,7 @@ html body.page-cube .lookbook-cta {
 :root {
   --ink: #1A1918;
   --muted: #625B55;
-  --paper: #F8F8F6;
+  --paper: #FAFAFA;
   --line: #E5E2DC;
   --ember: #B6452C;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
@@ -13428,7 +13428,7 @@ a:hover .arrow {
 
 /* === v2121 global site-top + home spacing === */
 html body {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 html body .site-header,
 html body header.site-header,
@@ -13440,7 +13440,7 @@ html body .site-top {
   position: relative !important;
   z-index: 100 !important;
   width: 100% !important;
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   padding: 52px 0 0 !important;
   box-sizing: border-box !important;
 }
@@ -13552,7 +13552,7 @@ html body.page-cube .cube-stage {
     right: 22px !important;
     gap: 16px !important;
     padding: 16px !important;
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
     border: 1px solid #E5E2DC !important;
     max-width: none !important;
     z-index: 200 !important;
@@ -13744,7 +13744,7 @@ html body, html body * {
 .bycraft-modal__panel,
 [class*="modal"] .modal-content,
 .modal-form {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 @media (max-width: 900px) {
   .product-detail .pd-price-byn { font-size: 18px !important; }
@@ -13757,8 +13757,8 @@ html body .site-footer,
 html body footer.site-footer,
 html body footer.footer,
 html body .footer {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
   border-top: 1px solid #E5E2DC !important;
   box-shadow: none !important;
@@ -14106,11 +14106,11 @@ section.container:has(.works-six-grid),
 html body.page-contacts,
 html body:has(.contacts-page),
 html body .contacts-page {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 html body main:has(.contacts-page),
 .contacts-page {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   padding-top: 56px !important;
   padding-bottom: 96px !important;
 }
@@ -14227,12 +14227,12 @@ html body:has(.contacts-page),
 html body:has(.contacts-page) main,
 .contacts-page,
 .contacts-page .container {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   box-shadow: none !important;
 }
 html body.page-contacts main {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
 }
 /* kill residual dark/beige plates */
 .contacts-page [style*="background"],
@@ -14298,7 +14298,7 @@ html body.page-contacts main {
 /* contacts footer = global footer paper */
 html body.page-contacts .site-footer,
 html body:has(.contacts-page) .site-footer {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
   border-top: 1px solid #E5E2DC !important;
 }
@@ -14316,8 +14316,8 @@ html body.page-contacts main,
 html body.page-contacts .contacts-page,
 html body.page-contacts .contacts-hero,
 html body.page-contacts .contacts-dark {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
 }
 html body.page-contacts main *,
@@ -14341,7 +14341,7 @@ html body.page-contacts a.btn-tg-solid {
   max-width: 336px !important;
   box-sizing: border-box !important;
   background: #1A1918 !important;
-  background-color: #F8F8F6 !important;
+  background-color: #FAFAFA !important;
   color: #F8F7F4 !important;
   border: 1px solid #1A1918 !important;
   padding: 14px 24px !important;
@@ -14377,8 +14377,8 @@ html body.page-contacts a.btn-tg-solid {
 }
 html body.page-contacts .site-footer,
 html body.page-contacts footer.site-footer {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
   border-top: 1px solid #E5E2DC !important;
 }
@@ -14418,8 +14418,8 @@ html body.page-contacts footer.site-footer a:hover {
 /* === v2136 footer dark text global === */
 html body .site-footer,
 html body footer.site-footer {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
 }
 html body .site-footer *,
@@ -14441,7 +14441,7 @@ html body.page-contacts a.btn-tg-solid {
 /* === v2137 contacts roles + footer light + phone hover === */
 html body .site-footer,
 html body footer.site-footer {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 html body .site-footer *,
@@ -14486,8 +14486,8 @@ html body.page-contacts a.btn-tg-solid {
 /* === v2139 footer fix: one paper tone, dark text, visible outline buttons === */
 html body .site-footer,
 html body footer.site-footer {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
   border-top: 1px solid #E5E2DC !important;
   padding: 56px 0 28px !important;
@@ -14552,7 +14552,7 @@ html body .site-footer .btn-footer-outline:hover {
 /* контакты: тот же футер */
 html body.page-contacts .site-footer,
 html body.page-contacts footer.site-footer {
-  background: #F8F8F6 !important;
+  background: #FAFAFA !important;
   color: #1A1918 !important;
 }
 html body.page-contacts .site-footer * {
@@ -14573,12 +14573,12 @@ html body.page-contacts a.btn-tg-solid {
 
 /* === v2140 footer nuclear === */
 :root {
-  --color-footer: #F8F8F6 !important;
+  --color-footer: #FAFAFA !important;
 }
 html body footer.site-footer,
 html body .site-footer {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
   border-top: 1px solid #E5E2DC !important;
 }
@@ -14677,7 +14677,7 @@ html body.page-home.page-cube .cube-object::after {
 
 /* === BYCRAFT UPDATE SITE: START === */
 :root {
-  --paper: #F8F8F6;
+  --paper: #FAFAFA;
 }
 
 /* One paper colour for the page background and its main sections. */
@@ -14922,8 +14922,8 @@ html body footer.site-footer {
   max-width: 100% !important;
   margin-top: auto !important;
   padding: 48px 0 24px !important;
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
   font-size: 14px !important;
   line-height: 1.55 !important;
@@ -15169,7 +15169,7 @@ html body.page-cube .cube-recog .recog-photo-strip .recog-event-photo {
     flex-wrap: nowrap !important;
     gap: 8px !important;
     padding: 6px 0 2px !important;
-    background: #F8F8F6 !important;
+    background: #FAFAFA !important;
   }
   html body .cookie-banner__actions .cookie-btn,
   html body .cookie-banner__actions #cookieAcceptAll,
@@ -15698,8 +15698,8 @@ html body.page-contacts main {
 html body.page-contacts footer.site-footer,
 html body.page-contacts .site-footer,
 html body footer.site-footer {
-  background: #F8F8F6 !important;
-  background-color: #F8F8F6 !important;
+  background: #FAFAFA !important;
+  background-color: #FAFAFA !important;
   color: #1A1918 !important;
   -webkit-text-fill-color: #1A1918 !important;
   border-top: 1px solid #E5E2DC !important;
