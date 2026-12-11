@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+  <script id="bc-intro-head-guard">
+(function () {
+  try {
+    var seen = window.sessionStorage && window.sessionStorage.getItem('bycraft_intro_seen') === '1';
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!seen && !reduced) {
+      document.documentElement.classList.add('bc-intro-active');
+    }
+  } catch (e) {}
+})();
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Арт-объекты из сувеля берёзы — Валентин Атрош · BYCRAFT</title>
@@ -4476,6 +4487,486 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     text-transform: uppercase !important;
   }
 </style>
+  <style id="bc-toteme-home-style">
+  /* === ГЛАВНАЯ: STUDIO LOUM + TOTEME (#F4F1EA) + ЕДИНСТВЕННЫЙ ТЁМНЫЙ БЛОК #121110 === */
+  html,
+  body.page-home,
+  html body.page-home main,
+  html body.page-home footer.site-footer {
+    background: #F4F1EA !important;
+    background-color: #F4F1EA !important;
+  }
+
+  html body.page-home header.bc-nav.bc-nav--scrolled {
+    background: rgba(244, 241, 234, 0.92) !important;
+    background-color: rgba(244, 241, 234, 0.92) !important;
+  }
+
+  #bc-toteme-home {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: var(--bc-nav-h, 76px) 0 0 0 !important;
+    background: #F4F1EA !important;
+    color: #1A1918 !important;
+    font-family: 'Manrope', system-ui, -apple-system, sans-serif !important;
+    box-sizing: border-box !important;
+  }
+  #bc-toteme-home * { box-sizing: border-box; }
+
+  #bc-toteme-home .tg-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 32px 80px 96px;
+  }
+  @media (max-width: 1024px) and (min-width: 768px) {
+    #bc-toteme-home .tg-container { padding: 28px 40px 72px; }
+  }
+  @media (max-width: 767px) {
+    #bc-toteme-home { padding-top: 64px !important; }
+    #bc-toteme-home .tg-container { padding: 20px 20px 64px; }
+  }
+
+  /* Панель фильтра и переключателя [2] | [4] */
+  #bc-toteme-home .tg-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid rgba(26, 25, 24, 0.1);
+    transition: opacity 400ms ease;
+  }
+  #bc-toteme-home .tg-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 20px;
+  }
+  #bc-toteme-home .tg-filter-label {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #625B55;
+  }
+  #bc-toteme-home .tg-filter-btn {
+    position: relative;
+    background: none;
+    border: none;
+    padding: 6px 0;
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #625B55;
+    cursor: pointer;
+    transition: color 200ms ease;
+  }
+  #bc-toteme-home .tg-filter-btn:hover,
+  #bc-toteme-home .tg-filter-btn.is-active {
+    color: #1A1918;
+    font-weight: 600;
+  }
+  #bc-toteme-home .tg-filter-btn.is-active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: #1A1918;
+  }
+
+  #bc-toteme-home .tg-density {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: #625B55;
+  }
+  #bc-toteme-home .tg-density-btn {
+    background: none;
+    border: none;
+    padding: 4px 6px;
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: #625B55;
+    cursor: pointer;
+    transition: color 200ms ease;
+  }
+  #bc-toteme-home .tg-density-btn.is-active {
+    color: #1A1918;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  @media (max-width: 767px) {
+    #bc-toteme-home .tg-density { display: none; }
+  }
+
+  /* Сетка TOTEME: 4-колоночная основа; в режиме 4 первый ряд 2 монументальных кадра (span 2), со 2-го ряда 4 колонки */
+  #bc-toteme-home .tg-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 44px;
+    align-items: start;
+  }
+  #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(1),
+  #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(2) {
+    grid-column: span 2;
+  }
+  #bc-toteme-home .tg-grid[data-density="2"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 52px;
+  }
+  #bc-toteme-home .tg-grid[data-density="2"] .tg-card {
+    grid-column: span 1 !important;
+  }
+
+  @media (max-width: 1024px) and (min-width: 768px) {
+    #bc-toteme-home .tg-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 20px;
+      row-gap: 36px;
+    }
+    #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(1),
+    #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(2) {
+      grid-column: span 1;
+    }
+  }
+  @media (max-width: 767px) {
+    #bc-toteme-home .tg-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 16px;
+      row-gap: 28px;
+    }
+    #bc-toteme-home .tg-grid[data-filter="all"] .tg-card:nth-child(1),
+    #bc-toteme-home .tg-grid[data-filter="all"] .tg-card:nth-child(2) {
+      grid-column: span 2;
+    }
+  }
+
+  /* Карточка работы: чистое фото 4:5 без рамок и лишних элементов */
+  #bc-toteme-home .tg-card {
+    display: block;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+  }
+  #bc-toteme-home .tg-card.is-hidden {
+    display: none !important;
+  }
+  #bc-toteme-home .tg-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  #bc-toteme-home .tg-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background: #EAE5DB;
+    overflow: hidden;
+  }
+  #bc-toteme-home .tg-media picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  #bc-toteme-home .tg-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 600ms cubic-bezier(.2,.7,.2,1);
+  }
+  @media (hover: hover) {
+    #bc-toteme-home .tg-card-link:hover .tg-media img {
+      transform: scale(1.025);
+    }
+  }
+
+  #bc-toteme-home .tg-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding-top: 10px;
+    transition: opacity 350ms ease;
+  }
+  #bc-toteme-home .tg-card-no {
+    font-size: 13px;
+    font-weight: 500;
+    color: #1A1918;
+    letter-spacing: 0.01em;
+  }
+  #bc-toteme-home .tg-card-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #625B55;
+  }
+  #bc-toteme-home .tg-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  #bc-toteme-home .tg-dot--avail {
+    background: #B6452C;
+  }
+  #bc-toteme-home .tg-dot--sold {
+    border: 1.5px solid #625B55;
+    background: transparent;
+  }
+  #bc-toteme-home .tg-card-status--avail {
+    color: #B6452C;
+  }
+  #bc-toteme-home .tg-card-price {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1A1918;
+    margin-left: 4px;
+  }
+
+  #bc-toteme-home .tg-all-row {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(26, 25, 24, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  #bc-toteme-home .tg-all-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1A1918;
+    border-bottom: 1px solid #1A1918;
+    padding-bottom: 2px;
+    text-decoration: none;
+    transition: color 200ms ease, border-color 200ms ease;
+  }
+  #bc-toteme-home .tg-all-link:hover {
+    color: #B6452C;
+    border-color: #B6452C;
+  }
+
+  /* === СТОПКА ПРИ ПЕРВОМ ОТКРЫТИИ (STUDIO LOUM STYLE) === */
+  html.bc-intro-active body.page-home {
+    overflow: hidden !important;
+  }
+  html.bc-intro-active body.page-home header.bc-nav,
+  html.bc-intro-active #bc-toteme-home .tg-toolbar,
+  html.bc-intro-active #bc-toteme-home .tg-card-meta,
+  html.bc-intro-active #bc-toteme-home .tg-all-row,
+  html.bc-intro-active #bc-toteme-home .tg-atelier-dark,
+  html.bc-intro-active footer.site-footer {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  html.bc-intro-active #bc-toteme-home .tg-grid {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    display: block !important;
+    z-index: 60 !important;
+    pointer-events: none !important;
+  }
+  html.bc-intro-active #bc-toteme-home .tg-card {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    width: min(290px, 66vw) !important;
+    margin: 0 !important;
+    transform: translate(-50%, -50%) !important;
+  }
+  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(1) { transform: translate(-50%, -50%) rotate(-3deg) scale(1); z-index: 6; }
+  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(2) { transform: translate(-50%, -50%) rotate(3.5deg) scale(0.98); z-index: 5; }
+  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(3) { transform: translate(-50%, -50%) rotate(-2deg) scale(0.96); z-index: 4; }
+  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(4) { transform: translate(-50%, -50%) rotate(2.5deg) scale(0.94); z-index: 3; }
+  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(5) { transform: translate(-50%, -50%) rotate(-1.5deg) scale(0.92); z-index: 2; }
+  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(n+6) { transform: translate(-50%, -50%) scale(0.9); z-index: 1; opacity: 0; }
+
+  /* === ЕДИНСТВЕННЫЙ ТЁМНЫЙ БЛОК (#121110) — «МАСТЕРСКАЯ» С ВИДЕО === */
+  #bc-toteme-home .tg-atelier-dark {
+    width: 100%;
+    background: #121110;
+    color: #F4F1EA;
+    transition: opacity 400ms ease;
+  }
+  #bc-toteme-home .tg-atelier-inner {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 96px 80px;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 36px;
+    align-items: center;
+  }
+  @media (max-width: 1024px) and (min-width: 768px) {
+    #bc-toteme-home .tg-atelier-inner {
+      padding: 72px 40px;
+      grid-template-columns: repeat(8, minmax(0, 1fr));
+      column-gap: 20px;
+    }
+  }
+  @media (max-width: 767px) {
+    #bc-toteme-home .tg-atelier-inner {
+      padding: 64px 20px;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+  }
+
+  #bc-toteme-home .tg-atelier-copy {
+    grid-column: 1 / 6;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  #bc-toteme-home .tg-atelier-video-col {
+    grid-column: 7 / 13;
+    display: flex;
+    justify-content: flex-end;
+  }
+  @media (max-width: 1024px) and (min-width: 768px) {
+    #bc-toteme-home .tg-atelier-copy { grid-column: 1 / 5; }
+    #bc-toteme-home .tg-atelier-video-col { grid-column: 5 / 9; }
+  }
+  @media (max-width: 767px) {
+    #bc-toteme-home .tg-atelier-copy,
+    #bc-toteme-home .tg-atelier-video-col {
+      grid-column: 1 / -1;
+      justify-content: flex-start;
+    }
+  }
+
+  #bc-toteme-home .tg-atelier-kicker {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: rgba(244, 241, 234, 0.6);
+  }
+  #bc-toteme-home .tg-atelier-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 1.15;
+    color: #F4F1EA !important;
+    -webkit-text-fill-color: #F4F1EA !important;
+    margin: 0;
+  }
+  #bc-toteme-home .tg-atelier-text {
+    font-size: 15px;
+    line-height: 1.65;
+    color: rgba(244, 241, 234, 0.78);
+    max-width: 44ch;
+  }
+  #bc-toteme-home .tg-atelier-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+    margin-top: 8px;
+  }
+  #bc-toteme-home .tg-btn-terracotta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    padding: 0 26px;
+    background: #B6452C;
+    border: 1px solid #B6452C;
+    color: #F4F1EA !important;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 200ms ease;
+  }
+  #bc-toteme-home .tg-btn-terracotta:hover { opacity: 0.9; }
+  #bc-toteme-home .tg-atelier-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: #F4F1EA !important;
+    border-bottom: 1px solid rgba(244, 241, 234, 0.45);
+    padding-bottom: 2px;
+    text-decoration: none;
+  }
+  #bc-toteme-home .tg-atelier-link:hover { border-color: #F4F1EA; }
+
+  /* Видео 4:5 без чёрных полос */
+  #bc-toteme-home .tg-video-frame {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 4 / 5;
+    background: #121110;
+    overflow: hidden;
+  }
+  @media (max-width: 767px) {
+    #bc-toteme-home .tg-video-frame { max-width: 100%; }
+  }
+  #bc-toteme-home .tg-video-frame video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    cursor: pointer;
+  }
+  #bc-toteme-home .tg-video-ui {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    z-index: 3;
+    display: flex;
+    gap: 6px;
+  }
+  #bc-toteme-home .tg-video-btn {
+    display: inline-flex;
+    align-items: center;
+    height: 32px;
+    padding: 0 11px;
+    background: rgba(18, 17, 16, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #F4F1EA;
+    border: 1px solid rgba(244, 241, 234, 0.28);
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+</style>
 </head>
 <body class="page-home page-cube">
 <!-- BYCRAFT:BODY:START -->
@@ -4496,335 +4987,255 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   </nav>
 </header>
 
-<section class="bc-hero" aria-labelledby="bc-h1">
-  <div class="bc-hero__media-col">
-    <figure class="bc-hero__media">
-      
-      
-      <div class="bc-hero__plate">
-        <!-- Для видео-лупа достаточно положить сжатый файл и раскомментировать <video>:
-        <video class="bc-hero__video" autoplay muted loop playsinline webkit-playsinline poster="/images/home/grid-01.webp?v=3">
-          <source src="/images/home/video-hero.mp4" type="video/mp4">
-        </video>
-        -->
-        <picture>
-          <source srcset="/images/home/grid-01.webp?v=3" type="image/webp">
-          <img class="bc-hero__img" src="/images/home/grid-01.jpg?v=3" alt="Скульптурный арт-объект № 197 из берёзового сувеля с обжигом" fetchpriority="high" decoding="async">
-        </picture>
-        
-        
-      </div>
-      
-    </figure>
-  </div>
+  <main id="bc-toteme-home">
+    <div class="tg-container">
 
-  <div class="bc-hero__copy">
-    <p class="bc-hero__byline">Атрош Валентин · Минск</p>
-    <h1 class="bc-hero__title" id="bc-h1">
-      <span class="bc-line">Создано природой</span>
-      <span class="bc-line">Завершено человеком</span>
-    </h1>
-    <p class="bc-hero__sub">Скульптурные арт-объекты<br>из сувеля берёзы</p>
-
-    
-
-    <div class="bc-hero__actions">
-      <a class="bc-cta" href="/works/">
-        <span>Смотреть коллекцию</span>
-        <span aria-hidden="true">→</span>
-      </a>
-      <a class="bc-hero__link" href="/workshop/">
-        <span>В мастерскую</span>
-        <span aria-hidden="true">↗</span>
-      </a>
-    </div>
-  </div>
-</section>
-<!-- BYCRAFT:BODY:END -->
-
-<!-- BYCRAFT:HALL:START -->
-<!-- BYCRAFT:HALL:END -->
-
-<main>
-
-<div id="home-after-hero" class="cube-anchor" tabindex="-1"></div>
-<!-- BYCRAFT:CONTEXT:START -->
-<section class="bc-context" id="context" aria-labelledby="bc-context-title">
-  <div class="bc-context-inner">
-    <div class="bc-context-top">
-      <div class="bc-context-kicker">
-        <span>01 · ИЗ НАРОСТА - В СКУЛЬПТУРУ</span>
-        <i class="bc-context-dot" aria-hidden="true"></i>
-        <span class="bc-context-subkicker">До 6 месяцев работы над одной формой</span>
-      </div>
-    </div>
-
-    <h2 id="bc-context-title" class="bc-context-title bc-context-title--full">«Сувель — материал сложный и непредсказуемый: у него нет правильной геометрии, его нельзя просчитать или выстроить по линейке. Моя задача — увидеть в природной форме то, чего буквально в ней нет»</h2>
-
-    <div class="bc-context-grid">
-      <div class="bc-context-left">
-        <div class="bc-context-hero-frame">
-          <picture>
-            <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
-            <img src="/images/home/grid-05.jpg?v=2" alt="Работа № 188 на консоли" loading="lazy" decoding="async">
-          </picture>
+      <!-- Фильтр и переключатель плотности [2] | [4] -->
+      <div class="tg-toolbar" role="region" aria-label="Фильтр и плотность сетки">
+        <div class="tg-filters" role="group" aria-label="Фильтр работ">
+          <span class="tg-filter-label">Фильтр:</span>
+          <button type="button" class="tg-filter-btn is-active" data-tg-filter="all">Все</button>
+          <button type="button" class="tg-filter-btn" data-tg-filter="available">В наличии</button>
+          <button type="button" class="tg-filter-btn" data-tg-filter="exhibition">Скульптуры</button>
         </div>
-        <div class="bc-context-overlay">
-          <div class="bc-context-ov-copy">
-            <div class="bc-context-ov-label">Пример размещения</div>
-            <div class="bc-context-ov-title">Работа № 188 на консоли</div>
-          </div>
-          <div class="bc-context-ov-dims">
-            <div class="bc-context-ov-size">20 × 47 × 33 см</div>
-            <div class="bc-context-ov-scale">масштаб 1:1</div>
-          </div>
+
+        <div class="tg-density" role="group" aria-label="Плотность сетки">
+          <button type="button" class="tg-density-btn" data-tg-density="2" aria-pressed="false">[2]</button>
+          <span aria-hidden="true">|</span>
+          <button type="button" class="tg-density-btn is-active" data-tg-density="4" aria-pressed="true">[4]</button>
         </div>
       </div>
 
-      <div class="bc-context-right">
-        <div class="bc-context-diptych">
-          <div class="bc-context-macro">
-            <picture>
-              <source srcset="/images/home/grid-10.webp" type="image/webp">
-              <img src="/images/home/grid-10.jpg" alt="Эффект чатоянси — оптический перелив волокон сувеля" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <div class="bc-context-macro">
-            <picture>
-              <source srcset="/images/workshop/process-01.webp" type="image/webp">
-              <img src="/images/workshop/process-01.jpg" alt="Природные каверны и текстура берёзового сувеля" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
+      <!-- Галерея (ряд 1: 2 монументальных кадра, со 2-го ряда: 4 колонки) -->
+      <div class="tg-grid" id="tgGrid" data-density="4" data-filter="all">
 
-        <div class="bc-context-pillars">
-          <div class="bc-context-pillar">
-            <div class="bc-context-pillar-head">
-              <span class="bc-context-pillar-num">01 ·</span>
-              <h3 class="bc-context-pillar-title">МАТЕРИАЛ</h3>
+        <!-- 1. № 200 (в наличии) -->
+        <article class="tg-card" data-cat="available">
+          <a href="/works/work-200/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-200.webp?v=3" type="image/webp">
+                <img src="/images/works/work-200.jpg?v=3" alt="Скульптурный арт-объект № 200 из сувеля берёзы" loading="eager" decoding="async">
+              </picture>
             </div>
-            <p class="bc-context-pillar-text">Сувель — редкий нарост с мраморным переплетением волокон. Найти выразительный экземпляр непросто: поиски могут занимать несколько месяцев и сотни километров.</p>
-          </div>
-          <div class="bc-context-pillar">
-            <div class="bc-context-pillar-head">
-              <span class="bc-context-pillar-num">02 ·</span>
-              <h3 class="bc-context-pillar-title">ВЫВАРИВАНИЕ</h3>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 200</span>
+              <span class="tg-card-status tg-card-status--avail">
+                <span class="tg-dot tg-dot--avail" aria-hidden="true"></span>
+                <span>В наличии</span>
+                <span class="tg-card-price bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span>
+              </span>
             </div>
-            <p class="bc-context-pillar-text">Древесину вываривают в насыщенном солевом растворе не менее 8 часов и сушат месяцами: так скульптура обретает каменную плотность и сохраняет форму.</p>
-          </div>
-          <div class="bc-context-pillar">
-            <div class="bc-context-pillar-head">
-              <span class="bc-context-pillar-num">03 ·</span>
-              <h3 class="bc-context-pillar-title">РУЧНАЯ ОБРАБОТКА</h3>
-            </div>
-            <p class="bc-context-pillar-text">От грубой коры до идеально гладкой поверхности: молоток, бензопила, болгарка, 8 этапов шлифовки. Финал, обжиг огнём, проявляет рисунок и глубину дерева.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- BYCRAFT:CONTEXT:END -->
-
-<section class="cube-expo" id="exposition">
-  <div class="g12">
-
-        <div class="bc-expo-head g12-span-12">
-      <div class="bc-expo-head-left">
-        <div class="bc-expo-kicker-row">
-          <span class="bc-expo-kicker">02 · СКУЛЬПТУРНЫЕ ФОРМЫ</span>
-          <span class="bc-expo-pill"><i class="bc-expo-pill-dot" aria-hidden="true"></i>1 объект готов к отправке</span>
-        </div>
-      </div>
-      <div class="bc-curr-bar bc-curr-bar--expo">
-        <span class="bc-curr-note" data-bc-rub-note hidden>по ориентировочному курсу</span>
-        <div class="bc-curr-switch bc-curr-switch--pill" role="group" aria-label="Валюта">
-          <span class="bc-curr-label">ВАЛЮТА</span>
-          <div class="bc-curr-seg">
-            <button type="button" class="bc-curr-btn is-active" data-bc-curr="BYN" aria-pressed="true">BYN</button>
-            <button type="button" class="bc-curr-btn" data-bc-curr="RUB" aria-pressed="false">RUB</button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-        <div class="lookbook g12-span-12">
-      <article class="lookbook-card lookbook-card--span-7">
-        <a href="/works/work-200/" class="lookbook-card-link" aria-label="Работа № 200 — подробнее">
-          <div class="lookbook-img">
-            <picture><source srcset="/images/works/work-200.webp?v=3" type="image/webp"><img class="lookbook-img-main" src="/images/works/work-200.jpg?v=3" alt="Скульптурный арт-объект № 200 из сувеля берёзы." loading="lazy"></picture>
-          </div>
-          <div class="lookbook-card-info">
-            <div class="lookbook-card-copy">
-              <p class="lookbook-meta"><span class="lookbook-no">№&nbsp;200</span><span class="lookbook-status lookbook-status--avail"><span class="lookbook-dot" aria-hidden="true"></span>ДОСТУПНА</span></p>
-              <p class="lookbook-price"><span class="bc-price lookbook-price-byn" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></p>
-            </div>
-          </div>
-        </a>
-      </article>
-
-      <article class="lookbook-card lookbook-card--span-5">
-        <a href="/works/work-197/" class="lookbook-card-link" aria-label="Работа № 197 — подробнее">
-          <div class="lookbook-img">
-            <picture><source srcset="/images/works/work-197.webp?v=2" type="image/webp"><img class="lookbook-img-main" src="/images/works/work-197.jpg?v=4" alt="Композиция из чёрной и светлой деревянных форм на подставке — работа № 197." loading="lazy"></picture>
-            <picture class="lookbook-pic-hover"><source srcset="/images/works/work-197-detail.webp?v=2" type="image/webp"><img class="lookbook-img-hover" src="/images/works/work-197-detail.jpg?v=2" alt="" aria-hidden="true" loading="lazy"></picture>
-          </div>
-          <div class="lookbook-card-info">
-            <div class="lookbook-card-copy">
-              <p class="lookbook-meta lookbook-meta--sold"><span class="lookbook-status lookbook-status--sold"><span class="lookbook-dot" aria-hidden="true"></span>ПРОДАНА</span></p>
-            </div>
-          </div>
-        </a>
-      </article>
-
-      <article class="lookbook-card lookbook-card--span-4">
-        <a href="/works/work-192/" class="lookbook-card-link" aria-label="Работа № 192 — подробнее">
-          <div class="lookbook-img">
-            <picture><source srcset="/images/works/work-192.webp?v=2" type="image/webp"><img class="lookbook-img-main" src="/images/works/work-192.jpg?v=2" alt="Низкая скульптурная чаша из сувеля берёзы на тёмной подставке, вид сбоку — работа № 192." loading="lazy"></picture>
-            <picture class="lookbook-pic-hover"><source srcset="/images/works/work-192-detail.webp?v=1" type="image/webp"><img class="lookbook-img-hover" src="/images/works/work-192-detail.jpg" alt="" aria-hidden="true" loading="lazy"></picture>
-          </div>
-          <div class="lookbook-card-info">
-            <div class="lookbook-card-copy">
-              <p class="lookbook-meta lookbook-meta--sold"><span class="lookbook-status lookbook-status--sold"><span class="lookbook-dot" aria-hidden="true"></span>ПРОДАНА</span></p>
-            </div>
-          </div>
-        </a>
-      </article>
-
-      <article class="lookbook-card lookbook-card--span-4">
-        <a href="/works/work-188/" class="lookbook-card-link" aria-label="Работа № 188 — подробнее">
-          <div class="lookbook-img">
-            <picture><source srcset="/images/works/work-188.webp?v=1" type="image/webp"><img class="lookbook-img-main" src="/images/works/work-188.jpg" alt="Светлый скульптурный объект из сувеля берёзы с естественными полостями, вид сверху — работа № 188." loading="lazy"></picture>
-            <picture class="lookbook-pic-hover"><source srcset="/images/works/work-188-detail.webp?v=2" type="image/webp"><img class="lookbook-img-hover" src="/images/works/work-188-detail.jpg?v=2" alt="" aria-hidden="true" loading="lazy"></picture>
-          </div>
-          <div class="lookbook-card-info">
-            <div class="lookbook-card-copy">
-              <p class="lookbook-meta lookbook-meta--sold"><span class="lookbook-status lookbook-status--sold"><span class="lookbook-dot" aria-hidden="true"></span>ПРОДАНА</span></p>
-            </div>
-          </div>
-        </a>
-      </article>
-
-      <article class="lookbook-card lookbook-card--span-4">
-        <a href="/works/" class="lookbook-card-link" aria-label="Смотреть все работы в коллекции">
-          <div class="lookbook-img">
-            <picture><source srcset="/images/works/work-248.webp?v=2" type="image/webp"><img class="lookbook-img-main" src="/images/works/work-248.jpg?v=2" alt="Светлая скульптура из сувеля берёзы с естественными отверстиями (продана)" loading="lazy"></picture>
-          </div>
-          <p class="lookbook-meta lookbook-meta--sold"><span class="lookbook-status lookbook-status--sold"><span class="lookbook-dot" aria-hidden="true"></span>ПРОДАНА</span></p>
-        </a>
-      </article>
-    </div>
-
-    <div class="lookbook-collection-cta bc-expo-foot g12-span-12">
-      
-      <a href="/works/" class="lookbook-more lookbook-more--collection">Смотреть всю коллекцию</a>
-    </div>
-</div>
-</section>
-
-<section class="cube-recog" id="recognition">
-  <div class="g12">
-    <div class="recog-v2 g12-span-12">
-      <div class="recog-v2-head">
-        <h2 class="recog-section-label">03 · БЛИЖАЙШИЕ СОБЫТИЯ</h2>
-      </div>
-
-      <div class="recog-upcoming-grid">
-        <article class="recog-upcoming-card">
-          <p class="recog-upcoming-date">10–13 дек 2026</p>
-          <p class="recog-upcoming-venue">Минск · «Чароўны Млын», БелЭкспо</p>
-          <p class="recog-upcoming-meta">Пр. Победителей, 14</p>
-          <p class="recog-upcoming-meta">10 дек: 12:00–19:00 · 11, 12 дек: 11:00–19:30 · 13 дек: 11:00–18:00</p>
-          <div class="recog-upcoming-actions">
-            <a href="/events/" class="recog-action-link">Подробнее <span aria-hidden="true">→</span></a>
-            <button type="button" class="recog-action-link recog-ics-btn"
-              data-ics-file="bycraft-mlyn-2026.ics"
-              data-ics-title="BYCRAFT на выставке «Чароўны Млын»"
-              data-ics-start="20261210T120000"
-              data-ics-end="20261213T180000"
-              data-ics-loc="БелЭкспо, пр. Победителей, 14, Минск"
-              data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Атрош Валентин).">Добавить в календарь</button>
-          </div>
+          </a>
         </article>
 
-        <article class="recog-upcoming-card">
-          <p class="recog-upcoming-date">26–27 дек 2026</p>
-          <p class="recog-upcoming-venue">Москва · ArtFlection, Амбер Плаза</p>
-          <p class="recog-upcoming-meta">Ул. Краснопролетарская, 36</p>
-          <p class="recog-upcoming-meta">12:00–20:00</p>
-          <div class="recog-upcoming-actions">
-            <a href="/events/" class="recog-action-link">Подробнее <span aria-hidden="true">→</span></a>
-            <button type="button" class="recog-action-link recog-ics-btn"
-              data-ics-file="bycraft-artflection-2026.ics"
-              data-ics-title="BYCRAFT на фестивале ArtFlection"
-              data-ics-start="20261226T120000"
-              data-ics-end="20261227T200000"
-              data-ics-loc="Амбер Плаза, ул. Краснопролетарская, 36, Москва"
-              data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Атрош Валентин).">Добавить в календарь</button>
-          </div>
+        <!-- 2. № 188 в живом интерьере -->
+        <article class="tg-card" data-cat="archive">
+          <a href="/works/work-188/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
+                <img src="/images/home/grid-05.jpg?v=2" alt="Скульптура № 188 в живом интерьере на консоли" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 188</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
         </article>
+
+        <!-- 3. № 248 -->
+        <article class="tg-card" data-cat="archive">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
+                <img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 248</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 4. № 247 -->
+        <article class="tg-card" data-cat="archive">
+          <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-247.webp" type="image/webp">
+                <img src="/images/works/work-247.jpg" alt="Скульптура из сувеля берёзы № 247" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 247</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 5. № 197 -->
+        <article class="tg-card" data-cat="archive">
+          <a href="/works/work-197/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-197.webp?v=2" type="image/webp">
+                <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 197</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 6. № 192 -->
+        <article class="tg-card" data-cat="archive">
+          <a href="/works/work-192/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-192.webp?v=2" type="image/webp">
+                <img src="/images/works/work-192.jpg?v=2" alt="Скульптура из сувеля берёзы № 192" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">№ 192</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 7. Перед лицом -->
+        <article class="tg-card" data-cat="exhibition">
+          <a href="/works/pered-licom/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-exhibit-02.webp" type="image/webp">
+                <img src="/images/works/work-exhibit-02.jpg" alt="Скульптура «Перед лицом», 2026" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">«Перед лицом»</span>
+              <span class="tg-card-status">В продаже с 2027</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 8. Волк -->
+        <article class="tg-card" data-cat="exhibition">
+          <a href="/works/volk/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-exhibit-05.webp" type="image/webp">
+                <img src="/images/works/work-exhibit-05.jpg" alt="Скульптура «Волк», 2026" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">«Волк»</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 9. Исповедь -->
+        <article class="tg-card" data-cat="exhibition">
+          <a href="/works/ispoved/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-exhibit-03.webp" type="image/webp">
+                <img src="/images/works/work-exhibit-03.jpg" alt="Скульптура «Исповедь», 2026" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">«Исповедь»</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 10. Основание -->
+        <article class="tg-card" data-cat="exhibition">
+          <a href="/works/osnovanie/" class="tg-card-link">
+            <div class="tg-media">
+              <picture>
+                <source srcset="/images/works/work-exhibit-01.webp" type="image/webp">
+                <img src="/images/works/work-exhibit-01.jpg" alt="Скульптура «Основание», 2025" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="tg-card-meta">
+              <span class="tg-card-no">«Основание»</span>
+              <span class="tg-card-status">
+                <span class="tg-dot tg-dot--sold" aria-hidden="true"></span>
+                <span>Продана</span>
+              </span>
+            </div>
+          </a>
+        </article>
+
       </div>
 
-      <figure class="recog-wide-figure">
-        <div class="recog-wide-frame">
-          <img src="/images/events/sig-event-03.jpg?v=4" alt="Работы BYCRAFT на выставке OFF MUSEUM, Минск, 2026" loading="lazy" decoding="async">
+      <div class="tg-all-row">
+        <a href="/works/" class="tg-all-link">Смотреть всю коллекцию →</a>
+        <a href="/events/" class="tg-all-link">Выставки и события →</a>
+      </div>
+    </div>
+
+    <!-- Единственный тёмный блок (#121110) в самом низу — «Мастерская» с видео -->
+    <section class="tg-atelier-dark" id="workshop" aria-labelledby="tgAtelierTitle">
+      <div class="tg-atelier-inner">
+        <div class="tg-atelier-copy">
+          <span class="tg-atelier-kicker">Мастерская · Минский район</span>
+          <h2 id="tgAtelierTitle" class="tg-atelier-title">Из нароста — в скульптуру</h2>
+          <p class="tg-atelier-text">
+            Сувель берёзы нельзя просчитать по линейке — форма открывается резцами, 8-часовой варкой в солевом растворе и обжигом огнём. Более 50 часов ручной работы над каждым объектом.
+          </p>
+          <div class="tg-atelier-actions">
+            <button type="button" class="tg-btn-terracotta" data-form-title="Записаться на визит в мастерскую" data-form-sub="20 км от Минска · по предварительной записи" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться на визит</button>
+            <a href="/workshop/" class="tg-atelier-link">В мастерскую →</a>
+          </div>
         </div>
-        <figcaption class="recog-wide-caption">OFF MUSEUM, Минск, 2026</figcaption>
-      </figure>
 
-      <div class="recog-selected">
-        <a href="/events/" class="recog-all-link recog-selected-link">Все события <span class="lookbook-arrow" aria-hidden="true">→</span></a>
-        <div class="recog-table">
-          <a href="/events/tryn-trava/" class="recog-table-row">
-            <span class="recog-col-year">2026</span>
-            <span class="recog-col-name">«Трын*Трава. Современный русский стиль» (9-я выставка)</span>
-            <span class="recog-col-place">Москва<br>Музей-усадьба Муравьёвых-Апостолов</span>
-            <span class="recog-col-result">3 работы представлены в основной экспозиции выставки</span>
-            <span class="recog-row-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <a href="/events/united-by-art/" class="recog-table-row">
-            <span class="recog-col-year">2026</span>
-            <span class="recog-col-name">Международная выставка-конкурс современного искусства «UNITED BY ART»</span>
-            <span class="recog-col-place">Москва<br>«Гоголь Арт»</span>
-            <span class="recog-col-result"><span style="color:#B6452C;font-weight:600;">3-е место</span> в номинации «Человек и его мир», раздел: скульптура</span>
-            <span class="recog-row-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <a href="/events/istanbul-festival/" class="recog-table-row">
-            <span class="recog-col-year">2026</span>
-            <span class="recog-col-name">XXVII Международный фестиваль культуры и искусств</span>
-            <span class="recog-col-place">Турция<br>Стамбул, Бююкчекмедже</span>
-            <span class="recog-col-result">Диплом участника Международной выставки декоративно-прикладного искусства и ремёсел</span>
-            <span class="recog-row-arrow" aria-hidden="true">→</span>
-          </a>
+        <div class="tg-atelier-video-col">
+          <div class="tg-video-frame">
+            <video id="tgWorkshopVideo" autoplay muted loop playsinline preload="metadata">
+              <source src="/images/workshop/process-video.mp4#t=0.05" type="video/mp4">
+            </video>
+            <div class="tg-video-ui">
+              <button type="button" class="tg-video-btn" id="tgMuteBtn">Звук: выкл</button>
+              <button type="button" class="tg-video-btn" id="tgPlayBtn">Пауза</button>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
+  </main>
 
-<section class="bc-visit-band" id="workshop-visit" aria-labelledby="bc-visit-heading">
-  <span id="material" aria-hidden="true"></span>
-  <div class="bc-visit-inner">
-    <div class="bc-visit-media">
-      <figure class="bc-visit-photo">
-        <img src="/images/workshop/process-02.jpg?v=6" alt="Вываривание сувеля в котле на открытом огне, мастерская на улице." loading="lazy" onerror="this.onerror=null;this.src='/images/home/grid-02.jpg'">
-      </figure>
-      <figure class="bc-visit-photo">
-        <img src="/images/workshop/process-03.jpg?v=6" alt="Ручная обработка сувеля инструментом, крупный план рук мастера." loading="lazy" onerror="this.onerror=null;this.src='/images/home/grid-03.jpg'">
-      </figure>
-    </div>
-    <div class="bc-visit-copy">
-      <h2 id="bc-visit-heading" class="bc-visit-title">Визит в мастерскую</h2>
-      <p class="bc-visit-text">Приглашаем в мастерскую под Минском: увидеть процесс работы с сувелем, посмотреть работы в естественном свете и познакомиться с автором лично.<br>Визит по предварительной записи.</p>
-      <div class="bc-visit-actions">
-        <button type="button" class="bc-visit-btn bc-visit-btn--outline" data-form-title="Записаться на визит в мастерскую" data-form-sub="" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться</button>
-      </div>
-    </div>
-  </div>
-</section>
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="container">
     <div class="footer-grid-4">
       <div class="footer-col footer-col--brand">
@@ -5480,6 +5891,137 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }, { passive: true });
 
   updateScroll();
+})();
+</script>
+  <script id="bc-toteme-home-script-gsap" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script id="bc-toteme-home-script-flip" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js" defer></script>
+<script id="bc-toteme-home-script">
+(function () {
+  var htmlEl = document.documentElement;
+  var grid = document.getElementById('tgGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.tg-card')) : [];
+
+  function markIntroDone() {
+    htmlEl.classList.remove('bc-intro-active');
+    try {
+      if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
+    } catch (e) {}
+  }
+
+  function runIntroFlip() {
+    if (!htmlEl.classList.contains('bc-intro-active') || !grid || !cards.length) return;
+    if (!window.gsap || !window.Flip) {
+      markIntroDone();
+      return;
+    }
+    window.gsap.registerPlugin(window.Flip);
+
+    setTimeout(function () {
+      if (!htmlEl.classList.contains('bc-intro-active')) return;
+      var state = window.Flip.getState(cards);
+      htmlEl.classList.remove('bc-intro-active');
+      window.Flip.from(state, {
+        duration: 1.05,
+        ease: 'power3.inOut',
+        stagger: 0.055,
+        absolute: true,
+        simple: true,
+        onComplete: function () {
+          for (var i = 0; i < cards.length; i++) {
+            cards[i].style.transform = '';
+            cards[i].style.opacity = '';
+            cards[i].style.zIndex = '';
+          }
+          markIntroDone();
+        }
+      });
+    }, 360);
+  }
+
+  // Страховка на случай медленного CDN
+  setTimeout(function () {
+    if (htmlEl.classList.contains('bc-intro-active') && (!window.gsap || !window.Flip)) {
+      markIntroDone();
+    }
+  }, 1800);
+
+  if (document.readyState === 'complete') {
+    runIntroFlip();
+  } else {
+    window.addEventListener('load', runIntroFlip);
+  }
+
+  // Фильтр и переключатель плотности [2] | [4]
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-tg-filter]'));
+  var densityBtns = Array.prototype.slice.call(document.querySelectorAll('[data-tg-density]'));
+
+  function animateGridChange(applyFn) {
+    if (window.gsap && window.Flip && !htmlEl.classList.contains('bc-intro-active')) {
+      var state = window.Flip.getState(cards);
+      applyFn();
+      window.Flip.from(state, {
+        duration: 0.55,
+        ease: 'power2.inOut',
+        stagger: 0.02,
+        absolute: false
+      });
+    } else {
+      applyFn();
+    }
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var val = btn.getAttribute('data-tg-filter') || 'all';
+      filterBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+      animateGridChange(function () {
+        grid.setAttribute('data-filter', val);
+        cards.forEach(function (c) {
+          var cat = c.getAttribute('data-cat');
+          var show = (val === 'all') || (cat === val);
+          c.classList.toggle('is-hidden', !show);
+        });
+      });
+    });
+  });
+
+  densityBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var d = btn.getAttribute('data-tg-density') || '4';
+      densityBtns.forEach(function (b) {
+        var active = (b === btn);
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      animateGridChange(function () {
+        grid.setAttribute('data-density', d);
+      });
+    });
+  });
+
+  // Видео в блоке Мастерская (#121110)
+  var v = document.getElementById('tgWorkshopVideo');
+  var muteBtn = document.getElementById('tgMuteBtn');
+  var playBtn = document.getElementById('tgPlayBtn');
+  if (v) {
+    function togglePlay() {
+      if (v.paused) {
+        v.play();
+        if (playBtn) playBtn.textContent = 'Пауза';
+      } else {
+        v.pause();
+        if (playBtn) playBtn.textContent = 'Смотреть';
+      }
+    }
+    v.addEventListener('click', togglePlay);
+    if (playBtn) playBtn.addEventListener('click', togglePlay);
+    if (muteBtn) {
+      muteBtn.addEventListener('click', function () {
+        v.muted = !v.muted;
+        muteBtn.textContent = v.muted ? 'Звук: выкл' : 'Звук: вкл';
+      });
+    }
+  }
 })();
 </script>
 </body>
