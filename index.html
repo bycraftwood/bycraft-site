@@ -5,14 +5,16 @@
 (function () {
   try {
     var seen = window.sessionStorage && window.sessionStorage.getItem('bycraft_intro_seen') === '1';
+    var navEntries = window.performance && window.performance.getEntriesByType ? window.performance.getEntriesByType('navigation') : [];
+    var isBack = navEntries.length > 0 && navEntries[0].type === 'back_forward';
     var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!seen && !reduced) {
+    if (!seen && !isBack && !reduced) {
       document.documentElement.classList.add('bc-intro-active');
     }
   } catch (e) {}
 })();
 </script>
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Арт-объекты из сувеля берёзы — Валентин Атрош · BYCRAFT</title>
   <meta name="description" content="Скульптурные арт-объекты из берёзового сувеля Валентина Атроша: каждая работа уникальна. Работы в наличии, выставки, мастерская под Минском.">
@@ -4488,7 +4490,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
   <style id="bc-toteme-home-style">
-  /* === ГЛАВНАЯ: STUDIO LOUM + TOTEME (#F4F1EA) + ЕДИНСТВЕННЫЙ ТЁМНЫЙ БЛОК #121110 === */
+  /* === ГЛАВНАЯ: STUDIO LOUM (СБОР -> РАСКРЫТИЕ) + TOTEME 2+4 (#F4F1EA) + #121110 МАСТЕРСКАЯ === */
   html,
   body.page-home,
   html body.page-home main,
@@ -4519,102 +4521,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     width: 100%;
     max-width: 1600px;
     margin: 0 auto;
-    padding: 32px 80px 96px;
+    padding: 40px 80px 96px;
   }
   @media (max-width: 1024px) and (min-width: 768px) {
-    #bc-toteme-home .tg-container { padding: 28px 40px 72px; }
+    #bc-toteme-home .tg-container { padding: 32px 40px 72px; }
   }
   @media (max-width: 767px) {
     #bc-toteme-home { padding-top: 64px !important; }
-    #bc-toteme-home .tg-container { padding: 20px 20px 64px; }
+    #bc-toteme-home .tg-container { padding: 24px 20px 64px; }
   }
 
-  /* Панель фильтра и переключателя [2] | [4] */
-  #bc-toteme-home .tg-toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px 24px;
-    padding-bottom: 20px;
-    margin-bottom: 28px;
-    border-bottom: 1px solid rgba(26, 25, 24, 0.1);
-    transition: opacity 400ms ease;
-  }
-  #bc-toteme-home .tg-filters {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 20px;
-  }
-  #bc-toteme-home .tg-filter-label {
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: #625B55;
-  }
-  #bc-toteme-home .tg-filter-btn {
-    position: relative;
-    background: none;
-    border: none;
-    padding: 6px 0;
-    margin: 0;
-    font-family: 'Manrope', sans-serif;
-    font-size: 13px;
-    font-weight: 500;
-    color: #625B55;
-    cursor: pointer;
-    transition: color 200ms ease;
-  }
-  #bc-toteme-home .tg-filter-btn:hover,
-  #bc-toteme-home .tg-filter-btn.is-active {
-    color: #1A1918;
-    font-weight: 600;
-  }
-  #bc-toteme-home .tg-filter-btn.is-active::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 1px;
-    background: #1A1918;
-  }
-
-  #bc-toteme-home .tg-density {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    color: #625B55;
-  }
-  #bc-toteme-home .tg-density-btn {
-    background: none;
-    border: none;
-    padding: 4px 6px;
-    margin: 0;
-    font-family: 'Manrope', sans-serif;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    color: #625B55;
-    cursor: pointer;
-    transition: color 200ms ease;
-  }
-  #bc-toteme-home .tg-density-btn.is-active {
-    color: #1A1918;
-    font-weight: 700;
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-  @media (max-width: 767px) {
-    #bc-toteme-home .tg-density { display: none; }
-  }
-
-  /* Сетка TOTEME: 4-колоночная основа; в режиме 4 первый ряд 2 монументальных кадра (span 2), со 2-го ряда 4 колонки */
+  /* Сетка TOTEME: первый ряд — 2 монументальных кадра, со 2-го ряда — 4 колонки */
   #bc-toteme-home .tg-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -4622,17 +4539,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     row-gap: 44px;
     align-items: start;
   }
-  #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(1),
-  #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(2) {
+  #bc-toteme-home .tg-grid .tg-card:nth-child(1),
+  #bc-toteme-home .tg-grid .tg-card:nth-child(2) {
     grid-column: span 2;
-  }
-  #bc-toteme-home .tg-grid[data-density="2"] {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 24px;
-    row-gap: 52px;
-  }
-  #bc-toteme-home .tg-grid[data-density="2"] .tg-card {
-    grid-column: span 1 !important;
   }
 
   @media (max-width: 1024px) and (min-width: 768px) {
@@ -4641,8 +4550,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       column-gap: 20px;
       row-gap: 36px;
     }
-    #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(1),
-    #bc-toteme-home .tg-grid[data-density="4"][data-filter="all"] .tg-card:nth-child(2) {
+    #bc-toteme-home .tg-grid .tg-card:nth-child(1),
+    #bc-toteme-home .tg-grid .tg-card:nth-child(2) {
       grid-column: span 1;
     }
   }
@@ -4652,21 +4561,18 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       column-gap: 16px;
       row-gap: 28px;
     }
-    #bc-toteme-home .tg-grid[data-filter="all"] .tg-card:nth-child(1),
-    #bc-toteme-home .tg-grid[data-filter="all"] .tg-card:nth-child(2) {
+    #bc-toteme-home .tg-grid .tg-card:nth-child(1),
+    #bc-toteme-home .tg-grid .tg-card:nth-child(2) {
       grid-column: span 2;
     }
   }
 
-  /* Карточка работы: чистое фото 4:5 без рамок и лишних элементов */
+  /* Карточка работы: чистое фото 4:5 без рамок и технических меток */
   #bc-toteme-home .tg-card {
     display: block;
     margin: 0;
     padding: 0;
     min-width: 0;
-  }
-  #bc-toteme-home .tg-card.is-hidden {
-    display: none !important;
   }
   #bc-toteme-home .tg-card-link {
     display: block;
@@ -4706,7 +4612,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     justify-content: space-between;
     gap: 4px 12px;
     padding-top: 10px;
-    transition: opacity 350ms ease;
+    transition: opacity 400ms ease;
   }
   #bc-toteme-home .tg-card-no {
     font-size: 13px;
@@ -4729,16 +4635,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     display: inline-block;
     flex-shrink: 0;
   }
-  #bc-toteme-home .tg-dot--avail {
-    background: #B6452C;
-  }
-  #bc-toteme-home .tg-dot--sold {
-    border: 1.5px solid #625B55;
-    background: transparent;
-  }
-  #bc-toteme-home .tg-card-status--avail {
-    color: #B6452C;
-  }
+  #bc-toteme-home .tg-dot--avail { background: #B6452C; }
+  #bc-toteme-home .tg-dot--sold { border: 1.5px solid #625B55; background: transparent; }
+  #bc-toteme-home .tg-card-status--avail { color: #B6452C; }
   #bc-toteme-home .tg-card-price {
     font-size: 13px;
     font-weight: 600;
@@ -4755,6 +4654,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: center;
     flex-wrap: wrap;
     gap: 16px;
+    transition: opacity 400ms ease;
   }
   #bc-toteme-home .tg-all-link {
     font-size: 14px;
@@ -4770,50 +4670,43 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border-color: #B6452C;
   }
 
-  /* === СТОПКА ПРИ ПЕРВОМ ОТКРЫТИИ (STUDIO LOUM STYLE) === */
+  /* === СТОПКА STUDIO LOUM: БЕЗ !important НА transform/opacity, ЧТОБЫ GSAP АНИМИРОВАЛ СБОР === */
   html.bc-intro-active body.page-home {
     overflow: hidden !important;
   }
   html.bc-intro-active body.page-home header.bc-nav,
-  html.bc-intro-active #bc-toteme-home .tg-toolbar,
   html.bc-intro-active #bc-toteme-home .tg-card-meta,
   html.bc-intro-active #bc-toteme-home .tg-all-row,
   html.bc-intro-active #bc-toteme-home .tg-atelier-dark,
   html.bc-intro-active footer.site-footer {
-    opacity: 0 !important;
-    pointer-events: none !important;
+    opacity: 0;
+    pointer-events: none;
   }
   html.bc-intro-active #bc-toteme-home .tg-grid {
-    position: fixed !important;
-    inset: 0 !important;
-    width: 100vw !important;
-    height: 100vh !important;
-    height: 100dvh !important;
-    display: block !important;
-    z-index: 60 !important;
-    pointer-events: none !important;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    display: block;
+    z-index: 60;
+    pointer-events: none;
   }
   html.bc-intro-active #bc-toteme-home .tg-card {
-    position: absolute !important;
-    left: 50% !important;
-    top: 50% !important;
-    width: min(290px, 66vw) !important;
-    margin: 0 !important;
-    transform: translate(-50%, -50%) !important;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: min(300px, 64vw);
+    margin: 0;
+    opacity: 0;
   }
-  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(1) { transform: translate(-50%, -50%) rotate(-3deg) scale(1); z-index: 6; }
-  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(2) { transform: translate(-50%, -50%) rotate(3.5deg) scale(0.98); z-index: 5; }
-  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(3) { transform: translate(-50%, -50%) rotate(-2deg) scale(0.96); z-index: 4; }
-  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(4) { transform: translate(-50%, -50%) rotate(2.5deg) scale(0.94); z-index: 3; }
-  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(5) { transform: translate(-50%, -50%) rotate(-1.5deg) scale(0.92); z-index: 2; }
-  html.bc-intro-active #bc-toteme-home .tg-card:nth-child(n+6) { transform: translate(-50%, -50%) scale(0.9); z-index: 1; opacity: 0; }
 
   /* === ЕДИНСТВЕННЫЙ ТЁМНЫЙ БЛОК (#121110) — «МАСТЕРСКАЯ» С ВИДЕО === */
   #bc-toteme-home .tg-atelier-dark {
     width: 100%;
     background: #121110;
     color: #F4F1EA;
-    transition: opacity 400ms ease;
+    transition: opacity 450ms ease;
   }
   #bc-toteme-home .tg-atelier-inner {
     width: 100%;
@@ -4919,7 +4812,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   #bc-toteme-home .tg-atelier-link:hover { border-color: #F4F1EA; }
 
-  /* Видео 4:5 без чёрных полос */
   #bc-toteme-home .tg-video-frame {
     position: relative;
     width: 100%;
@@ -4990,27 +4882,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   <main id="bc-toteme-home">
     <div class="tg-container">
 
-      <!-- Фильтр и переключатель плотности [2] | [4] -->
-      <div class="tg-toolbar" role="region" aria-label="Фильтр и плотность сетки">
-        <div class="tg-filters" role="group" aria-label="Фильтр работ">
-          <span class="tg-filter-label">Фильтр:</span>
-          <button type="button" class="tg-filter-btn is-active" data-tg-filter="all">Все</button>
-          <button type="button" class="tg-filter-btn" data-tg-filter="available">В наличии</button>
-          <button type="button" class="tg-filter-btn" data-tg-filter="exhibition">Скульптуры</button>
-        </div>
-
-        <div class="tg-density" role="group" aria-label="Плотность сетки">
-          <button type="button" class="tg-density-btn" data-tg-density="2" aria-pressed="false">[2]</button>
-          <span aria-hidden="true">|</span>
-          <button type="button" class="tg-density-btn is-active" data-tg-density="4" aria-pressed="true">[4]</button>
-        </div>
-      </div>
-
-      <!-- Галерея (ряд 1: 2 монументальных кадра, со 2-го ряда: 4 колонки) -->
-      <div class="tg-grid" id="tgGrid" data-density="4" data-filter="all">
+      <!-- Галерея без фильтров и переключателей: первый ряд 2 монументальных кадра, со 2-го ряда 4 колонки -->
+      <div class="tg-grid" id="tgGrid">
 
         <!-- 1. № 200 (в наличии) -->
-        <article class="tg-card" data-cat="available">
+        <article class="tg-card">
           <a href="/works/work-200/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5030,7 +4906,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 2. № 188 в живом интерьере -->
-        <article class="tg-card" data-cat="archive">
+        <article class="tg-card">
           <a href="/works/work-188/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5049,7 +4925,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 3. № 248 -->
-        <article class="tg-card" data-cat="archive">
+        <article class="tg-card">
           <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="tg-media">
               <picture>
@@ -5068,7 +4944,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 4. № 247 -->
-        <article class="tg-card" data-cat="archive">
+        <article class="tg-card">
           <a href="/contacts/" class="tg-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="tg-media">
               <picture>
@@ -5087,7 +4963,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 5. № 197 -->
-        <article class="tg-card" data-cat="archive">
+        <article class="tg-card">
           <a href="/works/work-197/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5106,7 +4982,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 6. № 192 -->
-        <article class="tg-card" data-cat="archive">
+        <article class="tg-card">
           <a href="/works/work-192/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5125,12 +5001,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 7. Перед лицом -->
-        <article class="tg-card" data-cat="exhibition">
+        <article class="tg-card">
           <a href="/works/pered-licom/" class="tg-card-link">
             <div class="tg-media">
               <picture>
                 <source srcset="/images/works/work-exhibit-02.webp" type="image/webp">
-                <img src="/images/works/work-exhibit-02.jpg" alt="Скульптура «Перед лицом», 2026" loading="lazy" decoding="async">
+                <img src="/images/works/work-exhibit-02.jpg" alt="Скульптура «Перед лицом», 2026" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="tg-card-meta">
@@ -5141,7 +5017,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 8. Волк -->
-        <article class="tg-card" data-cat="exhibition">
+        <article class="tg-card">
           <a href="/works/volk/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5160,7 +5036,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 9. Исповедь -->
-        <article class="tg-card" data-cat="exhibition">
+        <article class="tg-card">
           <a href="/works/ispoved/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5179,7 +5055,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
         </article>
 
         <!-- 10. Основание -->
-        <article class="tg-card" data-cat="exhibition">
+        <article class="tg-card">
           <a href="/works/osnovanie/" class="tg-card-link">
             <div class="tg-media">
               <picture>
@@ -5893,6 +5769,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   updateScroll();
 })();
 </script>
+
+
   <script id="bc-toteme-home-script-gsap" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script id="bc-toteme-home-script-flip" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js" defer></script>
 <script id="bc-toteme-home-script">
@@ -5900,104 +5778,134 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   var htmlEl = document.documentElement;
   var grid = document.getElementById('tgGrid');
   var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.tg-card')) : [];
+  var started = false;
 
   function markIntroDone() {
     htmlEl.classList.remove('bc-intro-active');
+    for (var i = 0; i < cards.length; i++) {
+      cards[i].style.transform = '';
+      cards[i].style.opacity = '';
+      cards[i].style.zIndex = '';
+    }
     try {
       if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
     } catch (e) {}
   }
 
-  function runIntroFlip() {
+  // Если пользователь вернулся через кнопку «Назад» (bfcache), мгновенно открываем сетку
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted) {
+      markIntroDone();
+    }
+  });
+
+  function runIntroLoum() {
+    if (started) return;
     if (!htmlEl.classList.contains('bc-intro-active') || !grid || !cards.length) return;
     if (!window.gsap || !window.Flip) {
       markIntroDone();
       return;
     }
+    started = true;
+
+    // Сразу фиксируем просмотр в sessionStorage до окончания анимации
+    try {
+      if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
+    } catch (e) {}
+
     window.gsap.registerPlugin(window.Flip);
 
-    setTimeout(function () {
-      if (!htmlEl.classList.contains('bc-intro-active')) return;
-      var state = window.Flip.getState(cards);
-      htmlEl.classList.remove('bc-intro-active');
-      window.Flip.from(state, {
-        duration: 1.05,
-        ease: 'power3.inOut',
-        stagger: 0.055,
-        absolute: true,
-        simple: true,
-        onComplete: function () {
-          for (var i = 0; i < cards.length; i++) {
-            cards[i].style.transform = '';
-            cards[i].style.opacity = '';
-            cards[i].style.zIndex = '';
-          }
-          markIntroDone();
+    var stackCards = cards.slice(0, 7);
+    var restCards = cards.slice(7);
+    var angles = [-4, 3.2, -2.5, 4.2, -1.5, 2.2, -0.5];
+    var origins = [
+      { x: -240, y: -150 },
+      { x: 250, y: -120 },
+      { x: -210, y: 160 },
+      { x: 230, y: 140 },
+      { x: 0, y: -230 },
+      { x: -170, y: 30 },
+      { x: 190, y: -30 }
+    ];
+
+    // Фаза 1: Фотографии по одной слетаются и собираются в стопку в центре
+    var tl = window.gsap.timeline({
+      onComplete: function () {
+        // Снимаем точные координаты собранной стопки
+        var state = window.Flip.getState(cards);
+        htmlEl.classList.remove('bc-intro-active');
+
+        for (var j = 0; j < stackCards.length; j++) {
+          stackCards[j].style.transform = '';
+          stackCards[j].style.zIndex = '';
         }
-      });
-    }, 360);
+        if (restCards.length) {
+          window.gsap.set(restCards, { opacity: 0 });
+        }
+
+        // Фаза 2: Стопка по одной раскрывается в ячейки сетки 2+4
+        window.Flip.from(state, {
+          duration: 1.2,
+          ease: 'power3.inOut',
+          stagger: 0.075,
+          absolute: true,
+          simple: true,
+          onStart: function () {
+            if (restCards.length) {
+              window.gsap.to(restCards, { opacity: 1, duration: 0.75, stagger: 0.06, delay: 0.25 });
+            }
+          },
+          onComplete: markIntroDone
+        });
+      }
+    });
+
+    stackCards.forEach(function (card, idx) {
+      var orig = origins[idx % origins.length];
+      var rot = angles[idx % angles.length];
+      card.style.zIndex = String(idx + 1);
+      tl.fromTo(
+        card,
+        {
+          xPercent: -50,
+          yPercent: -50,
+          x: orig.x,
+          y: orig.y,
+          rotation: rot * 2.5,
+          scale: 0.86,
+          opacity: 0
+        },
+        {
+          xPercent: -50,
+          yPercent: -50,
+          x: (idx % 2 === 0 ? -1 : 1) * (idx * 2),
+          y: idx * -2,
+          rotation: rot,
+          scale: 1 - idx * 0.012,
+          opacity: 1,
+          duration: 0.58,
+          ease: 'power3.out'
+        },
+        idx * 0.13
+      );
+    });
+
+    // Небольшая пауза на собранной стопке перед раскрытием
+    tl.to({}, { duration: 0.35 });
   }
 
-  // Страховка на случай медленного CDN
+  // Страховка: если CDN GSAP не загрузился, снимаем блокировку через 2.2 сек
   setTimeout(function () {
-    if (htmlEl.classList.contains('bc-intro-active') && (!window.gsap || !window.Flip)) {
+    if (!started && htmlEl.classList.contains('bc-intro-active')) {
       markIntroDone();
     }
-  }, 1800);
+  }, 2200);
 
   if (document.readyState === 'complete') {
-    runIntroFlip();
+    runIntroLoum();
   } else {
-    window.addEventListener('load', runIntroFlip);
+    window.addEventListener('load', runIntroLoum);
   }
-
-  // Фильтр и переключатель плотности [2] | [4]
-  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-tg-filter]'));
-  var densityBtns = Array.prototype.slice.call(document.querySelectorAll('[data-tg-density]'));
-
-  function animateGridChange(applyFn) {
-    if (window.gsap && window.Flip && !htmlEl.classList.contains('bc-intro-active')) {
-      var state = window.Flip.getState(cards);
-      applyFn();
-      window.Flip.from(state, {
-        duration: 0.55,
-        ease: 'power2.inOut',
-        stagger: 0.02,
-        absolute: false
-      });
-    } else {
-      applyFn();
-    }
-  }
-
-  filterBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var val = btn.getAttribute('data-tg-filter') || 'all';
-      filterBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
-      animateGridChange(function () {
-        grid.setAttribute('data-filter', val);
-        cards.forEach(function (c) {
-          var cat = c.getAttribute('data-cat');
-          var show = (val === 'all') || (cat === val);
-          c.classList.toggle('is-hidden', !show);
-        });
-      });
-    });
-  });
-
-  densityBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var d = btn.getAttribute('data-tg-density') || '4';
-      densityBtns.forEach(function (b) {
-        var active = (b === btn);
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-      animateGridChange(function () {
-        grid.setAttribute('data-density', d);
-      });
-    });
-  });
 
   // Видео в блоке Мастерская (#121110)
   var v = document.getElementById('tgWorkshopVideo');
