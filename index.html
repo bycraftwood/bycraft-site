@@ -4908,6 +4908,50 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     text-transform: uppercase;
     cursor: pointer;
   }
+
+  /* Логотип удалён; жирный счётчик по центру над стопкой */
+  #bcLoumStage .loum-head {
+    position: fixed !important;
+    left: 50% !important;
+    right: auto !important;
+    top: max(24px, calc(50vh - min(262.5px, 48.75vw) - 42px)) !important;
+    transform: translateX(-50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 20 !important;
+  }
+  #bcLoumStage .loum-counter {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 20px !important;
+    line-height: 1 !important;
+    letter-spacing: 0.08em !important;
+    font-variant-numeric: tabular-nums !important;
+    color: #1A1918 !important;
+    text-align: center !important;
+  }
+
+  /* Фото в стопке и сетке: без фоновых полос сверху, снизу и по бокам */
+  #bcLoumStage .loum-card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  #bcLoumStage .loum-card img,
+  #bc-toteme-home .tg-media img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    aspect-ratio: 4 / 5 !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
 </style>
 </head>
 <body class="page-home page-cube">
@@ -4932,7 +4976,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   <!-- Отдельная сцена интро Studio Loum (управляется без изменения сетки) -->
   <div id="bcLoumStage" aria-hidden="true">
     <div class="loum-head">
-      <div class="loum-brand">BYCRAFT</div>
       <div class="loum-counter" id="loumCounter">000</div>
     </div>
     <div class="loum-card"><img src="/images/works/work-200.jpg?v=3" alt=""></div>
@@ -5884,7 +5927,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     started = true;
 
-    // Ставим флаг в sessionStorage сразу при старте
+    // Фиксируем просмотр сразу при старте
     try {
       if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
     } catch (e) {}
@@ -5917,10 +5960,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       onComplete: finishIntroImmediately
     });
 
-    // Фаза 1: Счётчик 000 -> 100 и сбор 10 фото в центральную стопку
+    // Фаза 1 (в 2 раза медленнее): Счётчик 000 -> 100 крутится всё время сбора стопки (3.1 с)
     tl.to(countObj, {
       val: 100,
-      duration: 1.55,
+      duration: 3.1,
       ease: 'power2.inOut',
       onUpdate: function () {
         if (!counterEl) return;
@@ -5952,22 +5995,22 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           rotation: rot,
           scale: 1 - (loumCards.length - 1 - idx) * 0.008,
           opacity: 1,
-          duration: 0.55,
+          duration: 1.1,
           ease: 'power3.out'
         },
-        idx * 0.11
+        idx * 0.22
       );
     });
 
-    // Пауза на собранной стопке
-    tl.to({}, { duration: 0.3 });
+    // Небольшая пауза на собранной стопке
+    tl.to({}, { duration: 0.45 });
 
-    // Плавно скрываем счётчик/заголовок интро
+    // Плавно скрываем счётчик перед разлётом
     if (loumHead) {
       tl.to(loumHead, { opacity: 0, duration: 0.25, ease: 'power1.out' });
     }
 
-    // Фаза 2: Разлёт каждой карточки из стопки точно в свою ячейку сетки (без Flip и зависаний)
+    // Фаза 2: Разлёт каждой карточки из стопки точно в свою ячейку сетки
     tl.add(function () {
       var curVw = window.innerWidth;
       var curVh = window.innerHeight;
@@ -5989,15 +6032,15 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           y: dy,
           scale: targetScale,
           rotation: 0,
-          duration: 0.95,
-          delay: idx * 0.045,
+          duration: 1.15,
+          delay: idx * 0.055,
           ease: 'power3.inOut'
         });
       });
     });
 
     // Ждём завершения разлёта и мягко открываем живую сетку
-    tl.to({}, { duration: 1.2 });
+    tl.to({}, { duration: 1.45 });
     tl.to(stage, {
       opacity: 0,
       duration: 0.35,
@@ -6005,8 +6048,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     });
   }
 
-  // Жёсткая страховка: максимум через 4.2 сек интро гарантированно снимается
-  setTimeout(finishIntroImmediately, 4200);
+  // Таймаут-страховка на случай проблем с CDN (больше длины анимации)
+  setTimeout(finishIntroImmediately, 7500);
 
   if (document.readyState === 'complete') {
     runLoumIntro();
