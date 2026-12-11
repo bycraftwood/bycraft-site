@@ -5740,7 +5740,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       onComplete: finishIntroImmediately
     });
 
-    // Фаза 1: Фотографии по одной собираются в центральную стопку; № 200 (индекс 0) прилетает ПОСЛЕДНЕЙ сверху!
+    // Фаза 1: Фотографии по одной собираются в центральную стопку; № 200 (индекс 0) ложится сверху последней
     for (var step = 0; step < n; step++) {
       var cardIdx = (n - 1) - step;
       var card = loumCards[cardIdx];
@@ -5775,18 +5775,31 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
 
     // Пауза на собранной стопке
-    tl.to({}, { duration: 0.4 });
+    tl.to({}, { duration: 0.38 });
 
-    // Фаза 2: Раздача карт со стопки ПО ОДНОЙ (как studioloum.com: верхняя карта № 200 первой сходит в сетку!)
+    // Фаза 2 (как на studioloum.com): сначала нижние карты вылетают в разные стороны, затем верхние хаотично
     tl.add(function () {
       var curVw = window.innerWidth;
       var curVh = window.innerHeight;
       var cardRect0 = loumCards[0].getBoundingClientRect();
       var baseW = cardRect0.width || 300;
 
-      loumCards.forEach(function (card, idx) {
-        var targetMedia = realMedias[idx];
-        if (!targetMedia) return;
+      // Сначала нижние (7, 4, 6, 5) в разные стороны, потом верхние (3, 1, 2, 0) хаотично
+      var dealPlan = [
+        { idx: 7, delay: 0.00, dur: 0.82 },
+        { idx: 4, delay: 0.05, dur: 0.85 },
+        { idx: 6, delay: 0.11, dur: 0.80 },
+        { idx: 5, delay: 0.16, dur: 0.84 },
+        { idx: 3, delay: 0.34, dur: 0.86 },
+        { idx: 1, delay: 0.43, dur: 0.80 },
+        { idx: 2, delay: 0.54, dur: 0.88 },
+        { idx: 0, delay: 0.62, dur: 0.90 }
+      ];
+
+      dealPlan.forEach(function (item) {
+        var card = loumCards[item.idx];
+        var targetMedia = realMedias[item.idx];
+        if (!card || !targetMedia) return;
         var r = targetMedia.getBoundingClientRect();
         var dx = (r.left + r.width / 2) - (curVw / 2);
         var dy = (r.top + r.height / 2) - (curVh / 2);
@@ -5799,15 +5812,15 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           y: dy,
           scale: targetScale,
           rotation: 0,
-          duration: 0.78,
-          delay: idx * 0.11,
-          ease: 'power3.inOut'
+          duration: item.dur,
+          delay: item.delay,
+          ease: 'expo.inOut'
         });
       });
     });
 
-    // Ждём пока все карты разложатся по очереди (8 * 0.11 + 0.78 ≈ 1.66s)
-    tl.to({}, { duration: 1.7 });
+    // Дожидаемся последнего приземления (0.62 + 0.90 = 1.52s)
+    tl.to({}, { duration: 1.58 });
     tl.add(function () {
       htmlEl.classList.remove('bc-intro-active');
     });
@@ -5818,7 +5831,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     });
   }
 
-  setTimeout(finishIntroImmediately, 7500);
+  setTimeout(finishIntroImmediately, 8000);
 
   if (document.readyState === 'complete') {
     runLoumIntro();
