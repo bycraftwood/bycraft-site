@@ -5022,6 +5022,86 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   }
 </style>
+  <style id="bc-home-unfixed-header-patch">
+  /* Прозрачная нефиксированная шапка на Главной; при прокрутке зафиксирована только кнопка Меню = */
+  html body.page-home header.bc-nav.bc-home-header,
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden,
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open),
+  html body.page-home header.bc-nav.bc-home-header.is-scrolled,
+  html body.page-home header.bc-nav.bc-home-header.is-open {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    height: 76px !important;
+    min-height: 76px !important;
+    margin: 0 auto !important;
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+  }
+
+  /* Убираем верхний отступ у main, т.к. шапка теперь в потоке (position: relative) */
+  html body.page-home main#bc-wave-home {
+    padding-top: 0 !important;
+  }
+  html body.page-home main#bc-wave-home .w-container {
+    padding-top: 24px !important;
+  }
+
+  /* Резерв справа под фиксированную кнопку Меню =, чтобы EN/RU стоял ровно в 32px левее */
+  html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
+    padding-right: 96px !important;
+  }
+
+  /* Фиксирована при прокрутке ТОЛЬКО кнопка Меню = */
+  html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
+    position: fixed !important;
+    top: 16px !important;
+    right: max(48px, calc(50% - 672px)) !important;
+    margin: 0 !important;
+    z-index: 2000005 !important;
+  }
+
+  /* При открытии меню логотип BYCRAFT тоже остаётся видимым поверх тёмного оверлея */
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-nav__brand {
+    position: relative !important;
+    z-index: 2000005 !important;
+  }
+
+  @media (max-width: 767px) {
+    html body.page-home header.bc-nav.bc-home-header,
+    html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
+    html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden,
+    html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open),
+    html body.page-home header.bc-nav.bc-home-header.is-scrolled,
+    html body.page-home header.bc-nav.bc-home-header.is-open {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+    html body.page-home main#bc-wave-home .w-container {
+      padding-top: 16px !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
+      padding-right: 84px !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
+      top: 16px !important;
+      right: 20px !important;
+    }
+  }
+</style>
 </head>
 <body class="page-home page-cube">
 <!-- BYCRAFT:BODY:START -->
