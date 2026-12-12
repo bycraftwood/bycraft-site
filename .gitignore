@@ -1,3 +1,4 @@
 *.py
 .DS_Store
 .git
+_backup_update_site/
