@@ -5125,33 +5125,33 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 </style>
   <style id="bc-home-4rows-patch">
 
-  /* === РАСКЛАДКА 4 РЯДА ПО 2 ФОТО (12 КОЛОНОК, 48px, 24px GAP) === */
-  /* 1 ряд: work-200 (1-5, 1:1) + work-197 (8-12, 3:4 вниз больше чем work-200) */
+  /* === ОБНОВЛЁННАЯ РАСКЛАДКА 4 РЯДА (12 КОЛОНОК, 48px, 24px GAP) === */
+  /* 1 ряд: work-200 (1-5, 1:1) + work-197 больше (7-12, 6 колонок, 3:4) */
   #bc-wave-home .w-card--200 { grid-row: 1 !important; grid-column: 1 / 6 !important; margin-top: 0 !important; }
   #bc-wave-home .w-card--200 .w-media { aspect-ratio: 1 / 1 !important; }
 
-  #bc-wave-home .w-card--197 { grid-row: 1 !important; grid-column: 8 / 13 !important; margin-top: 24px !important; }
+  #bc-wave-home .w-card--197 { grid-row: 1 !important; grid-column: 7 / 13 !important; margin-top: 16px !important; }
   #bc-wave-home .w-card--197 .w-media { aspect-ratio: 3 / 4 !important; }
 
-  /* 2 ряд: work-254 (под work-200, шире — 1-7, 4:3) + work-247 (9-12, квадрат 1:1) */
+  /* 2 ряд: work-254 (под work-200, шире — 1-7, 4:3) + work-247 по вертикальному центру 254 (9-12, 1:1) */
   #bc-wave-home .w-card--254 { grid-row: 2 !important; grid-column: 1 / 8 !important; margin-top: 96px !important; }
   #bc-wave-home .w-card--254 .w-media { aspect-ratio: 4 / 3 !important; }
 
-  #bc-wave-home .w-card--247 { grid-row: 2 !important; grid-column: 9 / 13 !important; margin-top: 130px !important; }
+  #bc-wave-home .w-card--247 { grid-row: 2 !important; grid-column: 9 / 13 !important; margin-top: 170px !important; }
   #bc-wave-home .w-card--247 .w-media { aspect-ratio: 1 / 1 !important; }
 
-  /* 3 ряд: work-207 (2-6, вертикально 3:4) + work-188 (8-12, вертикально 4:5) */
-  #bc-wave-home .w-card--207 { grid-row: 3 !important; grid-column: 2 / 6 !important; margin-top: 104px !important; }
+  /* 3 ряд: work-207 больше (1-5, 5 колонок, 3:4) + work-188 (8-12, 4 колонки, 4:5) */
+  #bc-wave-home .w-card--207 { grid-row: 3 !important; grid-column: 1 / 6 !important; margin-top: 96px !important; }
   #bc-wave-home .w-card--207 .w-media { aspect-ratio: 3 / 4 !important; }
 
   #bc-wave-home .w-card--188 { grid-row: 3 !important; grid-column: 8 / 12 !important; margin-top: 48px !important; }
   #bc-wave-home .w-card--188 .w-media { aspect-ratio: 4 / 5 !important; }
 
-  /* 4 ряд: work-192 (1-6, горизонтально 4:3) + work-253 (9-12, квадрат 1:1) */
+  /* 4 ряд: work-192 и work-253 одинаково пополам (по 6 колонок: 1-6 и 7-12) */
   #bc-wave-home .w-card--192 { grid-row: 4 !important; grid-column: 1 / 7 !important; margin-top: 96px !important; }
   #bc-wave-home .w-card--192 .w-media { aspect-ratio: 4 / 3 !important; }
 
-  #bc-wave-home .w-card--253 { grid-row: 4 !important; grid-column: 9 / 13 !important; margin-top: 140px !important; }
+  #bc-wave-home .w-card--253 { grid-row: 4 !important; grid-column: 7 / 13 !important; margin-top: 96px !important; }
   #bc-wave-home .w-card--253 .w-media { aspect-ratio: 1 / 1 !important; }
 
   @media (max-width: 767px) {
@@ -5162,19 +5162,14 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     #bc-wave-home .w-card--200 { margin-top: 0 !important; }
     #bc-wave-home .w-card--200,
-    #bc-wave-home .w-card--254 { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+    #bc-wave-home .w-card--254,
+    #bc-wave-home .w-card--197,
+    #bc-wave-home .w-card--207 { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+    #bc-wave-home .w-card--188 { width: 82% !important; margin-left: auto !important; margin-right: 0 !important; }
+    #bc-wave-home .w-card--247 { width: 68% !important; margin-right: auto !important; margin-left: 0 !important; }
+    /* 192 и 253 на мобильном тоже одинаково */
     #bc-wave-home .w-card--192,
-    #bc-wave-home .w-card--188 { width: 82% !important; }
-    #bc-wave-home .w-card--188 { margin-left: auto !important; margin-right: 0 !important; }
-    #bc-wave-home .w-card--192 { margin-right: auto !important; margin-left: 0 !important; }
-    #bc-wave-home .w-card--197,
-    #bc-wave-home .w-card--247,
-    #bc-wave-home .w-card--207,
-    #bc-wave-home .w-card--253 { width: 68% !important; }
-    #bc-wave-home .w-card--197,
-    #bc-wave-home .w-card--253 { margin-left: auto !important; margin-right: 0 !important; }
-    #bc-wave-home .w-card--247,
-    #bc-wave-home .w-card--207 { margin-right: auto !important; margin-left: 0 !important; }
+    #bc-wave-home .w-card--253 { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
   }
 
 </style>
@@ -5219,7 +5214,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     <div class="loum-card" data-target-slot="2"><img src="/images/works/work-254.webp" alt="" decoding="async"></div>
     <div class="loum-card" data-target-slot="3"><img src="/images/works/work-247.webp" alt="" decoding="async"></div>
     <div class="loum-card" data-target-slot="4"><img src="/images/works/work-207.webp" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="5"><img src="/images/home/grid-05.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="5"><img src="/images/works/work-188.webp" alt="" decoding="async"></div>
     <div class="loum-card" data-target-slot="6"><img src="/images/works/work-192.webp?v=2" alt="" decoding="async"></div>
     <div class="loum-card" data-target-slot="7"><img src="/images/works/work-253.webp" alt="" decoding="async"></div>
   </div>
@@ -5291,8 +5286,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           <a href="/works/work-188/" class="w-card-link">
             <div class="w-media">
               <picture>
-                <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
-                <img src="/images/home/grid-05.jpg?v=2" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="async">
+                <source srcset="/images/works/work-188.webp" type="image/webp">
+                <img src="/images/works/work-188.jpg" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="w-caption"><span>№ 188</span></div>
