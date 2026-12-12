@@ -5123,6 +5123,61 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   }
 </style>
+  <style id="bc-home-4rows-patch">
+
+  /* === РАСКЛАДКА 4 РЯДА ПО 2 ФОТО (12 КОЛОНОК, 48px, 24px GAP) === */
+  /* 1 ряд: work-200 (1-5, 1:1) + work-197 (8-12, 3:4 вниз больше чем work-200) */
+  #bc-wave-home .w-card--200 { grid-row: 1 !important; grid-column: 1 / 6 !important; margin-top: 0 !important; }
+  #bc-wave-home .w-card--200 .w-media { aspect-ratio: 1 / 1 !important; }
+
+  #bc-wave-home .w-card--197 { grid-row: 1 !important; grid-column: 8 / 13 !important; margin-top: 24px !important; }
+  #bc-wave-home .w-card--197 .w-media { aspect-ratio: 3 / 4 !important; }
+
+  /* 2 ряд: work-254 (под work-200, шире — 1-7, 4:3) + work-247 (9-12, квадрат 1:1) */
+  #bc-wave-home .w-card--254 { grid-row: 2 !important; grid-column: 1 / 8 !important; margin-top: 96px !important; }
+  #bc-wave-home .w-card--254 .w-media { aspect-ratio: 4 / 3 !important; }
+
+  #bc-wave-home .w-card--247 { grid-row: 2 !important; grid-column: 9 / 13 !important; margin-top: 130px !important; }
+  #bc-wave-home .w-card--247 .w-media { aspect-ratio: 1 / 1 !important; }
+
+  /* 3 ряд: work-207 (2-6, вертикально 3:4) + work-188 (8-12, вертикально 4:5) */
+  #bc-wave-home .w-card--207 { grid-row: 3 !important; grid-column: 2 / 6 !important; margin-top: 104px !important; }
+  #bc-wave-home .w-card--207 .w-media { aspect-ratio: 3 / 4 !important; }
+
+  #bc-wave-home .w-card--188 { grid-row: 3 !important; grid-column: 8 / 12 !important; margin-top: 48px !important; }
+  #bc-wave-home .w-card--188 .w-media { aspect-ratio: 4 / 5 !important; }
+
+  /* 4 ряд: work-192 (1-6, горизонтально 4:3) + work-253 (9-12, квадрат 1:1) */
+  #bc-wave-home .w-card--192 { grid-row: 4 !important; grid-column: 1 / 7 !important; margin-top: 96px !important; }
+  #bc-wave-home .w-card--192 .w-media { aspect-ratio: 4 / 3 !important; }
+
+  #bc-wave-home .w-card--253 { grid-row: 4 !important; grid-column: 9 / 13 !important; margin-top: 140px !important; }
+  #bc-wave-home .w-card--253 .w-media { aspect-ratio: 1 / 1 !important; }
+
+  @media (max-width: 767px) {
+    #bc-wave-home .w-card {
+      grid-row: auto !important;
+      grid-column: auto !important;
+      margin-top: 56px !important;
+    }
+    #bc-wave-home .w-card--200 { margin-top: 0 !important; }
+    #bc-wave-home .w-card--200,
+    #bc-wave-home .w-card--254 { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+    #bc-wave-home .w-card--192,
+    #bc-wave-home .w-card--188 { width: 82% !important; }
+    #bc-wave-home .w-card--188 { margin-left: auto !important; margin-right: 0 !important; }
+    #bc-wave-home .w-card--192 { margin-right: auto !important; margin-left: 0 !important; }
+    #bc-wave-home .w-card--197,
+    #bc-wave-home .w-card--247,
+    #bc-wave-home .w-card--207,
+    #bc-wave-home .w-card--253 { width: 68% !important; }
+    #bc-wave-home .w-card--197,
+    #bc-wave-home .w-card--253 { margin-left: auto !important; margin-right: 0 !important; }
+    #bc-wave-home .w-card--247,
+    #bc-wave-home .w-card--207 { margin-right: auto !important; margin-left: 0 !important; }
+  }
+
+</style>
 </head>
 <body class="page-home page-cube">
 <!-- BYCRAFT:BODY:START -->
@@ -5160,13 +5215,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
   <div id="bcLoumStage" aria-hidden="true">
     <div class="loum-card" data-target-slot="0"><img src="/images/works/work-200.webp?v=3" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="1"><img src="/images/works/work-248.webp?v=2" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="2"><img src="/images/works/work-197.webp?v=4" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="3"><img src="/images/home/grid-05.webp?v=2" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="4"><img src="/images/works/work-247.webp" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="5"><img src="/images/works/work-254.webp" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="6"><img src="/images/works/work-253.webp" alt="" decoding="async"></div>
-    <div class="loum-card" data-target-slot="7"><img src="/images/works/work-192.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="1"><img src="/images/works/work-197.webp?v=4" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="2"><img src="/images/works/work-254.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="3"><img src="/images/works/work-247.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="4"><img src="/images/works/work-207.webp" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="5"><img src="/images/home/grid-05.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="6"><img src="/images/works/work-192.webp?v=2" alt="" decoding="async"></div>
+    <div class="loum-card" data-target-slot="7"><img src="/images/works/work-253.webp" alt="" decoding="async"></div>
   </div>
 
   <main id="bc-wave-home">
@@ -5184,87 +5239,87 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </a>
         </article>
 
-        <article class="w-card w-card--248" data-slot="1">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
-                <img src="/images/works/work-248.jpg?v=2" alt="Скульптура № 248 (вид сверху)" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 248</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--197" data-slot="2">
+        <article class="w-card w-card--197" data-slot="1">
           <a href="/works/work-197/" class="w-card-link">
             <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
-                <img src="/images/works/work-197.jpg?v=4" alt="Скульптура № 197 на бетонном кубе" loading="eager" decoding="async">
+                <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="w-caption"><span>№ 197</span></div>
           </a>
         </article>
 
-        <article class="w-card w-card--188" data-slot="3">
-          <a href="/works/work-188/" class="w-card-link">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
-                <img src="/images/home/grid-05.jpg?v=2" alt="Скульптура № 188 в интерьере" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 188</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--247" data-slot="4">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-247.webp" type="image/webp">
-                <img src="/images/works/work-247.jpg" alt="Скульптура № 247 на чёрном фоне" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 247</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--254" data-slot="5">
+        <article class="w-card w-card--254" data-slot="2">
           <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-254.webp" type="image/webp">
-                <img src="/images/works/work-254.jpg" alt="Скульптура № 254" loading="eager" decoding="async">
+                <img src="/images/works/work-254.jpg" alt="Скульптура из сувеля берёзы № 254" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="w-caption"><span>№ 254</span></div>
           </a>
         </article>
 
-        <article class="w-card w-card--253" data-slot="6">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+        <article class="w-card w-card--247" data-slot="3">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
             <div class="w-media">
               <picture>
-                <source srcset="/images/works/work-253.webp" type="image/webp">
-                <img src="/images/works/work-253.jpg" alt="Скульптура № 253 на сером блоке" loading="eager" decoding="async">
+                <source srcset="/images/works/work-247.webp" type="image/webp">
+                <img src="/images/works/work-247.jpg" alt="Скульптура из сувеля берёзы № 247" loading="eager" decoding="async">
               </picture>
             </div>
-            <div class="w-caption"><span>№ 253</span></div>
+            <div class="w-caption"><span>№ 247</span></div>
           </a>
         </article>
 
-        <article class="w-card w-card--192" data-slot="7">
+        <article class="w-card w-card--207" data-slot="4">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/works/work-207.webp" type="image/webp">
+                <img src="/images/works/work-207.jpg" alt="Скульптура из сувеля берёзы № 207" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="w-caption"><span>№ 207</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--188" data-slot="5">
+          <a href="/works/work-188/" class="w-card-link">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/home/grid-05.webp?v=2" type="image/webp">
+                <img src="/images/home/grid-05.jpg?v=2" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="w-caption"><span>№ 188</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--192" data-slot="6">
           <a href="/works/work-192/" class="w-card-link">
             <div class="w-media">
               <picture>
                 <source srcset="/images/works/work-192.webp?v=2" type="image/webp">
-                <img src="/images/works/work-192.jpg?v=2" alt="Скульптура № 192 на тёмном столе" loading="eager" decoding="async">
+                <img src="/images/works/work-192.jpg?v=2" alt="Скульптура из сувеля берёзы № 192" loading="eager" decoding="async">
               </picture>
             </div>
             <div class="w-caption"><span>№ 192</span></div>
+          </a>
+        </article>
+
+        <article class="w-card w-card--253" data-slot="7">
+          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
+            <div class="w-media">
+              <picture>
+                <source srcset="/images/works/work-253.webp" type="image/webp">
+                <img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="eager" decoding="async">
+              </picture>
+            </div>
+            <div class="w-caption"><span>№ 253</span></div>
           </a>
         </article>
       </div>
