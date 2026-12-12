@@ -5023,13 +5023,22 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
   <style id="bc-home-unfixed-header-patch">
-  /* Прозрачная нефиксированная шапка на Главной; при прокрутке зафиксирована только кнопка Меню = */
+  /* Фон главной и шапка #FAFAFA (не фиксируется); кнопка Меню = при скроллинге на прозрачном фоне */
+  html,
+  body.page-home,
+  html body.page-home main,
+  html body.page-home #bc-wave-home,
+  html body.page-home #bcLoumStage,
+  html body.page-home footer.site-footer {
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
+  }
+
   html body.page-home header.bc-nav.bc-home-header,
   html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
   html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden,
   html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open),
-  html body.page-home header.bc-nav.bc-home-header.is-scrolled,
-  html body.page-home header.bc-nav.bc-home-header.is-open {
+  html body.page-home header.bc-nav.bc-home-header.is-scrolled {
     position: relative !important;
     top: auto !important;
     left: auto !important;
@@ -5042,8 +5051,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     margin: 0 auto !important;
     padding-left: 48px !important;
     padding-right: 48px !important;
-    background: transparent !important;
-    background-color: transparent !important;
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
     border: none !important;
@@ -5052,7 +5061,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     transition: none !important;
   }
 
-  /* Убираем верхний отступ у main, т.к. шапка теперь в потоке (position: relative) */
+  html body.page-home header.bc-nav.bc-home-header.is-open {
+    position: relative !important;
+    transform: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
   html body.page-home main#bc-wave-home {
     padding-top: 0 !important;
   }
@@ -5060,21 +5079,24 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     padding-top: 24px !important;
   }
 
-  /* Резерв справа под фиксированную кнопку Меню =, чтобы EN/RU стоял ровно в 32px левее */
   html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
     padding-right: 96px !important;
   }
 
-  /* Фиксирована при прокрутке ТОЛЬКО кнопка Меню = */
+  /* Зафиксирована при скроллинге только кнопка Меню = на прозрачном фоне */
   html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
     position: fixed !important;
     top: 16px !important;
     right: max(48px, calc(50% - 672px)) !important;
     margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
     z-index: 2000005 !important;
   }
 
-  /* При открытии меню логотип BYCRAFT тоже остаётся видимым поверх тёмного оверлея */
   html body.page-home header.bc-nav.bc-home-header.is-open .bc-nav__brand {
     position: relative !important;
     z-index: 2000005 !important;
@@ -5085,8 +5107,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
     html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden,
     html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open),
-    html body.page-home header.bc-nav.bc-home-header.is-scrolled,
-    html body.page-home header.bc-nav.bc-home-header.is-open {
+    html body.page-home header.bc-nav.bc-home-header.is-scrolled {
       padding-left: 20px !important;
       padding-right: 20px !important;
     }

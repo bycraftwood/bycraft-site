@@ -3647,6 +3647,45 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     text-transform: uppercase !important;
   }
 </style>
+  <style id="bc-inner-header-fafafa-scroll-transparent">
+  /* Фон страниц #FAFAFA; шапка наверху #FAFAFA, меню при скроллинге на прозрачном фоне */
+  html,
+  body.bc-inner-nav,
+  html body.bc-inner-nav main,
+  html body.bc-inner-nav main#bc-workshop-v2,
+  html body.bc-inner-nav main#bc-contacts-v2,
+  html body.bc-inner-nav footer.site-footer,
+  html body.bw-page footer.site-footer {
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
+  }
+
+  html body.bc-inner-nav header.bc-nav:not(.bc-nav--scrolled):not(.is-open) {
+    background: #FAFAFA !important;
+    background-color: #FAFAFA !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+  }
+
+  html body.bc-inner-nav header.bc-nav.bc-nav--scrolled:not(.is-open),
+  html body.bc-inner-nav header.bc-nav.is-scrolled:not(.is-open) {
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+  }
+
+  @media (max-width: 899px) {
+    html body.bc-inner-nav header.bc-nav.is-open,
+    html body.bc-inner-nav header.bc-nav.is-open #bc-menu,
+    html.bc-js body.bc-inner-nav header.bc-nav.is-open #bc-menu {
+      background: #FAFAFA !important;
+      background-color: #FAFAFA !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav">
