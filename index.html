@@ -4489,8 +4489,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     padding: 0 !important;
   }
 
-  /* 1. ШАПКА: BYCRAFT строго по центру, справа только EN/RU и Меню = */
-  html body.page-home header.bc-nav.bc-home-header {
+  /* 1. ШАПКА: BYCRAFT строго по центру, справа только EN/RU и Меню =, без линий */
+  html.bc-js body.page-home header.bc-nav.bc-home-header,
+  html body.page-home header.bc-nav.bc-home-header,
+  html body.page-home header.bc-nav.bc-home-header.is-scrolled {
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
@@ -4506,24 +4508,36 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: center !important;
     background: transparent !important;
     background-color: transparent !important;
-    background-image: linear-gradient(180deg, rgba(22, 22, 22, 0.36) 0%, rgba(22, 22, 22, 0) 100%) !important;
+    background-image: linear-gradient(180deg, rgba(22, 22, 22, 0.28) 0%, rgba(22, 22, 22, 0) 100%) !important;
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
-    border: none !important;
-    border-bottom: 1px solid transparent !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 0 !important;
     box-shadow: none !important;
+    outline: none !important;
     color: #FFFFFF !important;
     z-index: 2000000 !important;
     box-sizing: border-box !important;
-    transition: transform 280ms ease, background-color 280ms ease, color 280ms ease, border-color 280ms ease !important;
+    transition: transform 280ms ease, background-color 280ms ease, color 280ms ease !important;
   }
+  html.bc-js body.page-home header.bc-nav.bc-home-header::before,
+  html.bc-js body.page-home header.bc-nav.bc-home-header::after,
+  html body.page-home header.bc-nav.bc-home-header::before,
+  html body.page-home header.bc-nav.bc-home-header::after {
+    display: none !important;
+    content: none !important;
+  }
+  html.bc-js body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
   html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled {
     background: rgba(255, 255, 255, 0.96) !important;
     background-color: rgba(255, 255, 255, 0.96) !important;
     background-image: none !important;
     -webkit-backdrop-filter: blur(12px) !important;
     backdrop-filter: blur(12px) !important;
-    border-bottom-color: rgba(22, 22, 22, 0.08) !important;
+    border: 0 !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
     color: #161616 !important;
   }
   html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
@@ -5096,7 +5110,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </picture>
         </div>
         <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="Bar Pumps Shoes"></a>
-        <div class="tt-banner-footer tt-banner-footer--left">
+        <div class="tt-banner-footer tt-banner-footer--center">
           <h4 class="tt-title">Bar Pumps</h4>
           <a class="tt-link" href="/works/work-197/">Shoes</a>
         </div>
