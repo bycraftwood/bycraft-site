@@ -5120,8 +5120,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     <!-- 2. Полноэкранное видео из мастерской -->
     <section class="tt-video-section" aria-label="Мастерская BYCRAFT">
       <div class="tt-video-wrap">
-        <video id="ttWorkshopVideo" autoplay loop muted playsinline preload="metadata" poster="/images/workshop/process-video-1-poster.webp?v=2">
-          <source src="/images/workshop/process-video-1-hd.mp4?v=2" type="video/mp4">
+        <video id="ttWorkshopVideo" autoplay loop muted playsinline preload="metadata" poster="/images/workshop/process-video-1-poster.webp?v=b89abe11">
+          <source src="/images/workshop/process-video-1-hd.mp4?v=b89abe11" type="video/mp4">
         </video>
       </div>
       <script>
@@ -5130,10 +5130,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           if (!v) return;
           var isMob = window.matchMedia && window.matchMedia('(max-width: 767px)').matches;
           if (isMob) {
-            v.poster = '/images/workshop/process-video-1-mobile-poster.webp?v=2';
+            v.poster = '/images/workshop/process-video-1-mobile-poster.webp?v=b89abe11';
             var s = v.querySelector('source');
-            if (s) s.src = '/images/workshop/process-video-1-mobile.mp4?v=2';
-            v.src = '/images/workshop/process-video-1-mobile.mp4?v=2';
+            if (s) s.src = '/images/workshop/process-video-1-mobile.mp4?v=b89abe11';
+            v.src = '/images/workshop/process-video-1-mobile.mp4?v=b89abe11';
             v.load();
             var p = v.play();
             if (p && p.catch) p.catch(function () {});
