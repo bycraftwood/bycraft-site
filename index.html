@@ -5120,10 +5120,26 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     <!-- 2. Полноэкранное видео из мастерской -->
     <section class="tt-video-section" aria-label="Мастерская BYCRAFT">
       <div class="tt-video-wrap">
-        <video autoplay loop muted playsinline preload="metadata" poster="/images/workshop/video-poster.webp">
-          <source src="/images/workshop/process-video.mp4" type="video/mp4">
+        <video id="ttWorkshopVideo" autoplay loop muted playsinline preload="metadata" poster="/images/workshop/process-video-1-poster.webp">
+          <source src="/images/workshop/process-video-1.mp4" type="video/mp4">
         </video>
       </div>
+      <script>
+        (function () {
+          var v = document.getElementById('ttWorkshopVideo');
+          if (!v) return;
+          var isMob = window.matchMedia && window.matchMedia('(max-width: 767px)').matches;
+          if (isMob) {
+            v.poster = '/images/workshop/process-video-1-mobile-poster.webp';
+            var s = v.querySelector('source');
+            if (s) s.src = '/images/workshop/process-video-1-mobile.mp4';
+            v.src = '/images/workshop/process-video-1-mobile.mp4';
+            v.load();
+            var p = v.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        })();
+      </script>
       <a class="tt-banner-cover-link" href="/workshop/" aria-label="Festive Objects Gifts"></a>
       <div class="tt-banner-footer tt-banner-footer--center">
         <h4 class="tt-title">Festive Objects</h4>
