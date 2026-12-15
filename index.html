@@ -4924,72 +4924,84 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border: 0 !important;
   }
 
-  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ФОТО 247 */
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ТРЕМЯ ДИПЛОМАМИ */
   #bc-toteme-main .tt-passpartout {
     background: #161616 !important;
     color: #F6F5F3 !important;
     min-height: 760px;
-    height: 100vh;
-    height: 100svh;
+    min-height: 100svh;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    padding: clamp(56px, 6vw, 88px) clamp(24px, 4vw, 48px) clamp(40px, 5vw, 72px);
-    position: relative;
-  }
-  #bc-toteme-main .tt-passpartout-inner {
-    flex: 1 1 0;
-    min-height: 0;
-    width: 100%;
-    display: flex;
-    align-items: center;
     justify-content: center;
-    padding-bottom: clamp(16px, 2.2vw, 32px);
-  }
-  #bc-toteme-main .tt-passpartout-card {
+    align-items: center;
+    padding: clamp(64px, 7vw, 112px) clamp(24px, 4vw, 56px);
     position: relative;
-    display: block;
-    width: min(calc((100svh - 240px) * 5 / 7), 100%);
-    aspect-ratio: 5 / 7;
-    height: auto;
-    overflow: hidden;
-    background: #222120;
   }
-  #bc-toteme-main .tt-passpartout-card picture,
-  #bc-toteme-main .tt-passpartout-card img {
-    position: absolute !important;
-    inset: 0 !important;
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    max-height: none !important;
-    object-fit: cover !important;
-    object-position: center !important;
+  #bc-toteme-main .tt-diplomas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(24px, 3vw, 48px);
+    width: 100%;
+    max-width: 1240px;
+    align-items: stretch;
   }
-  #bc-toteme-main .tt-passpartout-footer {
-    flex: 0 0 auto;
+  #bc-toteme-main .tt-diploma-card {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 8px;
+    min-width: 0;
+  }
+  #bc-toteme-main .tt-diploma-media {
+    flex: 1 1 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  #bc-toteme-main .tt-diploma-media picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  #bc-toteme-main .tt-diploma-media img {
+    display: block !important;
+    max-width: 100% !important;
+    max-height: 54svh !important;
+    width: auto !important;
+    height: auto !important;
+    object-fit: contain !important;
+    transition: transform 350ms ease;
+  }
+  #bc-toteme-main .tt-diploma-card:hover .tt-diploma-media img {
+    transform: scale(1.015);
+  }
+  #bc-toteme-main .tt-diploma-footer {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
   }
   #bc-toteme-main .tt-passpartout-title {
     margin: 0 !important;
     font-family: 'Manrope', sans-serif !important;
-    font-size: 18px !important;
+    font-size: 16px !important;
     font-weight: 300 !important;
-    line-height: 1.25 !important;
+    line-height: 1.3 !important;
     letter-spacing: 0 !important;
     text-transform: none !important;
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
   }
-  #bc-toteme-main .tt-passpartout-footer .tt-link {
+  #bc-toteme-main .tt-diploma-footer .tt-link {
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
+  }
+  #bc-toteme-main .tt-diploma-card:hover .tt-link::after {
+    transform: scaleX(0.65);
   }
 
   /* 5. ЧИСТЫЙ БЕЛЫЙ ФУТЕР ПОД ТЁМНЫМ ПАСПАРТУ */
@@ -4999,7 +5011,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border-top: 1px solid #EBEAE8 !important;
   }
 
-  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): КАРУСЕЛЬ 85% 9:16 + ВИДЕО 9:16 + ПАСПАРТУ 2:3 */
+  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): 1-Й БЛОК ОДНА ПОД ОДНОЙ + ВИДЕО 9:16 + 3 ДИПЛОМА СТОЛБИКОМ */
   @media (max-width: 767px) {
     html body.page-home header.bc-nav.bc-home-header {
       height: 64px !important;
@@ -5018,33 +5030,34 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
 
     #bc-toteme-main .tt-banners-row {
-      overflow-x: auto;
-      overflow-y: hidden;
-      scroll-snap-type: x mandatory;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
-    }
-    #bc-toteme-main .tt-banners-row::-webkit-scrollbar {
-      display: none;
+      flex-direction: column;
+      overflow: visible;
     }
     #bc-toteme-main .tt-banner-card {
-      flex: 0 0 85%;
-      scroll-snap-align: start;
+      flex: none;
+      width: 100%;
     }
     #bc-toteme-main .tt-banner-media {
-      aspect-ratio: 9 / 16;
+      aspect-ratio: 4 / 5;
     }
     #bc-toteme-main .tt-video-wrap {
       aspect-ratio: 9 / 16;
     }
     #bc-toteme-main .tt-passpartout {
-      min-height: 620px;
-      height: 100svh;
-      padding: 56px 32px 48px;
+      min-height: 0;
+      height: auto;
+      padding: 56px 24px 64px;
     }
-    #bc-toteme-main .tt-passpartout-card {
-      width: min(calc((100svh - 210px) * 2 / 3), calc(100vw - 72px));
-      aspect-ratio: 2 / 3;
+    #bc-toteme-main .tt-diplomas-grid {
+      grid-template-columns: 1fr;
+      gap: 48px;
+      max-width: 420px;
+    }
+    #bc-toteme-main .tt-diploma-media {
+      margin-bottom: 14px;
+    }
+    #bc-toteme-main .tt-diploma-media img {
+      max-height: 64svh !important;
     }
   }
 </style>
@@ -5147,19 +5160,47 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       </div>
     </section>
 
-    <!-- 3. Тёмный блок паспарту с фото № 247 -->
-    <section class="tt-passpartout" aria-label="Коллекция работ">
-      <div class="tt-passpartout-inner">
-        <a class="tt-passpartout-card" href="/works/" aria-label="Men’s Collection Fall Winter 26">
-          <picture>
-            <source srcset="/images/works/work-247.webp?v=3" type="image/webp">
-            <img src="/images/works/work-247.jpg?v=3" alt="Скульптура из сувеля берёзы № 247" loading="lazy" decoding="async">
-          </picture>
-        </a>
-      </div>
-      <div class="tt-passpartout-footer">
-        <h3 class="tt-passpartout-title">Men’s Collection</h3>
-        <a class="tt-link" href="/works/">Fall Winter 26</a>
+    <!-- 3. Тёмный блок паспарту с тремя дипломами -->
+    <section class="tt-passpartout" aria-label="Дипломы и выставки">
+      <div class="tt-diplomas-grid">
+        <article class="tt-diploma-card">
+          <a class="tt-diploma-media" href="/events/united-by-art/" aria-label="United by Art — 3-е место, 2026">
+            <picture>
+              <source srcset="/images/curators/diploma-01.webp" type="image/webp">
+              <img src="/images/curators/diploma-01.jpg" alt="Диплом: Международная выставка-конкурс «UNITED BY ART»" loading="lazy" decoding="async">
+            </picture>
+          </a>
+          <div class="tt-diploma-footer">
+            <h3 class="tt-passpartout-title">United by Art</h3>
+            <a class="tt-link" href="/events/united-by-art/">3-е место, 2026</a>
+          </div>
+        </article>
+
+        <article class="tt-diploma-card">
+          <a class="tt-diploma-media" href="/events/" aria-label="Российская премия искусств — Диплом участника, 2026">
+            <picture>
+              <source srcset="/images/curators/diploma-02.webp" type="image/webp">
+              <img src="/images/curators/diploma-02.jpg" alt="Диплом: Российская премия искусств" loading="lazy" decoding="async">
+            </picture>
+          </a>
+          <div class="tt-diploma-footer">
+            <h3 class="tt-passpartout-title">Российская премия искусств</h3>
+            <a class="tt-link" href="/events/">Диплом участника, 2026</a>
+          </div>
+        </article>
+
+        <article class="tt-diploma-card">
+          <a class="tt-diploma-media" href="/events/" aria-label="Всероссийский конкурс «Полотно» — Полуфиналист, 2025">
+            <picture>
+              <source srcset="/images/curators/diploma-03.webp" type="image/webp">
+              <img src="/images/curators/diploma-03.jpg" alt="Диплом: Всероссийский конкурс «Полотно»" loading="lazy" decoding="async">
+            </picture>
+          </a>
+          <div class="tt-diploma-footer">
+            <h3 class="tt-passpartout-title">Конкурс «Полотно»</h3>
+            <a class="tt-link" href="/events/">Полуфиналист, 2025</a>
+          </div>
+        </article>
       </div>
     </section>
   </main>
