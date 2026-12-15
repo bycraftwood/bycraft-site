@@ -4479,10 +4479,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   <style id="bc-toteme-clone-style">
   /* === ГЛАВНАЯ В СТИЛЕ TOTEME.COM/EN-INT === */
   html,
-  body.page-home,
-  html body.page-home main#bc-toteme-main {
+  body.page-home {
     background: #FFFFFF !important;
     background-color: #FFFFFF !important;
+    color: #161616 !important;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body.page-home main#bc-toteme-main {
+    background: #161616 !important;
+    background-color: #161616 !important;
     color: #161616 !important;
     font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif !important;
     margin: 0 !important;
@@ -4822,6 +4829,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     max-height: none !important;
     object-fit: cover !important;
     object-position: center !important;
+    border: 0 !important;
+  }
+  #bc-toteme-main .tt-banner-media img {
+    transform: scale(1.01);
   }
   #bc-toteme-main .tt-banner-cover-link {
     position: absolute;
@@ -4904,6 +4915,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     width: 100%;
     aspect-ratio: 16 / 10;
     overflow: hidden;
+    background: #161616 !important;
+    border: 0 !important;
   }
   #bc-toteme-main .tt-video-wrap::after {
     content: "";
@@ -4922,6 +4935,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     object-position: center !important;
     display: block !important;
     border: 0 !important;
+    outline: 0 !important;
+    transform: scale(1.02) !important;
+    transform-origin: center center !important;
   }
 
   /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ТРЕМЯ ДИПЛОМАМИ 4:5 */
@@ -5057,7 +5073,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       order: 2;
     }
     #bc-toteme-main .tt-banner-media {
-      aspect-ratio: 4 / 5;
+      aspect-ratio: auto;
+      height: 100vh;
+      height: 100svh;
+      min-height: 560px;
+    }
+    #bc-toteme-main .tt-banner-footer {
+      bottom: clamp(32px, 5svh, 56px);
     }
     #bc-toteme-main .tt-video-wrap {
       aspect-ratio: 9 / 16;
