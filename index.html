@@ -5040,12 +5040,39 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border-top: 1px solid #EBEAE8 !important;
   }
 
-  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): ПЕРВЫЙ 197, ВТОРОЙ 248 + ВИДЕО 9:16 + 3 ДИПЛОМА 4:5 */
+  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): ПОЛНЫЙ ЭКРАН 100svh С НЕОБРЕЗАННЫМ ФОТО 4:5 (197 -> 248) */
   @media (max-width: 767px) {
-    html body.page-home header.bc-nav.bc-home-header {
+    html.bc-js body.page-home header.bc-nav.bc-home-header,
+    html body.page-home header.bc-nav.bc-home-header,
+    html body.page-home header.bc-nav.bc-home-header.is-scrolled {
       height: 64px !important;
       min-height: 64px !important;
       padding: 0 16px !important;
+      background: rgba(255, 255, 255, 0.96) !important;
+      background-color: rgba(255, 255, 255, 0.96) !important;
+      background-image: none !important;
+      color: #161616 !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header .bc-lang a {
+      color: rgba(22, 22, 22, 0.55) !important;
+      -webkit-text-fill-color: rgba(22, 22, 22, 0.55) !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header .bc-lang [aria-current] {
+      color: #161616 !important;
+      -webkit-text-fill-color: #161616 !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header.is-open {
+      background: transparent !important;
+      background-color: transparent !important;
+      color: #F6F5F3 !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang a {
+      color: rgba(246, 245, 243, 0.58) !important;
+      -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
+    }
+    html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang [aria-current] {
+      color: #F6F5F3 !important;
+      -webkit-text-fill-color: #F6F5F3 !important;
     }
     html body.page-home header.bc-nav.bc-home-header .bc-nav__brand {
       font-size: 14px !important;
@@ -5061,28 +5088,55 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     #bc-toteme-main .tt-banners-row {
       flex-direction: column;
       overflow: visible;
+      background: #FFFFFF;
     }
     #bc-toteme-main .tt-banner-card {
       flex: none;
       width: 100%;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #FFFFFF;
+      padding: 64px 0 28px;
     }
     #bc-toteme-main .tt-banner-card--197 {
       order: 1;
     }
     #bc-toteme-main .tt-banner-card--248 {
       order: 2;
+      padding-top: 28px;
     }
     #bc-toteme-main .tt-banner-media {
-      aspect-ratio: auto;
-      height: 100vh;
-      height: 100svh;
-      min-height: 560px;
+      width: min(100%, calc((100svh - 150px) * 4 / 5));
+      aspect-ratio: 4 / 5;
+      height: auto;
+      min-height: 0;
+      margin: 0 auto;
     }
-    #bc-toteme-main .tt-banner-footer {
-      bottom: clamp(32px, 5svh, 56px);
+    #bc-toteme-main .tt-banner-media::after {
+      display: none;
+    }
+    #bc-toteme-main .tt-banner-media img {
+      transform: none !important;
+    }
+    #bc-toteme-main .tt-banners-row .tt-banner-footer {
+      position: static;
+      padding: 16px 20px 0;
+      color: #161616 !important;
+    }
+    #bc-toteme-main .tt-banners-row .tt-title,
+    #bc-toteme-main .tt-banners-row .tt-link {
+      color: #161616 !important;
+      -webkit-text-fill-color: #161616 !important;
     }
     #bc-toteme-main .tt-video-wrap {
       aspect-ratio: 9 / 16;
+    }
+    #bc-toteme-main .tt-video-section .tt-banner-footer {
+      bottom: clamp(32px, 5svh, 56px);
     }
     #bc-toteme-main .tt-passpartout {
       min-height: 0;
