@@ -1,20 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <script id="bc-intro-head-guard">
-(function () {
-  try {
-    var seen = window.sessionStorage && window.sessionStorage.getItem('bycraft_intro_seen') === '1';
-    var navEntries = window.performance && window.performance.getEntriesByType ? window.performance.getEntriesByType('navigation') : [];
-    var isBack = navEntries.length > 0 && navEntries[0].type === 'back_forward';
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!seen && !isBack && !reduced) {
-      document.documentElement.classList.add('bc-intro-active');
-    }
-  } catch (e) {}
-})();
-</script>
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Арт-объекты из сувеля берёзы — Валентин Атрош · BYCRAFT</title>
   <meta name="description" content="Скульптурные арт-объекты из берёзового сувеля Валентина Атроша: каждая работа уникальна. Работы в наличии, выставки, мастерская под Минском.">
@@ -401,7 +388,7 @@ img { max-width: 100%; }
 
 <!-- BYCRAFT:HEAD:START -->
 <script>document.documentElement.classList.add('bc-js');</script>
-<link rel="preload" as="image" href="/images/home/grid-01.webp?v=3" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/images/works/work-188.webp?v=2" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/css/bc-hero.css?v=b71d116">
 <!-- BYCRAFT:HEAD:END -->
 <!-- BYCRAFT:HALLCSS:START -->
@@ -4489,90 +4476,99 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     text-transform: uppercase !important;
   }
 </style>
-  <style id="bc-toteme-home-style">
-  /* === ГЛАВНАЯ: МИНЕРАЛЬНЫЙ ИЗВЕСТНЯК #EFEDE8, 3 ВОЛНЫ (12 КОЛОНОК / 48px / 24px GAP), ШАПКА С ГАМБУРГЕРОМ #141312 === */
+  <style id="bc-toteme-clone-style">
+  /* === ГЛАВНАЯ В СТИЛЕ TOTEME.COM/EN-INT === */
   html,
   body.page-home,
-  html body.page-home main,
-  html body.page-home footer.site-footer {
-    background: #EFEDE8 !important;
-    background-color: #EFEDE8 !important;
+  html body.page-home main#bc-toteme-main {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    color: #161616 !important;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
-  /* 1. ШАПКА (height: 76px, без фона, без нижней линии, 48px от края) */
+  /* 1. ШАПКА: BYCRAFT строго по центру, справа только EN/RU и Меню = */
   html body.page-home header.bc-nav.bc-home-header {
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
     right: 0 !important;
     width: 100% !important;
-    max-width: 1440px !important;
-    height: 76px !important;
-    min-height: 76px !important;
-    margin: 0 auto !important;
-    padding-left: 48px !important;
-    padding-right: 48px !important;
-    display: flex !important;
+    max-width: 100% !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    margin: 0 !important;
+    padding: 0 clamp(16px, 2.2vw, 32px) !important;
+    display: grid !important;
+    grid-template-columns: 1fr auto 1fr !important;
     align-items: center !important;
-    justify-content: space-between !important;
     background: transparent !important;
     background-color: transparent !important;
+    background-image: linear-gradient(180deg, rgba(22, 22, 22, 0.36) 0%, rgba(22, 22, 22, 0) 100%) !important;
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
     border: none !important;
-    border-bottom: none !important;
+    border-bottom: 1px solid transparent !important;
     box-shadow: none !important;
+    color: #FFFFFF !important;
     z-index: 2000000 !important;
     box-sizing: border-box !important;
+    transition: transform 280ms ease, background-color 280ms ease, color 280ms ease, border-color 280ms ease !important;
   }
   html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled {
-    background: rgba(239, 237, 232, 0.9) !important;
-    background-color: rgba(239, 237, 232, 0.9) !important;
+    background: rgba(255, 255, 255, 0.96) !important;
+    background-color: rgba(255, 255, 255, 0.96) !important;
+    background-image: none !important;
     -webkit-backdrop-filter: blur(12px) !important;
     backdrop-filter: blur(12px) !important;
-    border-bottom: none !important;
-    max-width: 100% !important;
-    padding-left: max(48px, calc(50% - 672px)) !important;
-    padding-right: max(48px, calc(50% - 672px)) !important;
+    border-bottom-color: rgba(22, 22, 22, 0.08) !important;
+    color: #161616 !important;
   }
   html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
     transform: translateY(-100%) !important;
   }
   html body.page-home header.bc-nav.bc-home-header.is-open {
+    transform: none !important;
     background: transparent !important;
     background-color: transparent !important;
+    background-image: none !important;
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
-    transform: none !important;
-    max-width: 1440px !important;
-    padding-left: 48px !important;
-    padding-right: 48px !important;
+    border-bottom-color: transparent !important;
+    color: #F6F5F3 !important;
   }
 
+  html body.page-home header.bc-nav.bc-home-header .bc-home-header__left {
+    min-width: 0;
+  }
   html body.page-home header.bc-nav.bc-home-header .bc-nav__brand {
+    grid-column: 2 !important;
+    justify-self: center !important;
     position: relative !important;
     z-index: 2000005 !important;
-    font-family: 'Cormorant Garamond', Georgia, serif !important;
-    font-weight: 600 !important;
-    font-size: 26px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
     line-height: 1 !important;
-    letter-spacing: 0.14em !important;
-    color: #1A1918 !important;
-    -webkit-text-fill-color: #1A1918 !important;
-    transition: color 250ms ease !important;
-  }
-  html body.page-home header.bc-nav.bc-home-header.is-open .bc-nav__brand {
-    color: #EFEDE8 !important;
-    -webkit-text-fill-color: #EFEDE8 !important;
+    letter-spacing: 0.24em !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    color: currentColor !important;
+    -webkit-text-fill-color: currentColor !important;
+    padding: 8px 0 !important;
+    white-space: nowrap !important;
   }
 
-  /* Правая группа в шапке: EN/RU + 32px + кнопка Меню = */
   html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
+    grid-column: 3 !important;
+    justify-self: end !important;
     position: relative !important;
     z-index: 2000005 !important;
     display: inline-flex !important;
     align-items: center !important;
-    gap: 0 !important;
+    gap: clamp(16px, 2vw, 28px) !important;
     margin: 0 !important;
     padding: 0 !important;
   }
@@ -4585,7 +4581,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border: none !important;
     font-family: 'Manrope', sans-serif !important;
     font-size: 12px !important;
-    font-weight: 500 !important;
+    font-weight: 400 !important;
     letter-spacing: 0.06em !important;
     line-height: 1 !important;
   }
@@ -4596,56 +4592,61 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     padding: 6px 0 !important;
     box-shadow: none !important;
     border: none !important;
+    text-decoration: none !important;
   }
   html body.page-home header.bc-nav.bc-home-header .bc-lang a {
-    color: #8A847E !important;
-    -webkit-text-fill-color: #8A847E !important;
+    color: rgba(255, 255, 255, 0.72) !important;
+    -webkit-text-fill-color: rgba(255, 255, 255, 0.72) !important;
   }
   html body.page-home header.bc-nav.bc-home-header .bc-lang [aria-current] {
     font-weight: 600 !important;
-    color: #1A1918 !important;
-    -webkit-text-fill-color: #1A1918 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
   }
-  html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang [aria-current] {
-    color: #EFEDE8 !important;
-    -webkit-text-fill-color: #EFEDE8 !important;
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled .bc-lang a {
+    color: rgba(22, 22, 22, 0.55) !important;
+    -webkit-text-fill-color: rgba(22, 22, 22, 0.55) !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled .bc-lang [aria-current] {
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
   }
   html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang a {
-    color: rgba(239, 237, 232, 0.58) !important;
-    -webkit-text-fill-color: rgba(239, 237, 232, 0.58) !important;
+    color: rgba(246, 245, 243, 0.58) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
+  }
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-lang [aria-current] {
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
   }
 
-  /* Кнопка Меню = (слово Меню 12px + 2 линии 18x1px с интервалом 5px) */
   html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
+    position: static !important;
     display: inline-flex !important;
     align-items: center !important;
     justify-content: flex-end !important;
     gap: 10px !important;
     width: auto !important;
     height: 44px !important;
-    margin: 0 0 0 32px !important;
+    margin: 0 !important;
     padding: 0 !important;
     background: transparent !important;
     border: none !important;
     border-radius: 0 !important;
+    box-shadow: none !important;
     cursor: pointer !important;
     pointer-events: auto !important;
-    color: #1A1918 !important;
-    -webkit-text-fill-color: #1A1918 !important;
-    position: relative !important;
+    color: currentColor !important;
+    -webkit-text-fill-color: currentColor !important;
     z-index: 2000005 !important;
-  }
-  html body.page-home header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
-    color: #EFEDE8 !important;
-    -webkit-text-fill-color: #EFEDE8 !important;
   }
   html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__label {
     font-family: 'Manrope', sans-serif !important;
     font-size: 12px !important;
-    font-weight: 500 !important;
+    font-weight: 400 !important;
     letter-spacing: 0.04em !important;
     line-height: 1 !important;
-    color: inherit !important;
+    color: currentColor !important;
     pointer-events: none !important;
   }
   html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__lines {
@@ -4655,7 +4656,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     gap: 5px !important;
     width: 18px !important;
     height: 14px !important;
-    position: relative !important;
     pointer-events: none !important;
   }
   html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__lines i {
@@ -4666,7 +4666,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     background: currentColor !important;
     transition: transform 260ms ease !important;
     transform-origin: center !important;
-    pointer-events: none !important;
   }
   html body.page-home header.bc-nav.bc-home-header.is-open .bc-menu-trigger__lines i:nth-child(1) {
     transform: translateY(3px) rotate(45deg) !important;
@@ -4675,7 +4674,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     transform: translateY(-3px) rotate(-45deg) !important;
   }
 
-  /* 2. ПОЛНОЭКРАННОЕ МЕНЮ #141312 (ОБОЖЖЁННОЕ ДЕРЕВО) НА ВСЕХ ЭКРАНАХ */
+  /* Полноэкранное меню-шторка #141312 */
   html body.page-home header.bc-nav.bc-home-header #bc-menu,
   html.bc-js body.page-home header.bc-nav.bc-home-header #bc-menu {
     display: flex !important;
@@ -4684,10 +4683,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: flex-start !important;
     position: fixed !important;
     inset: 0 !important;
-    top: 0 !important;
-    right: 0 !important;
-    bottom: 0 !important;
-    left: 0 !important;
     width: 100vw !important;
     height: 100vh !important;
     height: 100dvh !important;
@@ -4695,8 +4690,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     overflow-y: auto !important;
     background: #141312 !important;
     background-color: #141312 !important;
-    color: #EFEDE8 !important;
-    padding: 96px max(48px, calc(50% - 672px)) 48px !important;
+    color: #F6F5F3 !important;
+    padding: 96px clamp(24px, 6vw, 80px) 48px !important;
     margin: 0 !important;
     box-shadow: none !important;
     opacity: 0 !important;
@@ -4730,21 +4725,16 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     padding: 0 !important;
     list-style: none !important;
   }
-  html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li {
-    margin: 0 !important;
-    padding: 0 !important;
-  }
   html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a {
     display: inline-block !important;
     padding: 4px 0 !important;
-    margin: 0 !important;
-    font-family: 'Cormorant Garamond', Georgia, serif !important;
-    font-weight: 500 !important;
-    font-size: clamp(30px, 3.6vw, 48px) !important;
-    line-height: 1.18 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(26px, 3vw, 42px) !important;
+    line-height: 1.22 !important;
     letter-spacing: -0.01em !important;
-    color: #EFEDE8 !important;
-    -webkit-text-fill-color: #EFEDE8 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
     text-decoration: none !important;
     transition: opacity 200ms ease !important;
   }
@@ -4753,124 +4743,209 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     display: none !important;
   }
   html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a:hover {
-    opacity: 0.65 !important;
+    opacity: 0.62 !important;
   }
   html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials {
     display: flex !important;
     flex-wrap: wrap !important;
     gap: 12px 28px !important;
     padding-top: 24px !important;
-    border-top: 1px solid rgba(239, 237, 232, 0.14) !important;
+    border-top: 1px solid rgba(246, 245, 243, 0.14) !important;
   }
   html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials a {
     font-family: 'Manrope', sans-serif !important;
     font-size: 13px !important;
-    font-weight: 500 !important;
+    font-weight: 400 !important;
     letter-spacing: 0.04em !important;
-    color: rgba(239, 237, 232, 0.72) !important;
-    -webkit-text-fill-color: rgba(239, 237, 232, 0.72) !important;
+    color: rgba(246, 245, 243, 0.72) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.72) !important;
     text-decoration: none !important;
-    transition: color 200ms ease !important;
-  }
-  html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials a:hover {
-    color: #EFEDE8 !important;
-    -webkit-text-fill-color: #EFEDE8 !important;
   }
 
-  /* 3. ПРЕЛОАДЕР-СТОПКА STUDIO LOUM (#EFEDE8) */
-  #bcLoumStage {
-    display: none;
-    position: fixed;
-    inset: 0;
-    width: 100vw;
-    height: 100vh;
-    height: 100dvh;
-    background: #EFEDE8;
-    z-index: 9999999;
-    overflow: hidden;
-    pointer-events: none;
+  /* 2. СЕКЦИЯ 1: ПАРНЫЙ БАННЕР TOTEME (188 СЛЕВА, 197 СПРАВА) */
+  #bc-toteme-main * {
+    box-sizing: border-box;
   }
-  html.bc-intro-active #bcLoumStage { display: block; pointer-events: auto; }
-  html.bc-intro-active body.page-home { overflow: hidden !important; }
-  html.bc-intro-active #bc-wave-home .w-card,
-  html.bc-intro-active body.page-home header.bc-nav,
-  html.bc-intro-active footer.site-footer { opacity: 0; }
-
-  #bcLoumStage .loum-card {
-    position: fixed;
-    left: 50%;
-    top: 50%;
-    width: min(420px, 78vw);
-    aspect-ratio: 4 / 5;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    overflow: hidden;
-    opacity: 0;
-    will-change: transform, width, height, opacity;
-  }
-  #bcLoumStage .loum-card img {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    max-height: none !important;
-    object-fit: cover !important;
-    object-position: center !important;
-  }
-
-  /* 4. ТРИ ВОЛНЫ РАЗВЕСКИ (12 КОЛОНОК, max-width 1440px, padding-inline 48px, gap 24px) */
-  #bc-wave-home {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 76px 0 0 0 !important;
-    background: #EFEDE8 !important;
-    color: #1A1918 !important;
-    font-family: 'Manrope', system-ui, -apple-system, sans-serif !important;
-    box-sizing: border-box !important;
-  }
-  #bc-wave-home * { box-sizing: border-box; }
-
-  #bc-wave-home .w-container {
+  #bc-toteme-main .tt-banners-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
     width: 100%;
-    max-width: 1440px;
-    margin: 0 auto;
-    padding: 36px 48px 112px;
-  }
-  #bc-wave-home .w-grid {
-    display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    column-gap: 24px;
-    row-gap: 0;
-    align-items: start;
-  }
-
-  #bc-wave-home .w-card {
     margin: 0;
     padding: 0;
+    gap: 0;
+  }
+  #bc-toteme-main .tt-banner-card {
+    position: relative;
+    flex: 1 1 50%;
     min-width: 0;
-  }
-  #bc-wave-home .w-card-link {
-    display: block;
-    color: inherit;
-    text-decoration: none;
-  }
-  #bc-wave-home .w-media {
-    position: relative !important;
-    width: 100% !important;
     overflow: hidden;
-    background: transparent;
+    display: block;
+    background: #EBEAE8;
   }
-  #bc-wave-home .w-media picture {
+  #bc-toteme-main .tt-banner-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+  }
+  #bc-toteme-main .tt-banner-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(22, 22, 22, 0.45) 0%, rgba(22, 22, 22, 0.12) 28%, rgba(22, 22, 22, 0) 52%);
+    pointer-events: none;
+    z-index: 1;
+  }
+  #bc-toteme-main .tt-banner-media picture,
+  #bc-toteme-main .tt-banner-media img {
     position: absolute !important;
     inset: 0 !important;
     display: block !important;
     width: 100% !important;
     height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
   }
-  #bc-wave-home .w-media img {
+  #bc-toteme-main .tt-banner-cover-link {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+  }
+  #bc-toteme-main .tt-banner-footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: clamp(28px, 4.5vw, 72px);
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 clamp(20px, 2.5vw, 32px);
+    color: #FFFFFF !important;
+    pointer-events: none;
+  }
+  #bc-toteme-main .tt-banner-footer--center {
+    align-items: center;
+    text-align: center;
+  }
+  #bc-toteme-main .tt-banner-footer--left {
+    align-items: flex-start;
+    text-align: left;
+  }
+  #bc-toteme-main .tt-title {
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 300 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+  }
+  #bc-toteme-main .tt-link {
+    position: relative;
+    display: inline-block;
+    pointer-events: auto;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.02em !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    text-decoration: none !important;
+    padding-bottom: 1px;
+  }
+  #bc-toteme-main .tt-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(1);
+    transform-origin: left center;
+    transition: transform 280ms ease;
+  }
+  #bc-toteme-main .tt-banner-card:hover .tt-link::after,
+  #bc-toteme-main .tt-video-section:hover .tt-link::after,
+  #bc-toteme-main .tt-passpartout:hover .tt-link::after {
+    transform: scaleX(0.65);
+  }
+
+  /* 3. СЕКЦИЯ 2: ПОЛНОЭКРАННОЕ ВИДЕО ИЗ МАСТЕРСКОЙ (16:10 / 9:16) */
+  #bc-toteme-main .tt-video-section {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #161616;
+  }
+  #bc-toteme-main .tt-video-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+  #bc-toteme-main .tt-video-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(22, 22, 22, 0.45) 0%, rgba(22, 22, 22, 0) 45%);
+    pointer-events: none;
+    z-index: 1;
+  }
+  #bc-toteme-main .tt-video-wrap video {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+    border: 0 !important;
+  }
+
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ФОТО 247 */
+  #bc-toteme-main .tt-passpartout {
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    min-height: 760px;
+    height: 100vh;
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: clamp(56px, 6vw, 88px) clamp(24px, 4vw, 48px) clamp(40px, 5vw, 72px);
+    position: relative;
+  }
+  #bc-toteme-main .tt-passpartout-inner {
+    flex: 1 1 0;
+    min-height: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: clamp(16px, 2.2vw, 32px);
+  }
+  #bc-toteme-main .tt-passpartout-card {
+    position: relative;
+    display: block;
+    width: min(calc((100svh - 240px) * 5 / 7), 100%);
+    aspect-ratio: 5 / 7;
+    height: auto;
+    overflow: hidden;
+    background: #222120;
+  }
+  #bc-toteme-main .tt-passpartout-card picture,
+  #bc-toteme-main .tt-passpartout-card img {
+    position: absolute !important;
+    inset: 0 !important;
     display: block !important;
     width: 100% !important;
     height: 100% !important;
@@ -4878,304 +4953,93 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     max-height: none !important;
     object-fit: cover !important;
     object-position: center !important;
-    transition: transform 600ms cubic-bezier(.2,.7,.2,1);
   }
-  @media (hover: hover) {
-    #bc-wave-home .w-card-link:hover .w-media img {
-      transform: scale(1.02);
-    }
+  #bc-toteme-main .tt-passpartout-footer {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
   }
-
-  /* Точные колонки, пропорции и воздушные смещения по таблице (десктоп >= 768px) */
-  /* Волна 1 */
-  #bc-wave-home .w-card--200 { grid-row: 1; grid-column: 1 / 6; margin-top: 0; }
-  #bc-wave-home .w-card--200 .w-media { aspect-ratio: 1 / 1; }
-
-  #bc-wave-home .w-card--197 { grid-row: 1; grid-column: 10 / 13; margin-top: 24px; }
-  #bc-wave-home .w-card--197 .w-media { aspect-ratio: 3 / 4; }
-
-  /* Волна 2 */
-  #bc-wave-home .w-card--188 { grid-row: 3; grid-column: 8 / 13; margin-top: 48px; }
-  #bc-wave-home .w-card--188 .w-media { aspect-ratio: 3 / 4; }
-
-  #bc-wave-home .w-card--247 { grid-row: 2; grid-column: 8 / 11; margin-top: 50px; }
-  #bc-wave-home .w-card--247 .w-media { aspect-ratio: 1 / 1; }
-
-  /* Волна 3 */
-  #bc-wave-home .w-card--248 { grid-row: 2; grid-column: 1 / 8; margin-top: 96px; }
-  #bc-wave-home .w-card--248 .w-media { aspect-ratio: 4 / 3; }
-
-  #bc-wave-home .w-card--253 { grid-row: 3; grid-column: 6 / 9; margin-top: 150px; }
-  #bc-wave-home .w-card--253 .w-media { aspect-ratio: 4 / 5; }
-
-  #bc-wave-home .w-card--192 { grid-row: 3; grid-column: 9 / 13; margin-top: 64px; }
-  #bc-wave-home .w-card--192 .w-media { aspect-ratio: 4 / 3; }
-
-  /* Подписи под фото: отступ 8px, слева, 11px, 0.02em, #1A1918 55% (100% при наведении) */
-  #bc-wave-home .w-caption {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-start !important;
-    gap: 5px !important;
-    padding: 8px 0 0 0 !important;
+  #bc-toteme-main .tt-passpartout-title {
     margin: 0 !important;
     font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 500 !important;
-    line-height: 1.3 !important;
-    letter-spacing: 0.02em !important;
-    color: rgba(26, 25, 24, 0.55) !important;
-    -webkit-text-fill-color: rgba(26, 25, 24, 0.55) !important;
-    transition: color 220ms ease, -webkit-text-fill-color 220ms ease !important;
+    font-size: 18px !important;
+    font-weight: 300 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
   }
-  #bc-wave-home .w-card-link:hover .w-caption {
-    color: rgba(26, 25, 24, 1) !important;
-    -webkit-text-fill-color: rgba(26, 25, 24, 1) !important;
-  }
-  #bc-wave-home .w-avail-dot {
-    display: inline-block !important;
-    width: 4px !important;
-    height: 4px !important;
-    border-radius: 50% !important;
-    background: #A64B2A !important;
-    flex-shrink: 0 !important;
+  #bc-toteme-main .tt-passpartout-footer .tt-link {
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
   }
 
-  /* Футер на главной выровнен по контейнеру 1440px / 48px на фоне #EFEDE8 */
-  html body.page-home footer.site-footer > .container {
-    max-width: 1440px !important;
-    padding-left: 48px !important;
-    padding-right: 48px !important;
+  /* 5. ЧИСТЫЙ БЕЛЫЙ ФУТЕР ПОД ТЁМНЫМ ПАСПАРТУ */
+  html body.page-home footer.site-footer {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    border-top: 1px solid #EBEAE8 !important;
   }
 
-  /* === МОБИЛЬНАЯ ВЕРСИЯ (< 768px): L 100%, M 82% влево/вправо, S 68% влево/вправо, шаг 56px === */
+  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): КАРУСЕЛЬ 85% 9:16 + ВИДЕО 9:16 + ПАСПАРТУ 2:3 */
   @media (max-width: 767px) {
-    html body.page-home header.bc-nav.bc-home-header,
-    html body.page-home header.bc-nav.bc-home-header.is-open,
-    html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled {
-      padding-left: 20px !important;
-      padding-right: 20px !important;
+    html body.page-home header.bc-nav.bc-home-header {
+      height: 64px !important;
+      min-height: 64px !important;
+      padding: 0 16px !important;
     }
     html body.page-home header.bc-nav.bc-home-header .bc-nav__brand {
-      font-size: 22px !important;
-    }
-    html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
-      margin-left: 20px !important;
-    }
-    html body.page-home header.bc-nav.bc-home-header #bc-menu,
-    html.bc-js body.page-home header.bc-nav.bc-home-header #bc-menu {
-      padding: 88px 20px 36px !important;
-    }
-    html body.page-home header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a {
-      font-size: 28px !important;
-    }
-
-    #bc-wave-home .w-container {
-      padding: 20px 20px 64px !important;
-    }
-    #bc-wave-home .w-grid {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 0 !important;
-    }
-    #bc-wave-home .w-card {
-      grid-row: auto !important;
-      grid-column: auto !important;
-      margin-top: 56px !important;
-    }
-    #bc-wave-home .w-card--200 {
-      margin-top: 0 !important;
-    }
-    /* L: 100% */
-    #bc-wave-home .w-card--200,
-    #bc-wave-home .w-card--248 {
-      width: 100% !important;
-    }
-    /* M: 188 на всю ширину как 207 */
-    #bc-wave-home .w-card--188 {
-      width: 100% !important;
-      margin-right: 0 !important;
-      margin-left: 0 !important;
-    }
-    #bc-wave-home .w-card--192 {
-      width: 82% !important;
-      margin-left: auto !important;
-      margin-right: 0 !important;
-    }
-    /* S: 68% с поочерёдным смещением */
-    #bc-wave-home .w-card--247 {
-      width: 68% !important;
-      margin-left: auto !important;
-      margin-right: 0 !important;
-    }
-    #bc-wave-home .w-card--197,
-    #bc-wave-home .w-card--253 {
-      width: 68% !important;
-      margin-right: auto !important;
-      margin-left: 0 !important;
-    }
-
-    html body.page-home footer.site-footer > .container {
-      padding-left: 20px !important;
-      padding-right: 20px !important;
-    }
-  }
-</style>
-  <style id="bc-home-unfixed-header-patch">
-  /* Фон главной и шапка #FAFAFA (не фиксируется); кнопка Меню = при скроллинге на прозрачном фоне */
-  html,
-  body.page-home,
-  html body.page-home main,
-  html body.page-home #bc-wave-home,
-  html body.page-home #bcLoumStage,
-  html body.page-home footer.site-footer {
-    background: #FAFAFA !important;
-    background-color: #FAFAFA !important;
-  }
-
-  html body.page-home header.bc-nav.bc-home-header,
-  html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
-  html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden,
-  html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open),
-  html body.page-home header.bc-nav.bc-home-header.is-scrolled {
-    position: relative !important;
-    top: auto !important;
-    left: auto !important;
-    right: auto !important;
-    transform: none !important;
-    width: 100% !important;
-    max-width: 1440px !important;
-    height: 76px !important;
-    min-height: 76px !important;
-    margin: 0 auto !important;
-    padding-left: 48px !important;
-    padding-right: 48px !important;
-    background: #FAFAFA !important;
-    background-color: #FAFAFA !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
-    border: none !important;
-    border-bottom: none !important;
-    box-shadow: none !important;
-    transition: none !important;
-  }
-
-  html body.page-home header.bc-nav.bc-home-header.is-open {
-    position: relative !important;
-    transform: none !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
-    border: none !important;
-    box-shadow: none !important;
-  }
-
-  html body.page-home main#bc-wave-home {
-    padding-top: 0 !important;
-  }
-  html body.page-home main#bc-wave-home .w-container {
-    padding-top: 24px !important;
-  }
-
-  html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
-    padding-right: 96px !important;
-  }
-
-  /* Зафиксирована при скроллинге только кнопка Меню = на прозрачном фоне */
-  html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
-    position: fixed !important;
-    top: 16px !important;
-    right: max(48px, calc(50% - 672px)) !important;
-    margin: 0 !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
-    box-shadow: none !important;
-    z-index: 2000005 !important;
-  }
-
-  html body.page-home header.bc-nav.bc-home-header.is-open .bc-nav__brand {
-    position: relative !important;
-    z-index: 2000005 !important;
-  }
-
-  @media (max-width: 767px) {
-    html body.page-home header.bc-nav.bc-home-header,
-    html body.page-home header.bc-nav.bc-home-header.bc-nav--scrolled,
-    html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden,
-    html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open),
-    html body.page-home header.bc-nav.bc-home-header.is-scrolled {
-      padding-left: 20px !important;
-      padding-right: 20px !important;
-    }
-    html body.page-home main#bc-wave-home .w-container {
-      padding-top: 16px !important;
+      font-size: 14px !important;
+      letter-spacing: 0.2em !important;
     }
     html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
-      padding-right: 84px !important;
+      gap: 12px !important;
     }
-    html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
-      top: 16px !important;
-      right: 20px !important;
+    html body.page-home header.bc-nav.bc-home-header .bc-menu-trigger__label {
+      display: none !important;
+    }
+
+    #bc-toteme-main .tt-banners-row {
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+    }
+    #bc-toteme-main .tt-banners-row::-webkit-scrollbar {
+      display: none;
+    }
+    #bc-toteme-main .tt-banner-card {
+      flex: 0 0 85%;
+      scroll-snap-align: start;
+    }
+    #bc-toteme-main .tt-banner-media {
+      aspect-ratio: 9 / 16;
+    }
+    #bc-toteme-main .tt-video-wrap {
+      aspect-ratio: 9 / 16;
+    }
+    #bc-toteme-main .tt-passpartout {
+      min-height: 620px;
+      height: 100svh;
+      padding: 56px 32px 48px;
+    }
+    #bc-toteme-main .tt-passpartout-card {
+      width: min(calc((100svh - 210px) * 2 / 3), calc(100vw - 72px));
+      aspect-ratio: 2 / 3;
     }
   }
-</style>
-  <style id="bc-home-4rows-patch">
-
-  /* === ОБНОВЛЁННАЯ РАСКЛАДКА 4 РЯДА (12 КОЛОНОК, 48px, 24px GAP) === */
-  /* 1 ряд: work-200 (1-5, 1:1) + work-197 больше (7-12, 6 колонок, 3:4) */
-  #bc-wave-home .w-card--200 { grid-row: 1 !important; grid-column: 1 / 6 !important; margin-top: 0 !important; }
-  #bc-wave-home .w-card--200 .w-media { aspect-ratio: 1 / 1 !important; }
-
-  #bc-wave-home .w-card--197 { grid-row: 1 !important; grid-column: 7 / 13 !important; margin-top: 16px !important; }
-  #bc-wave-home .w-card--197 .w-media { aspect-ratio: 3 / 4 !important; }
-
-  /* 2 ряд: work-248 (под work-200, шире — 1-7, 4:3) + work-247 по вертикальному центру 248 (9-12, 1:1) */
-  #bc-wave-home .w-card--248 { grid-row: 2 !important; grid-column: 1 / 8 !important; margin-top: 96px !important; }
-  #bc-wave-home .w-card--248 .w-media { aspect-ratio: 4 / 3 !important; }
-
-  #bc-wave-home .w-card--247 { grid-row: 2 !important; grid-column: 9 / 13 !important; margin-top: 170px !important; }
-  #bc-wave-home .w-card--247 .w-media { aspect-ratio: 1 / 1 !important; }
-
-  /* 3 ряд: work-207 (1-5, 5 колонок, 3:4) + work-188 такой же (8-12, 5 колонок, 3:4) */
-  #bc-wave-home .w-card--207 { grid-row: 3 !important; grid-column: 1 / 6 !important; margin-top: 96px !important; }
-  #bc-wave-home .w-card--207 .w-media { aspect-ratio: 3 / 4 !important; }
-
-  #bc-wave-home .w-card--188 { grid-row: 3 !important; grid-column: 8 / 13 !important; margin-top: 48px !important; }
-  #bc-wave-home .w-card--188 .w-media { aspect-ratio: 3 / 4 !important; }
-
-  /* 4 ряд: work-192 и work-253 одинаково пополам (по 6 колонок: 1-6 и 7-12) */
-  #bc-wave-home .w-card--192 { grid-row: 4 !important; grid-column: 1 / 7 !important; margin-top: 96px !important; }
-  #bc-wave-home .w-card--192 .w-media { aspect-ratio: 4 / 3 !important; }
-
-  #bc-wave-home .w-card--253 { grid-row: 4 !important; grid-column: 7 / 13 !important; margin-top: 96px !important; }
-  #bc-wave-home .w-card--253 .w-media { aspect-ratio: 1 / 1 !important; }
-
-  @media (max-width: 767px) {
-    #bc-wave-home .w-card {
-      grid-row: auto !important;
-      grid-column: auto !important;
-      margin-top: 56px !important;
-    }
-    #bc-wave-home .w-card--200 { margin-top: 0 !important; }
-    #bc-wave-home .w-card--200,
-    #bc-wave-home .w-card--248,
-    #bc-wave-home .w-card--197,
-    #bc-wave-home .w-card--207,
-    #bc-wave-home .w-card--188 { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
-    #bc-wave-home .w-card--247 { width: 68% !important; margin-right: auto !important; margin-left: 0 !important; }
-    /* 192 и 253 на мобильном тоже одинаково */
-    #bc-wave-home .w-card--192,
-    #bc-wave-home .w-card--253 { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
-  }
-
 </style>
 </head>
 <body class="page-home page-cube">
 <!-- BYCRAFT:BODY:START -->
 <header class="bc-nav bc-home-header">
+  <div class="bc-home-header__left" aria-hidden="true"></div>
+
   <a class="bc-nav__brand" href="/" aria-label="BYCRAFT: на главную">BYCRAFT</a>
 
   <div class="bc-home-header__right">
@@ -5207,117 +5071,67 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   </nav>
 </header>
 
-  <div id="bcLoumStage" aria-hidden="true">
-    <div class="loum-card" data-target-slot="0"><img src="/images/works/work-200.webp?v=3" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="1"><img src="/images/works/work-197.webp?v=4" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="2"><img src="/images/works/work-248.webp?v=2" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="3"><img src="/images/works/work-247.webp?v=3" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="4"><img src="/images/works/work-207.webp?v=2" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="5"><img src="/images/works/work-188.webp?v=2" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="6"><img src="/images/works/work-192.webp?v=2" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-    <div class="loum-card" data-target-slot="7"><img src="/images/works/work-253.webp?v=2" alt="" loading="eager" decoding="sync" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=this.src.replace('.webp','.jpg');}"></div>
-  </div>
+  <main id="bc-toteme-main">
+    <!-- 1. Парный баннер: слева № 188 (место женщины), справа № 197 (место туфли) -->
+    <section class="tt-banners-row" aria-label="Избранные работы">
+      <article class="tt-banner-card">
+        <div class="tt-banner-media">
+          <picture>
+            <source srcset="/images/works/work-188.webp?v=2" type="image/webp">
+            <img src="/images/works/work-188.jpg?v=2" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="sync">
+          </picture>
+        </div>
+        <a class="tt-banner-cover-link" href="/works/work-188/" aria-label="Pre Spring 27 New In"></a>
+        <div class="tt-banner-footer tt-banner-footer--center">
+          <h4 class="tt-title">Pre Spring 27</h4>
+          <a class="tt-link" href="/works/work-188/">New In</a>
+        </div>
+      </article>
 
-  <main id="bc-wave-home">
-    <div class="w-container">
-      <div class="w-grid" id="wWaveGrid">
-        <article class="w-card w-card--200" data-slot="0">
-          <a href="/works/work-200/" class="w-card-link">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-200.webp?v=3" type="image/webp">
-                <img src="/images/works/work-200.jpg?v=3" alt="Скульптура из сувеля берёзы № 200" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption w-caption--avail"><span>№ 200</span><span class="w-avail-sep" aria-hidden="true">·</span><span class="w-avail-dot" aria-hidden="true"></span><span>В наличии</span></div>
-          </a>
-        </article>
+      <article class="tt-banner-card">
+        <div class="tt-banner-media">
+          <picture>
+            <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
+            <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="sync">
+          </picture>
+        </div>
+        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="Bar Pumps Shoes"></a>
+        <div class="tt-banner-footer tt-banner-footer--left">
+          <h4 class="tt-title">Bar Pumps</h4>
+          <a class="tt-link" href="/works/work-197/">Shoes</a>
+        </div>
+      </article>
+    </section>
 
-        <article class="w-card w-card--197" data-slot="1">
-          <a href="/works/work-197/" class="w-card-link">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
-                <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 197</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--248" data-slot="2">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
-                <img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="eager" decoding="sync">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 248</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--247" data-slot="3">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 247 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-247.webp?v=3" type="image/webp">
-                <img src="/images/works/work-247.jpg?v=3" alt="Скульптура из сувеля берёзы № 247" loading="eager" decoding="sync">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 247</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--207" data-slot="4">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-207.webp?v=2" type="image/webp">
-                <img src="/images/works/work-207.jpg?v=2" alt="Скульптура из сувеля берёзы № 207" loading="eager" decoding="sync">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 207</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--188" data-slot="5">
-          <a href="/works/work-188/" class="w-card-link">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-188.webp?v=2" type="image/webp">
-                <img src="/images/works/work-188.jpg?v=2" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="sync">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 188</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--192" data-slot="6">
-          <a href="/works/work-192/" class="w-card-link">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-192.webp?v=2" type="image/webp">
-                <img src="/images/works/work-192.jpg?v=2" alt="Скульптура из сувеля берёзы № 192" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 192</span></div>
-          </a>
-        </article>
-
-        <article class="w-card w-card--253" data-slot="7">
-          <a href="/contacts/" class="w-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии">
-            <div class="w-media">
-              <picture>
-                <source srcset="/images/works/work-253.webp" type="image/webp">
-                <img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="eager" decoding="async">
-              </picture>
-            </div>
-            <div class="w-caption"><span>№ 253</span></div>
-          </a>
-        </article>
+    <!-- 2. Полноэкранное видео из мастерской -->
+    <section class="tt-video-section" aria-label="Мастерская BYCRAFT">
+      <div class="tt-video-wrap">
+        <video autoplay loop muted playsinline preload="metadata" poster="/images/workshop/video-poster.webp">
+          <source src="/images/workshop/process-video.mp4" type="video/mp4">
+        </video>
       </div>
-    </div>
+      <a class="tt-banner-cover-link" href="/workshop/" aria-label="Festive Objects Gifts"></a>
+      <div class="tt-banner-footer tt-banner-footer--center">
+        <h4 class="tt-title">Festive Objects</h4>
+        <a class="tt-link" href="/workshop/">Gifts</a>
+      </div>
+    </section>
+
+    <!-- 3. Тёмный блок паспарту с фото № 247 -->
+    <section class="tt-passpartout" aria-label="Коллекция работ">
+      <div class="tt-passpartout-inner">
+        <a class="tt-passpartout-card" href="/works/" aria-label="Men’s Collection Fall Winter 26">
+          <picture>
+            <source srcset="/images/works/work-247.webp?v=3" type="image/webp">
+            <img src="/images/works/work-247.jpg?v=3" alt="Скульптура из сувеля берёзы № 247" loading="lazy" decoding="async">
+          </picture>
+        </a>
+      </div>
+      <div class="tt-passpartout-footer">
+        <h3 class="tt-passpartout-title">Men’s Collection</h3>
+        <a class="tt-link" href="/works/">Fall Winter 26</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -5941,12 +5755,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   });
 
-  window.addEventListener('resize', function () {
-    if (window.innerWidth >= 900 && nav.classList.contains('is-open')) {
-      setMenuOpen(false);
-    }
-  });
-
   function updateScroll() {
     ticking = false;
     var y = window.scrollY || window.pageYOffset || 0;
@@ -5976,214 +5784,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }, { passive: true });
 
   updateScroll();
-})();
-</script>
-
-  <script id="bc-toteme-home-script-gsap" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script id="bc-toteme-home-script">
-(function () {
-  var htmlEl = document.documentElement;
-  var stage = document.getElementById('bcLoumStage');
-  var grid = document.getElementById('wWaveGrid');
-  var finished = false;
-  var started = false;
-
-  function finishIntroImmediately() {
-    if (finished) return;
-    finished = true;
-    htmlEl.classList.remove('bc-intro-active');
-    if (stage && stage.parentNode) {
-      stage.parentNode.removeChild(stage);
-    }
-    try {
-      if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
-    } catch (e) {}
-  }
-
-  window.addEventListener('pageshow', function (e) {
-    if (e.persisted) finishIntroImmediately();
-  });
-
-  function runLoumIntro() {
-    if (started || finished) return;
-    if (!htmlEl.classList.contains('bc-intro-active') || !stage || !grid) {
-      finishIntroImmediately();
-      return;
-    }
-    if (!window.gsap) {
-      finishIntroImmediately();
-      return;
-    }
-    started = true;
-
-    try {
-      if (window.sessionStorage) window.sessionStorage.setItem('bycraft_intro_seen', '1');
-    } catch (e) {}
-
-    var loumCards = Array.prototype.slice.call(stage.querySelectorAll('.loum-card'));
-    if (!loumCards.length) {
-      finishIntroImmediately();
-      return;
-    }
-
-    var imgs = Array.prototype.slice.call(stage.querySelectorAll('.loum-card img'));
-    var timelineStarted = false;
-    function startTimelineOnce() {
-      if (timelineStarted || finished) return;
-      timelineStarted = true;
-      launchLoumTimeline();
-    }
-
-    var pending = imgs.length;
-    function oneImgReady() {
-      pending--;
-      if (pending <= 0) startTimelineOnce();
-    }
-
-    if (!pending) {
-      startTimelineOnce();
-    } else {
-      setTimeout(startTimelineOnce, 1200);
-      imgs.forEach(function (im) {
-        function decodeAndDone() {
-          if (typeof im.decode === 'function') {
-            im.decode().then(oneImgReady, oneImgReady);
-          } else {
-            oneImgReady();
-          }
-        }
-        if (im.complete && im.naturalWidth > 0) {
-          decodeAndDone();
-        } else if (im.complete) {
-          oneImgReady();
-        } else {
-          im.addEventListener('load', decodeAndDone, { once: true });
-          im.addEventListener('error', oneImgReady, { once: true });
-        }
-      });
-    }
-
-    function launchLoumTimeline() {
-    var vw = window.innerWidth;
-    var vh = window.innerHeight;
-    var angles = [0.5, -3.2, 2.8, -2.1, 3.6, -1.6, 2.2, -3.5];
-    var origins = [
-      { x: 0,          y: -vh * 0.28 },
-      { x: -vw * 0.28, y: -vh * 0.20 },
-      { x:  vw * 0.28, y: -vh * 0.16 },
-      { x: -vw * 0.26, y:  vh * 0.22 },
-      { x:  vw * 0.26, y:  vh * 0.20 },
-      { x: -vw * 0.24, y:  0 },
-      { x:  vw * 0.24, y:  0 },
-      { x:  0,         y:  vh * 0.28 }
-    ];
-
-    var n = loumCards.length;
-    var tl = window.gsap.timeline({ onComplete: finishIntroImmediately });
-
-    // Фаза 1: Сбор не-белых фото в стопку, № 200 (slot 0, индекс 0) ложится сверху последней
-    for (var step = 0; step < n; step++) {
-      var cardIdx = (n - 1) - step;
-      var card = loumCards[cardIdx];
-      var org = origins[cardIdx % origins.length];
-      var rot = angles[cardIdx % angles.length];
-      card.style.zIndex = String(step + 1);
-
-      tl.fromTo(
-        card,
-        {
-          xPercent: -50,
-          yPercent: -50,
-          x: org.x,
-          y: org.y,
-          rotation: rot * 2.2,
-          scale: 0.86,
-          opacity: 0
-        },
-        {
-          xPercent: -50,
-          yPercent: -50,
-          x: (step % 2 === 0 ? -1 : 1) * (step * 1.4),
-          y: step * -1.4,
-          rotation: rot,
-          scale: 1 - (n - 1 - step) * 0.008,
-          opacity: 1,
-          duration: 0.82,
-          ease: 'power3.out'
-        },
-        step * 0.18
-      );
-    }
-
-    tl.to({}, { duration: 0.38 });
-
-    // Фаза 2: Сначала нижние разлетаются в разные стороны, потом верхние хаотично точно в свои пропорции и позиции 3 волн
-    tl.add(function () {
-      var curVw = window.innerWidth;
-      var curVh = window.innerHeight;
-
-      // Разлёт от нижних к верхним с учётом их индексов в стопке
-      var order = [];
-      for (var i = n - 1; i >= 0; i--) order.push(i);
-      // Перемешиваем нижние (n-1..ceil(n/2)) в разные стороны, затем верхние хаотично
-      var mid = Math.ceil(n / 2);
-      var lower = order.slice(0, n - mid);
-      var upper = order.slice(n - mid);
-      if (upper.length >= 2) {
-        // Убедимся что idx=0 (#200) уходит финальной хаотично
-        upper = upper.filter(function (v) { return v !== 0; });
-        if (upper.length >= 2) {
-          var tmp = upper[0]; upper[0] = upper[1]; upper[1] = tmp;
-        }
-        upper.push(0);
-      }
-      var planOrder = lower.concat(upper);
-
-      planOrder.forEach(function (cardIdx, posIdx) {
-        var card = loumCards[cardIdx];
-        var slot = card.getAttribute('data-target-slot');
-        var targetCard = grid.querySelector('.w-card[data-slot="' + slot + '"] .w-media');
-        if (!targetCard) return;
-
-        var r = targetCard.getBoundingClientRect();
-        var dx = (r.left + r.width / 2) - (curVw / 2);
-        var dy = (r.top + r.height / 2) - (curVh / 2);
-        var delay = posIdx < lower.length ? posIdx * 0.06 : 0.34 + (posIdx - lower.length) * 0.10;
-
-        window.gsap.to(card, {
-          xPercent: -50,
-          yPercent: -50,
-          x: dx,
-          y: dy,
-          width: r.width,
-          height: r.height,
-          rotation: 0,
-          duration: 0.84,
-          delay: delay,
-          ease: 'expo.inOut'
-        });
-      });
-    });
-
-    tl.to({}, { duration: 1.55 });
-    tl.add(function () {
-      htmlEl.classList.remove('bc-intro-active');
-    });
-    tl.to(stage, {
-      opacity: 0,
-      duration: 0.28,
-      ease: 'power1.out'
-    });
-    }
-  }
-
-  setTimeout(finishIntroImmediately, 9500);
-
-  if (document.readyState === 'complete') {
-    runLoumIntro();
-  } else {
-    window.addEventListener('load', runLoumIntro);
-  }
 })();
 </script>
 </body>
