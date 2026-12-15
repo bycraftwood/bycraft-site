@@ -388,7 +388,7 @@ img { max-width: 100%; }
 
 <!-- BYCRAFT:HEAD:START -->
 <script>document.documentElement.classList.add('bc-js');</script>
-<link rel="preload" as="image" href="/images/works/work-188.webp?v=2" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/images/works/work-197.webp?v=4" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/css/bc-hero.css?v=b71d116">
 <!-- BYCRAFT:HEAD:END -->
 <!-- BYCRAFT:HALLCSS:START -->
@@ -4924,7 +4924,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border: 0 !important;
   }
 
-  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ТРЕМЯ ДИПЛОМАМИ */
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ТРЕМЯ ДИПЛОМАМИ 4:5 */
   #bc-toteme-main .tt-passpartout {
     background: #161616 !important;
     color: #F6F5F3 !important;
@@ -4942,8 +4942,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: clamp(24px, 3vw, 48px);
     width: 100%;
-    max-width: 1240px;
-    align-items: stretch;
+    max-width: 1200px;
+    align-items: start;
   }
   #bc-toteme-main .tt-diploma-card {
     display: flex;
@@ -4953,30 +4953,43 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     min-width: 0;
   }
   #bc-toteme-main .tt-diploma-media {
-    flex: 1 1 auto;
+    position: relative;
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    margin-bottom: 18px;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
   }
   #bc-toteme-main .tt-diploma-media picture {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
   }
   #bc-toteme-main .tt-diploma-media img {
     display: block !important;
-    max-width: 100% !important;
-    max-height: 54svh !important;
-    width: auto !important;
-    height: auto !important;
-    object-fit: contain !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    transform: scale(1.03);
     transition: transform 350ms ease;
   }
   #bc-toteme-main .tt-diploma-card:hover .tt-diploma-media img {
-    transform: scale(1.015);
+    transform: scale(1.05);
   }
   #bc-toteme-main .tt-diploma-footer {
     flex: 0 0 auto;
@@ -5011,7 +5024,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border-top: 1px solid #EBEAE8 !important;
   }
 
-  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): 1-Й БЛОК ОДНА ПОД ОДНОЙ + ВИДЕО 9:16 + 3 ДИПЛОМА СТОЛБИКОМ */
+  /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): ПЕРВЫЙ 197, ВТОРОЙ 248 + ВИДЕО 9:16 + 3 ДИПЛОМА 4:5 */
   @media (max-width: 767px) {
     html body.page-home header.bc-nav.bc-home-header {
       height: 64px !important;
@@ -5037,6 +5050,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       flex: none;
       width: 100%;
     }
+    #bc-toteme-main .tt-banner-card--197 {
+      order: 1;
+    }
+    #bc-toteme-main .tt-banner-card--248 {
+      order: 2;
+    }
     #bc-toteme-main .tt-banner-media {
       aspect-ratio: 4 / 5;
     }
@@ -5050,14 +5069,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     #bc-toteme-main .tt-diplomas-grid {
       grid-template-columns: 1fr;
-      gap: 48px;
+      gap: 44px;
       max-width: 420px;
     }
     #bc-toteme-main .tt-diploma-media {
       margin-bottom: 14px;
-    }
-    #bc-toteme-main .tt-diploma-media img {
-      max-height: 64svh !important;
     }
   }
 </style>
@@ -5099,23 +5115,23 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 </header>
 
   <main id="bc-toteme-main">
-    <!-- 1. Парный баннер: слева № 188 (место женщины), справа № 197 (место туфли) -->
+    <!-- 1. Парный баннер: на десктопе слева № 248, справа № 197; на мобильном первым № 197, потом № 248 -->
     <section class="tt-banners-row" aria-label="Избранные работы">
-      <article class="tt-banner-card">
+      <article class="tt-banner-card tt-banner-card--248">
         <div class="tt-banner-media">
           <picture>
-            <source srcset="/images/works/work-188.webp?v=2" type="image/webp">
-            <img src="/images/works/work-188.jpg?v=2" alt="Скульптура из сувеля берёзы № 188" loading="eager" decoding="sync">
+            <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
+            <img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="eager" decoding="sync">
           </picture>
         </div>
-        <a class="tt-banner-cover-link" href="/works/work-188/" aria-label="Pre Spring 27 New In"></a>
+        <a class="tt-banner-cover-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2" aria-label="Pre Spring 27 New In"></a>
         <div class="tt-banner-footer tt-banner-footer--center">
           <h4 class="tt-title">Pre Spring 27</h4>
-          <a class="tt-link" href="/works/work-188/">New In</a>
+          <a class="tt-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2">New In</a>
         </div>
       </article>
 
-      <article class="tt-banner-card">
+      <article class="tt-banner-card tt-banner-card--197">
         <div class="tt-banner-media">
           <picture>
             <source srcset="/images/works/work-197.webp?v=4" type="image/webp">
