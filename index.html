@@ -4955,7 +4955,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     transform-origin: center center !important;
   }
 
-  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — ВЫСТАВКИ ТЕКСТОМ (НАЗВАНИЕ, ГОРОД, ГОД) */
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — 5 ВЫСТАВОК СЛЕВА И БЛОК ВАЛЕНТИНА СПРАВА */
   #bc-toteme-main .tt-passpartout {
     background: #161616 !important;
     color: #F6F5F3 !important;
@@ -4965,13 +4965,21 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: clamp(72px, 8vw, 128px) clamp(20px, 4vw, 56px);
+    padding: clamp(72px, 8vw, 128px) clamp(20px, 4vw, 64px);
     position: relative;
+  }
+  #bc-toteme-main .tt-s3-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 420px);
+    gap: clamp(40px, 5vw, 88px);
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    align-items: end;
   }
   #bc-toteme-main .tt-expos-wrap {
     width: 100%;
-    max-width: 960px;
-    margin: 0 auto;
+    min-width: 0;
   }
   #bc-toteme-main .tt-expos-list {
     list-style: none;
@@ -4983,54 +4991,123 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     border-bottom: 1px solid rgba(246, 245, 243, 0.16);
   }
   #bc-toteme-main .tt-expos-row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(110px, auto) 56px;
-    align-items: baseline;
-    gap: 12px 28px;
-    padding: clamp(18px, 2.2vw, 24px) 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: clamp(18px, 2vw, 24px) 0;
     text-decoration: none !important;
     color: #F6F5F3 !important;
     transition: opacity 220ms ease;
   }
   #bc-toteme-main .tt-expos-row:hover {
-    opacity: 0.65;
+    opacity: 0.68;
   }
   #bc-toteme-main .tt-expos-name {
     font-family: 'Manrope', sans-serif !important;
-    font-size: 17px !important;
-    font-weight: 300 !important;
-    line-height: 1.4 !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
   }
-  #bc-toteme-main .tt-expos-city {
+  #bc-toteme-main .tt-expos-sub {
     font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
+    font-size: 14px !important;
     font-weight: 300 !important;
-    line-height: 1.4 !important;
-    color: rgba(246, 245, 243, 0.68) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.68) !important;
-    text-align: right;
-    white-space: nowrap;
+    line-height: 1.45 !important;
+    color: rgba(246, 245, 243, 0.82) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.82) !important;
   }
-  #bc-toteme-main .tt-expos-year {
+  #bc-toteme-main .tt-expos-meta {
     font-family: 'Manrope', sans-serif !important;
     font-size: 13px !important;
     font-weight: 300 !important;
     line-height: 1.4 !important;
-    color: rgba(246, 245, 243, 0.68) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.68) !important;
-    text-align: right;
-    white-space: nowrap;
+    color: rgba(246, 245, 243, 0.58) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
   }
   #bc-toteme-main .tt-expos-footer {
     display: flex;
-    justify-content: center;
-    margin-top: clamp(28px, 3.5vw, 44px);
+    justify-content: flex-start;
+    margin-top: clamp(24px, 3vw, 36px);
   }
   #bc-toteme-main .tt-expos-footer .tt-link {
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
+  }
+
+  /* Карточка автора справа (в стиле скриншота, ведёт на /curators/) */
+  #bc-toteme-main .tt-curator-card {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+    text-decoration: none !important;
+    color: #F6F5F3 !important;
+    padding-bottom: 4px;
+  }
+  #bc-toteme-main .tt-curator-photo {
+    position: relative;
+    width: 88px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #242322;
+  }
+  #bc-toteme-main .tt-curator-photo picture,
+  #bc-toteme-main .tt-curator-photo img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    filter: grayscale(100%);
+    transition: transform 350ms ease;
+  }
+  #bc-toteme-main .tt-curator-card:hover .tt-curator-photo img {
+    transform: scale(1.03);
+  }
+  #bc-toteme-main .tt-curator-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+  }
+  #bc-toteme-main .tt-curator-name {
+    margin: 0 0 8px 0 !important;
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: 24px !important;
+    font-weight: 500 !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.01em !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+  #bc-toteme-main .tt-curator-bio {
+    margin: 0 0 14px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    line-height: 1.55 !important;
+    color: rgba(246, 245, 243, 0.72) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.72) !important;
+  }
+  #bc-toteme-main .tt-curator-cta {
+    display: inline-block;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 10.5px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border-bottom: 1px solid #B6452C !important;
+    padding-bottom: 4px !important;
+    transition: opacity 220ms ease;
+  }
+  #bc-toteme-main .tt-curator-card:hover .tt-curator-cta {
+    opacity: 0.72;
   }
 
   /* 5. ЧИСТЫЙ БЕЛЫЙ ФУТЕР ПОД ТЁМНЫМ ПАСПАРТУ */
@@ -5113,24 +5190,28 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       height: auto;
       padding: 56px 20px 64px;
     }
+    #bc-toteme-main .tt-s3-grid {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
     #bc-toteme-main .tt-expos-row {
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 4px 16px;
       padding: 16px 0;
     }
     #bc-toteme-main .tt-expos-name {
-      grid-column: 1 / -1;
       font-size: 15px !important;
     }
-    #bc-toteme-main .tt-expos-city {
-      grid-column: 1;
-      text-align: left;
+    #bc-toteme-main .tt-expos-sub {
+      font-size: 13px !important;
+    }
+    #bc-toteme-main .tt-expos-meta {
       font-size: 12px !important;
     }
-    #bc-toteme-main .tt-expos-year {
-      grid-column: 2;
-      text-align: right;
-      font-size: 12px !important;
+    #bc-toteme-main .tt-curator-card {
+      grid-template-columns: 80px minmax(0, 1fr);
+      gap: 16px;
+    }
+    #bc-toteme-main .tt-curator-photo {
+      width: 80px;
     }
   }
 </style>
@@ -5236,70 +5317,61 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       </div>
     </section>
 
-    <!-- 3. Тёмный блок: выставки текстом (название выставки, город, год) -->
-    <section class="tt-passpartout" aria-label="Выставки">
-      <div class="tt-expos-wrap">
-        <ul class="tt-expos-list">
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/tryn-trava/">
-              <span class="tt-expos-name">Выставка «Трын*Трава. Современный русский стиль»</span>
-              <span class="tt-expos-city">Москва</span>
-              <span class="tt-expos-year">2026</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/ceramania-autumn/">
-              <span class="tt-expos-name">Фестиваль «Ceramania»</span>
-              <span class="tt-expos-city">Москва</span>
-              <span class="tt-expos-year">2026</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/united-by-art/">
-              <span class="tt-expos-name">Выставка-конкурс «UNITED BY ART»</span>
-              <span class="tt-expos-city">Москва</span>
-              <span class="tt-expos-year">2026</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/istanbul-festival/">
-              <span class="tt-expos-name">XXVII Международный фестиваль культуры и искусств</span>
-              <span class="tt-expos-city">Стамбул</span>
-              <span class="tt-expos-year">2026</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/off-museum/">
-              <span class="tt-expos-name">OFF MUSEUM ART FAIR</span>
-              <span class="tt-expos-city">Минск</span>
-              <span class="tt-expos-year">2026</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/">
-              <span class="tt-expos-name">Российская премия искусств</span>
-              <span class="tt-expos-city">Москва</span>
-              <span class="tt-expos-year">2026</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/curators/">
-              <span class="tt-expos-name">Международный фестиваль «Секреты мастеров»</span>
-              <span class="tt-expos-city">Нижний Новгород</span>
-              <span class="tt-expos-year">2025</span>
-            </a>
-          </li>
-          <li class="tt-expos-item">
-            <a class="tt-expos-row" href="/events/moscow-design-week/">
-              <span class="tt-expos-name">VI Московская неделя интерьера и дизайна</span>
-              <span class="tt-expos-city">Москва</span>
-              <span class="tt-expos-year">2025</span>
-            </a>
-          </li>
-        </ul>
-        <div class="tt-expos-footer">
-          <a class="tt-link" href="/events/">Все события</a>
+    <!-- 3. Тёмный блок: 5 выставок слева + блок Валентина Атроша справа (на страницу кураторам) -->
+    <section class="tt-passpartout" aria-label="Выставки и досье автора">
+      <div class="tt-s3-grid">
+        <div class="tt-expos-wrap">
+          <ul class="tt-expos-list">
+            <li class="tt-expos-item">
+              <a class="tt-expos-row" href="/events/united-by-art/">
+                <span class="tt-expos-name">Международная выставка-конкурс современного искусства «UNITED BY ART», Россия — Мексика</span>
+                <span class="tt-expos-sub">3-е место в номинации «Человек и его мир», раздел: скульптура</span>
+                <span class="tt-expos-meta">Москва, 2026</span>
+              </a>
+            </li>
+            <li class="tt-expos-item">
+              <a class="tt-expos-row" href="/events/istanbul-festival/">
+                <span class="tt-expos-name">Диплом участника XXVII Международного фестиваля культуры и искусств</span>
+                <span class="tt-expos-meta">Стамбул, 2026</span>
+              </a>
+            </li>
+            <li class="tt-expos-item">
+              <a class="tt-expos-row" href="/events/">
+                <span class="tt-expos-name">Участник Российской премии искусств, раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</span>
+                <span class="tt-expos-meta">Москва, «Гоголь Арт», 2026</span>
+              </a>
+            </li>
+            <li class="tt-expos-item">
+              <a class="tt-expos-row" href="/events/tryn-trava/">
+                <span class="tt-expos-name">3 работы вошли в основную экспозицию выставки «Трын*Трава. Современный русский стиль»</span>
+                <span class="tt-expos-meta">Москва, Музей-усадьба Муравьёвых-Апостолов, 2026</span>
+              </a>
+            </li>
+            <li class="tt-expos-item">
+              <a class="tt-expos-row" href="/events/off-museum/">
+                <span class="tt-expos-name">Участник ярмарки современного искусства OFF MUSEUM ART FAIR</span>
+                <span class="tt-expos-meta">Минск, 2026</span>
+              </a>
+            </li>
+          </ul>
+          <div class="tt-expos-footer">
+            <a class="tt-link" href="/events/">Ближайшие события</a>
+          </div>
         </div>
+
+        <a class="tt-curator-card" href="/curators/" aria-label="Валентин Атрош — для кураторов">
+          <div class="tt-curator-photo">
+            <picture>
+              <source srcset="/images/curators/curator-portrait.webp" type="image/webp">
+              <img src="/images/curators/curator-portrait.jpg" alt="Валентин Атрош" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="tt-curator-info">
+            <div class="tt-curator-name">Валентин Атрош</div>
+            <p class="tt-curator-bio">Член Белорусского союза мастеров (с 2022) и Евразийского Художественного Союза (с 2026). Работы живут в частных коллекциях 24 стран мира.</p>
+            <span class="tt-curator-cta">Выставочное досье и CV →</span>
+          </div>
+        </a>
       </div>
     </section>
   </main>
