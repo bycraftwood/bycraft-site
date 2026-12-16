@@ -4477,12 +4477,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
   <style id="bc-toteme-clone-style">
-  /* === ГЛАВНАЯ В СТИЛЕ TOTEME.COM/EN-INT === */
+  /* === ГЛАВНАЯ В СТИЛЕ TOTEME.COM / ХАРАКТЕР BYCRAFT (#161616) === */
   html,
   body.page-home {
-    background: #FFFFFF !important;
-    background-color: #FFFFFF !important;
-    color: #161616 !important;
+    background: #161616 !important;
+    background-color: #161616 !important;
+    color: #F6F5F3 !important;
     font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -4956,14 +4956,14 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   @media (min-width: 768px) {
     #bc-toteme-main .tt-video-section {
-      background: #FFFFFF !important;
-      padding: clamp(56px, 6vw, 96px) clamp(24px, 4vw, 64px) clamp(48px, 5vw, 80px);
+      background: #161616 !important;
+      padding: clamp(64px, 7vw, 108px) clamp(24px, 4vw, 64px) clamp(32px, 4vw, 56px);
       display: flex;
       flex-direction: column;
       align-items: center;
     }
     #bc-toteme-main .tt-video-wrap {
-      width: min(76%, 1040px);
+      width: min(72%, 960px);
       margin: 0 auto;
       will-change: transform;
       transform-origin: center center;
@@ -4974,14 +4974,14 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     #bc-toteme-main .tt-video-section .tt-banner-footer {
       position: static;
-      margin-top: 22px;
+      margin-top: 24px;
       padding: 0;
-      color: #161616 !important;
+      color: #F6F5F3 !important;
     }
     html body.page-home main#bc-toteme-main .tt-video-section h2.tt-title,
     #bc-toteme-main .tt-video-section .tt-link {
-      color: #161616 !important;
-      -webkit-text-fill-color: #161616 !important;
+      color: #F6F5F3 !important;
+      -webkit-text-fill-color: #F6F5F3 !important;
     }
   }
 
@@ -4995,7 +4995,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: clamp(72px, 8vw, 128px) clamp(20px, 4vw, 64px);
+    padding: clamp(48px, 5vw, 72px) clamp(20px, 4vw, 64px) clamp(72px, 8vw, 120px);
     position: relative;
   }
   #bc-toteme-main .tt-s3-grid {
@@ -5140,11 +5140,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     opacity: 0.72;
   }
 
-  /* 5. ЧИСТЫЙ БЕЛЫЙ ФУТЕР ПОД ТЁМНЫМ ПАСПАРТУ */
+  /* 5. ТЁПЛЫЙ МИНЕРАЛЬНЫЙ ФУТЕР #EFEDE8 ПОД ТЁМНЫМ БЛОКОМ */
   html body.page-home footer.site-footer {
-    background: #FFFFFF !important;
-    background-color: #FFFFFF !important;
-    border-top: 1px solid #EBEAE8 !important;
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    border-top: 1px solid #DDD8CE !important;
   }
 
   /* 6. МОБИЛЬНАЯ ВЕРСИЯ (< 768px): ПОЛНЫЙ ЭКРАН 100svh БЕЗ БЕЛЫХ ПОЛОС И БЕЗ ОБРЕЗКИ ВАЗ */
@@ -5357,7 +5357,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             var vh = window.innerHeight || 800;
             var centerDist = (r.top + r.height / 2) - (vh / 2);
             var progress = 1 - Math.min(1, Math.max(0, Math.abs(centerDist) / (vh * 0.75)));
-            var scale = 0.84 + progress * 0.16;
+            var scale = 0.88 + progress * 0.12;
             wrap.style.transform = 'scale(' + scale.toFixed(4) + ')';
           }
           function onScroll() {
