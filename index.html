@@ -4860,16 +4860,31 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: flex-start;
     text-align: left;
   }
+  html body.page-home main#bc-toteme-main h1.tt-title,
+  html body.page-home main#bc-toteme-main h2.tt-title,
+  html body.page-home main#bc-toteme-main h4.tt-title,
   #bc-toteme-main .tt-title {
     margin: 0 !important;
+    max-width: 30ch;
     font-family: 'Manrope', sans-serif !important;
     font-size: 18px !important;
     font-weight: 300 !important;
-    line-height: 1.25 !important;
+    line-height: 1.3 !important;
     letter-spacing: 0 !important;
     text-transform: none !important;
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
+    background-image: none !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+  }
+  @media (max-width: 899px) {
+    html body.page-home main#bc-toteme-main h1.tt-title,
+    html body.page-home main#bc-toteme-main h2.tt-title,
+    html body.page-home main#bc-toteme-main h4.tt-title {
+      font-size: 17px !important;
+      line-height: 1.3 !important;
+    }
   }
   #bc-toteme-main .tt-link {
     position: relative;
@@ -4940,97 +4955,82 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     transform-origin: center center !important;
   }
 
-  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК ПАСПАРТУ (#161616) С ТРЕМЯ ДИПЛОМАМИ 4:5 */
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — ВЫСТАВКИ ТЕКСТОМ (НАЗВАНИЕ, ГОРОД, ГОД) */
   #bc-toteme-main .tt-passpartout {
     background: #161616 !important;
     color: #F6F5F3 !important;
-    min-height: 760px;
-    min-height: 100svh;
+    min-height: 0;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: clamp(64px, 7vw, 112px) clamp(24px, 4vw, 56px);
+    padding: clamp(72px, 8vw, 128px) clamp(20px, 4vw, 56px);
     position: relative;
   }
-  #bc-toteme-main .tt-diplomas-grid {
+  #bc-toteme-main .tt-expos-wrap {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  #bc-toteme-main .tt-expos-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid rgba(246, 245, 243, 0.16);
+  }
+  #bc-toteme-main .tt-expos-item {
+    border-bottom: 1px solid rgba(246, 245, 243, 0.16);
+  }
+  #bc-toteme-main .tt-expos-row {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(24px, 3vw, 48px);
-    width: 100%;
-    max-width: 1200px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(110px, auto) 56px;
+    align-items: baseline;
+    gap: 12px 28px;
+    padding: clamp(18px, 2.2vw, 24px) 0;
+    text-decoration: none !important;
+    color: #F6F5F3 !important;
+    transition: opacity 220ms ease;
   }
-  #bc-toteme-main .tt-diploma-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    min-width: 0;
+  #bc-toteme-main .tt-expos-row:hover {
+    opacity: 0.65;
   }
-  #bc-toteme-main .tt-diploma-media {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    margin-bottom: 18px;
-    border: 0 !important;
-    outline: 0 !important;
-    box-shadow: none !important;
-    background: transparent !important;
-  }
-  #bc-toteme-main .tt-diploma-media picture {
-    position: absolute !important;
-    inset: 0 !important;
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-  }
-  #bc-toteme-main .tt-diploma-media img {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    max-height: none !important;
-    object-fit: cover !important;
-    object-position: center !important;
-    border: 0 !important;
-    outline: 0 !important;
-    box-shadow: none !important;
-    background: transparent !important;
-    transform: scale(1.03);
-    transition: transform 350ms ease;
-  }
-  #bc-toteme-main .tt-diploma-card:hover .tt-diploma-media img {
-    transform: scale(1.05);
-  }
-  #bc-toteme-main .tt-diploma-footer {
-    flex: 0 0 auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-  }
-  #bc-toteme-main .tt-passpartout-title {
-    margin: 0 !important;
+  #bc-toteme-main .tt-expos-name {
     font-family: 'Manrope', sans-serif !important;
-    font-size: 16px !important;
+    font-size: 17px !important;
     font-weight: 300 !important;
-    line-height: 1.3 !important;
-    letter-spacing: 0 !important;
-    text-transform: none !important;
+    line-height: 1.4 !important;
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
   }
-  #bc-toteme-main .tt-diploma-footer .tt-link {
+  #bc-toteme-main .tt-expos-city {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    line-height: 1.4 !important;
+    color: rgba(246, 245, 243, 0.68) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.68) !important;
+    text-align: right;
+    white-space: nowrap;
+  }
+  #bc-toteme-main .tt-expos-year {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    line-height: 1.4 !important;
+    color: rgba(246, 245, 243, 0.68) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.68) !important;
+    text-align: right;
+    white-space: nowrap;
+  }
+  #bc-toteme-main .tt-expos-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: clamp(28px, 3.5vw, 44px);
+  }
+  #bc-toteme-main .tt-expos-footer .tt-link {
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
-  }
-  #bc-toteme-main .tt-diploma-card:hover .tt-link::after {
-    transform: scaleX(0.65);
   }
 
   /* 5. ЧИСТЫЙ БЕЛЫЙ ФУТЕР ПОД ТЁМНЫМ ПАСПАРТУ */
@@ -5111,15 +5111,26 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     #bc-toteme-main .tt-passpartout {
       min-height: 0;
       height: auto;
-      padding: 56px 24px 64px;
+      padding: 56px 20px 64px;
     }
-    #bc-toteme-main .tt-diplomas-grid {
-      grid-template-columns: 1fr;
-      gap: 44px;
-      max-width: 420px;
+    #bc-toteme-main .tt-expos-row {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 4px 16px;
+      padding: 16px 0;
     }
-    #bc-toteme-main .tt-diploma-media {
-      margin-bottom: 14px;
+    #bc-toteme-main .tt-expos-name {
+      grid-column: 1 / -1;
+      font-size: 15px !important;
+    }
+    #bc-toteme-main .tt-expos-city {
+      grid-column: 1;
+      text-align: left;
+      font-size: 12px !important;
+    }
+    #bc-toteme-main .tt-expos-year {
+      grid-column: 2;
+      text-align: right;
+      font-size: 12px !important;
     }
   }
 </style>
@@ -5169,13 +5180,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             <source media="(max-width: 767px)" srcset="/images/works/work-248-mobile.webp?v=6" type="image/webp">
             <source media="(max-width: 767px)" srcset="/images/works/work-248-mobile.jpg?v=6" type="image/jpeg">
             <source srcset="/images/works/work-248.webp?v=2" type="image/webp">
-            <img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="eager" decoding="sync">
+            <img src="/images/works/work-248.jpg?v=2" alt="Скульптурные арт-объекты из сувеля берёзы № 248" loading="eager" decoding="sync">
           </picture>
         </div>
-        <a class="tt-banner-cover-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2" aria-label="Pre Spring 27 New In"></a>
+        <a class="tt-banner-cover-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2" aria-label="Скульптурные арт-объекты из сувеля берёзы"></a>
         <div class="tt-banner-footer tt-banner-footer--center">
-          <h4 class="tt-title">Pre Spring 27</h4>
-          <a class="tt-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2">New In</a>
+          <h1 class="tt-title">Скульптурные арт-объекты из сувеля берёзы</h1>
         </div>
       </article>
 
@@ -5188,10 +5198,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="sync">
           </picture>
         </div>
-        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="Bar Pumps Shoes"></a>
+        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="В единственном экземпляре — Смотреть работы"></a>
         <div class="tt-banner-footer tt-banner-footer--center">
-          <h4 class="tt-title">Bar Pumps</h4>
-          <a class="tt-link" href="/works/work-197/">Shoes</a>
+          <h2 class="tt-title">В единственном экземпляре</h2>
+          <a class="tt-link" href="/works/">Смотреть работы</a>
         </div>
       </article>
     </section>
@@ -5219,54 +5229,77 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           }
         })();
       </script>
-      <a class="tt-banner-cover-link" href="/workshop/" aria-label="Festive Objects Gifts"></a>
+      <a class="tt-banner-cover-link" href="/workshop/" aria-label="Как рождается форма — В мастерскую"></a>
       <div class="tt-banner-footer tt-banner-footer--center">
-        <h4 class="tt-title">Festive Objects</h4>
-        <a class="tt-link" href="/workshop/">Gifts</a>
+        <h2 class="tt-title">Как рождается форма</h2>
+        <a class="tt-link" href="/workshop/">В мастерскую</a>
       </div>
     </section>
 
-    <!-- 3. Тёмный блок паспарту с тремя дипломами -->
-    <section class="tt-passpartout" aria-label="Дипломы и выставки">
-      <div class="tt-diplomas-grid">
-        <article class="tt-diploma-card">
-          <a class="tt-diploma-media" href="/events/united-by-art/" aria-label="United by Art — 3-е место, 2026">
-            <picture>
-              <source srcset="/images/curators/diploma-01.webp" type="image/webp">
-              <img src="/images/curators/diploma-01.jpg" alt="Диплом: Международная выставка-конкурс «UNITED BY ART»" loading="lazy" decoding="async">
-            </picture>
-          </a>
-          <div class="tt-diploma-footer">
-            <h3 class="tt-passpartout-title">United by Art</h3>
-            <a class="tt-link" href="/events/united-by-art/">3-е место, 2026</a>
-          </div>
-        </article>
-
-        <article class="tt-diploma-card">
-          <a class="tt-diploma-media" href="/events/" aria-label="Российская премия искусств — Диплом участника, 2026">
-            <picture>
-              <source srcset="/images/curators/diploma-02.webp" type="image/webp">
-              <img src="/images/curators/diploma-02.jpg" alt="Диплом: Российская премия искусств" loading="lazy" decoding="async">
-            </picture>
-          </a>
-          <div class="tt-diploma-footer">
-            <h3 class="tt-passpartout-title">Российская премия искусств</h3>
-            <a class="tt-link" href="/events/">Диплом участника, 2026</a>
-          </div>
-        </article>
-
-        <article class="tt-diploma-card">
-          <a class="tt-diploma-media" href="/events/" aria-label="Всероссийский конкурс «Полотно» — Полуфиналист, 2025">
-            <picture>
-              <source srcset="/images/curators/diploma-03.webp" type="image/webp">
-              <img src="/images/curators/diploma-03.jpg" alt="Диплом: Всероссийский конкурс «Полотно»" loading="lazy" decoding="async">
-            </picture>
-          </a>
-          <div class="tt-diploma-footer">
-            <h3 class="tt-passpartout-title">Конкурс «Полотно»</h3>
-            <a class="tt-link" href="/events/">Полуфиналист, 2025</a>
-          </div>
-        </article>
+    <!-- 3. Тёмный блок: выставки текстом (название выставки, город, год) -->
+    <section class="tt-passpartout" aria-label="Выставки">
+      <div class="tt-expos-wrap">
+        <ul class="tt-expos-list">
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/tryn-trava/">
+              <span class="tt-expos-name">Выставка «Трын*Трава. Современный русский стиль»</span>
+              <span class="tt-expos-city">Москва</span>
+              <span class="tt-expos-year">2026</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/ceramania-autumn/">
+              <span class="tt-expos-name">Фестиваль «Ceramania»</span>
+              <span class="tt-expos-city">Москва</span>
+              <span class="tt-expos-year">2026</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/united-by-art/">
+              <span class="tt-expos-name">Выставка-конкурс «UNITED BY ART»</span>
+              <span class="tt-expos-city">Москва</span>
+              <span class="tt-expos-year">2026</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/istanbul-festival/">
+              <span class="tt-expos-name">XXVII Международный фестиваль культуры и искусств</span>
+              <span class="tt-expos-city">Стамбул</span>
+              <span class="tt-expos-year">2026</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/off-museum/">
+              <span class="tt-expos-name">OFF MUSEUM ART FAIR</span>
+              <span class="tt-expos-city">Минск</span>
+              <span class="tt-expos-year">2026</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/">
+              <span class="tt-expos-name">Российская премия искусств</span>
+              <span class="tt-expos-city">Москва</span>
+              <span class="tt-expos-year">2026</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/curators/">
+              <span class="tt-expos-name">Международный фестиваль «Секреты мастеров»</span>
+              <span class="tt-expos-city">Нижний Новгород</span>
+              <span class="tt-expos-year">2025</span>
+            </a>
+          </li>
+          <li class="tt-expos-item">
+            <a class="tt-expos-row" href="/events/moscow-design-week/">
+              <span class="tt-expos-name">VI Московская неделя интерьера и дизайна</span>
+              <span class="tt-expos-city">Москва</span>
+              <span class="tt-expos-year">2025</span>
+            </a>
+          </li>
+        </ul>
+        <div class="tt-expos-footer">
+          <a class="tt-link" href="/events/">Все события</a>
+        </div>
       </div>
     </section>
   </main>
