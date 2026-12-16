@@ -4569,65 +4569,17 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     justify-self: center !important;
     position: relative !important;
     z-index: 2000005 !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+    letter-spacing: 0.24em !important;
+    text-transform: uppercase !important;
     text-decoration: none !important;
     color: currentColor !important;
     -webkit-text-fill-color: currentColor !important;
     padding: 8px 0 !important;
-    line-height: 1 !important;
-  }
-  html body.page-home header.bc-nav.bc-home-header .bc-brand-svg {
-    display: block;
-    height: 17px;
-    width: auto;
-    overflow: visible;
-  }
-  html body.page-home header.bc-nav.bc-home-header .bc-brand-letter {
-    fill: currentColor;
-    fill-rule: evenodd;
-    stroke: currentColor;
-    stroke-width: 1.15;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    vector-effect: non-scaling-stroke;
-    fill-opacity: 1;
-    stroke-opacity: 0;
-  }
-  html body.page-home header.bc-nav.bc-home-header .bc-brand-svg.is-pen-ready .bc-brand-letter {
-    fill-opacity: 0;
-    stroke-opacity: 1;
-    animation:
-      bcPenDraw 0.78s cubic-bezier(0.35, 0, 0.2, 1) var(--pen-delay, 0s) forwards,
-      bcPenFill 0.58s ease var(--fill-delay, 0.7s) forwards;
-  }
-  @keyframes bcPenDraw {
-    to {
-      stroke-dashoffset: 0;
-    }
-  }
-  @keyframes bcPenFill {
-    0% {
-      fill-opacity: 0;
-      stroke-opacity: 1;
-    }
-    65% {
-      fill-opacity: 1;
-      stroke-opacity: 0.75;
-    }
-    100% {
-      fill-opacity: 1;
-      stroke-opacity: 0;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html body.page-home header.bc-nav.bc-home-header .bc-brand-svg.is-pen-ready .bc-brand-letter {
-      animation: none !important;
-      stroke-dashoffset: 0 !important;
-      fill-opacity: 1 !important;
-      stroke-opacity: 0 !important;
-    }
+    white-space: nowrap !important;
   }
 
   html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
@@ -4908,8 +4860,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     align-items: flex-start;
     text-align: left;
   }
+  #bc-toteme-main .tt-footer-mob {
+    display: none;
+  }
   html body.page-home main#bc-toteme-main h1.tt-title,
   html body.page-home main#bc-toteme-main h2.tt-title,
+  html body.page-home main#bc-toteme-main p.tt-title,
   html body.page-home main#bc-toteme-main h4.tt-title,
   #bc-toteme-main .tt-title {
     margin: 0 !important;
@@ -4929,6 +4885,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   @media (max-width: 899px) {
     html body.page-home main#bc-toteme-main h1.tt-title,
     html body.page-home main#bc-toteme-main h2.tt-title,
+    html body.page-home main#bc-toteme-main p.tt-title,
     html body.page-home main#bc-toteme-main h4.tt-title {
       font-size: 17px !important;
       line-height: 1.3 !important;
@@ -5201,8 +5158,9 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       background-image: none !important;
       color: #F6F5F3 !important;
     }
-    html body.page-home header.bc-nav.bc-home-header .bc-brand-svg {
-      height: 14.5px !important;
+    html body.page-home header.bc-nav.bc-home-header .bc-nav__brand {
+      font-size: 14px !important;
+      letter-spacing: 0.2em !important;
     }
     html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
       gap: 12px !important;
@@ -5228,6 +5186,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     #bc-toteme-main .tt-banner-card--248 {
       order: 2;
+    }
+    #bc-toteme-main .tt-footer-desk {
+      display: none !important;
+    }
+    #bc-toteme-main .tt-footer-mob {
+      display: flex !important;
     }
     #bc-toteme-main .tt-banner-media {
       aspect-ratio: auto;
@@ -5278,33 +5242,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 <header class="bc-nav bc-home-header">
   <div class="bc-home-header__left" aria-hidden="true"></div>
 
-  <a class="bc-nav__brand" href="/" aria-label="BYCRAFT: на главную">
-    <svg class="bc-brand-svg" id="bcBrandSvg" viewBox="-4 -4 714 108" role="img" aria-label="BYCRAFT">
-      <path class="bc-brand-letter" transform="translate(0,0)" d="M 0 0 H 38 C 53 0 61 9 61 23 C 61 34 55 42 46 46 C 57 49 64 58 64 71 C 64 88 53 100 37 100 H 0 Z M 11 11 V 41 H 36 C 45 41 50 35 50 26 C 50 17 45 11 36 11 Z M 11 52 V 89 H 36 C 47 89 53 82 53 71 C 53 59 47 52 36 52 Z"/>
-      <path class="bc-brand-letter" transform="translate(106,0)" d="M 0 0 H 12.5 L 34 43 L 55.5 0 H 68 L 39.5 55 V 100 H 28.5 V 55 Z"/>
-      <path class="bc-brand-letter" transform="translate(216,0)" d="M 67 17 C 60 6 50 0 39 0 C 16 0 0 20 0 50 C 0 80 16 100 39 100 C 51 100 61 94 67 83 L 58 76 C 53 84 46 89 39 89 C 22 89 11.5 73 11.5 50 C 11.5 27 22 11 39 11 C 46 11 53 16 58 24 Z"/>
-      <path class="bc-brand-letter" transform="translate(328,0)" d="M 0 0 H 38 C 54 0 62 11 62 27.5 C 62 41 54 51 42 54 L 66 100 H 53.5 L 31 55 H 11 V 100 H 0 Z M 11 11 V 44 H 37 C 46 44 51 37 51 27.5 C 51 18 46 11 37 11 Z"/>
-      <path class="bc-brand-letter" transform="translate(436,0)" d="M 30.5 0 H 41.5 L 72 100 H 60.5 L 52 72 H 20 L 11.5 100 H 0 Z M 36 16 L 23.5 62 H 48.5 Z"/>
-      <path class="bc-brand-letter" transform="translate(550,0)" d="M 0 0 H 56 V 11 H 11 V 44 H 49 V 55 H 11 V 100 H 0 Z"/>
-      <path class="bc-brand-letter" transform="translate(640,0)" d="M 0 0 H 66 V 11 H 38.5 V 100 H 27.5 V 11 H 0 Z"/>
-    </svg>
-  </a>
-  <script>
-    (function () {
-      var svg = document.getElementById('bcBrandSvg');
-      if (!svg) return;
-      var letters = svg.querySelectorAll('.bc-brand-letter');
-      for (var i = 0; i < letters.length; i++) {
-        var p = letters[i];
-        var len = Math.ceil(p.getTotalLength ? p.getTotalLength() : 420);
-        p.style.strokeDasharray = String(len);
-        p.style.strokeDashoffset = String(len);
-        p.style.setProperty('--pen-delay', (i * 0.085).toFixed(3) + 's');
-        p.style.setProperty('--fill-delay', (0.72 + i * 0.055).toFixed(3) + 's');
-      }
-      svg.classList.add('is-pen-ready');
-    })();
-  </script>
+  <a class="bc-nav__brand" href="/" aria-label="BYCRAFT: на главную">BYCRAFT</a>
 
   <div class="bc-home-header__right">
     <div class="bc-lang" role="group" aria-label="Язык / Language">
@@ -5336,7 +5274,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 </header>
 
   <main id="bc-toteme-main">
-    <!-- 1. Парный баннер: на десктопе слева № 248, справа № 197; на мобильном первым № 197, потом № 248 (полные 9:16) -->
+    <!-- 1. Парный баннер: на десктопе слева № 248 (заголовок h1), справа № 197 (подзаголовок + Смотреть всю коллекцию); на мобильном первым № 197 (заголовок), вторым № 248 (подзаголовок + Смотреть всю коллекцию) -->
     <section class="tt-banners-row" aria-label="Избранные работы">
       <article class="tt-banner-card tt-banner-card--248">
         <div class="tt-banner-media">
@@ -5348,8 +5286,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
           </picture>
         </div>
         <a class="tt-banner-cover-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2" aria-label="Скульптурные арт-объекты из сувеля берёзы"></a>
-        <div class="tt-banner-footer tt-banner-footer--center">
+        <div class="tt-banner-footer tt-banner-footer--center tt-footer-desk">
           <h1 class="tt-title">Скульптурные арт-объекты из сувеля берёзы</h1>
+        </div>
+        <div class="tt-banner-footer tt-banner-footer--center tt-footer-mob">
+          <h2 class="tt-title">В единственном экземпляре</h2>
+          <a class="tt-link" href="/works/">Смотреть всю коллекцию</a>
         </div>
       </article>
 
@@ -5362,10 +5304,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
             <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="sync">
           </picture>
         </div>
-        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="В единственном экземпляре — Вся коллекция"></a>
-        <div class="tt-banner-footer tt-banner-footer--center">
+        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="В единственном экземпляре — Смотреть всю коллекцию"></a>
+        <div class="tt-banner-footer tt-banner-footer--center tt-footer-desk">
           <h2 class="tt-title">В единственном экземпляре</h2>
-          <a class="tt-link" href="/works/">Вся коллекция</a>
+          <a class="tt-link" href="/works/">Смотреть всю коллекцию</a>
+        </div>
+        <div class="tt-banner-footer tt-banner-footer--center tt-footer-mob">
+          <p class="tt-title">Скульптурные арт-объекты из сувеля берёзы</p>
         </div>
       </article>
     </section>
