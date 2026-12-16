@@ -976,20 +976,322 @@ html body.page-contacts a.btn-tg-solid {
 
 <script>document.documentElement.classList.add('bc-js');</script>
 <link rel="stylesheet" href="/css/bc-hero.css?v=b71d115">
+
+<style id="bc-unified-toteme-header">
+  /* === ЕДИНАЯ ШАПКА КАК НА ГЛАВНОЙ (BYCRAFT ПО ЦЕНТРУ, EN/RU И МЕНЮ СПРАВА) === */
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--scrolled {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    margin: 0 !important;
+    padding: 0 clamp(16px, 2.2vw, 32px) !important;
+    display: grid !important;
+    grid-template-columns: 1fr auto 1fr !important;
+    align-items: center !important;
+    background: rgba(250, 250, 250, 0.94) !important;
+    background-color: rgba(250, 250, 250, 0.94) !important;
+    background-image: none !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    backdrop-filter: blur(12px) !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+    color: #161616 !important;
+    z-index: 2000000 !important;
+    box-sizing: border-box !important;
+    transition: transform 280ms ease, background-color 280ms ease, color 280ms ease !important;
+  }
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header::before,
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header::after,
+  html body.bc-inner-nav header.bc-nav.bc-home-header::before,
+  html body.bc-inner-nav header.bc-nav.bc-home-header::after {
+    display: none !important;
+    content: none !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
+    transform: translateY(-100%) !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open {
+    transform: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    color: #F6F5F3 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__left {
+    min-width: 0;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-nav__brand {
+    grid-column: 2 !important;
+    justify-self: center !important;
+    position: relative !important;
+    z-index: 2000005 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+    letter-spacing: 0.24em !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    color: currentColor !important;
+    -webkit-text-fill-color: currentColor !important;
+    padding: 8px 0 !important;
+    white-space: nowrap !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
+    grid-column: 3 !important;
+    justify-self: end !important;
+    position: relative !important;
+    z-index: 2000005 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: clamp(16px, 2vw, 28px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-lang {
+    position: static !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.06em !important;
+    line-height: 1 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-lang a,
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-lang span {
+    font-size: 12px !important;
+    letter-spacing: 0.06em !important;
+    padding: 6px 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    text-decoration: none !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-lang a {
+    color: rgba(22, 22, 22, 0.55) !important;
+    -webkit-text-fill-color: rgba(22, 22, 22, 0.55) !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-lang [aria-current] {
+    font-weight: 600 !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open .bc-lang a {
+    color: rgba(246, 245, 243, 0.58) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open .bc-lang [aria-current] {
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+    position: static !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 10px !important;
+    width: auto !important;
+    height: 44px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    color: currentColor !important;
+    -webkit-text-fill-color: currentColor !important;
+    z-index: 2000005 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-menu-trigger__label {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    line-height: 1 !important;
+    color: currentColor !important;
+    pointer-events: none !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-menu-trigger__lines {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    width: 18px !important;
+    height: 14px !important;
+    pointer-events: none !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-menu-trigger__lines i {
+    position: static !important;
+    display: block !important;
+    width: 18px !important;
+    height: 1px !important;
+    background: currentColor !important;
+    transition: transform 260ms ease !important;
+    transform-origin: center !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open .bc-menu-trigger__lines i:nth-child(1) {
+    transform: translateY(3px) rotate(45deg) !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open .bc-menu-trigger__lines i:nth-child(2) {
+    transform: translateY(-3px) rotate(-45deg) !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu,
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    background: #141312 !important;
+    background-color: #141312 !important;
+    color: #F6F5F3 !important;
+    padding: 96px clamp(24px, 6vw, 80px) 48px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    z-index: 2000001 !important;
+    transition: opacity 300ms ease, visibility 300ms ease !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open #bc-menu,
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header.is-open #bc-menu {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-overlay-inner {
+    width: 100% !important;
+    max-width: 1344px !important;
+    margin: auto 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 36px !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links {
+    position: static !important;
+    transform: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a {
+    display: inline-block !important;
+    padding: 4px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(26px, 3vw, 42px) !important;
+    line-height: 1.22 !important;
+    letter-spacing: -0.01em !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    text-decoration: none !important;
+    transition: opacity 200ms ease !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a::after,
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a::before {
+    display: none !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu ul.bc-overlay-links li a:hover {
+    opacity: 0.62 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 12px 28px !important;
+    padding-top: 24px !important;
+    border-top: 1px solid rgba(246, 245, 243, 0.14) !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-overlay-socials a {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    color: rgba(246, 245, 243, 0.72) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.72) !important;
+    text-decoration: none !important;
+  }
+  @media (max-width: 767px) {
+    html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header,
+    html body.bc-inner-nav header.bc-nav.bc-home-header,
+    html body.bc-inner-nav header.bc-nav.bc-home-header.is-scrolled,
+    html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--scrolled {
+      height: 64px !important;
+      min-height: 64px !important;
+      padding: 0 16px !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-nav__brand {
+      font-size: 14px !important;
+      letter-spacing: 0.2em !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
+      gap: 12px !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-menu-trigger__label {
+      display: none !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
-<header class="bc-nav">
+<header class="bc-nav bc-home-header">
+  <div class="bc-home-header__left" aria-hidden="true"></div>
+
   <a class="bc-nav__brand" href="/en/" aria-label="BYCRAFT: home">BYCRAFT</a>
-  <button class="bc-nav__toggle" type="button" aria-expanded="false" aria-controls="bc-menu" aria-label="Open menu"><i></i><i></i></button>
-  <nav class="bc-nav__menu" id="bc-menu" aria-label="Main navigation">
-    <ul>
-        <li><a href="/en/works/">Works</a></li>
-        <li><a href="/en/workshop/">Workshop</a></li>
-        <li><a href="/en/events/" aria-current="page">Events</a></li>
-        <li><a href="/en/contacts/">Contacts</a></li>
-    </ul>
+
+  <div class="bc-home-header__right">
     <div class="bc-lang" role="group" aria-label="Language / Язык">
       <span aria-current="true" lang="en">EN</span><span class="bc-lang__sep" aria-hidden="true">/</span><a href="/events/" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a>
+    </div>
+
+    <button class="bc-nav__toggle bc-menu-trigger" type="button" aria-expanded="false" aria-controls="bc-menu" aria-label="Menu">
+      <span class="bc-menu-trigger__label">Menu</span>
+      <span class="bc-menu-trigger__lines" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+
+  <nav class="bc-nav__menu" id="bc-menu" aria-label="Main navigation">
+    <div class="bc-overlay-inner">
+      <ul class="bc-overlay-links">
+        <li><a href="/en/works/">Works</a></li>
+        <li><a href="/en/workshop/">Workshop</a></li>
+        <li><a href="/en/events/">Events</a></li>
+        <li><a href="/en/designers/">For Interior Designers</a></li>
+        <li><a href="/en/curators/">For Curators</a></li>
+        <li><a href="/en/contacts/">Contacts</a></li>
+      </ul>
+      <div class="bc-overlay-socials">
+        <a href="https://t.me/bycraft" target="_blank" rel="noopener">Telegram ↗</a>
+        <a href="https://www.instagram.com/bycraft.by/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
     </div>
   </nav>
 </header>
@@ -1850,5 +2152,83 @@ html body.page-contacts a.btn-tg-solid {
 </script>
 
 <script src="/js/bc-nav.js?v=1" defer></script>
+
+<script id="bc-header-scroll-v2">
+(function () {
+  var nav = document.querySelector('header.bc-nav');
+  if (!nav) return;
+  nav.dataset.bcNavInit = '1';
+
+  var btn = nav.querySelector('.bc-nav__toggle');
+  var lastY = window.scrollY || window.pageYOffset || 0;
+  var ticking = false;
+
+  function setMenuOpen(open) {
+    nav.classList.toggle('is-open', open);
+    if (btn) {
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', 'Menu');
+    }
+    document.documentElement.classList.toggle('bc-menu-open', open);
+    if (open) {
+      nav.classList.remove('bc-nav--hidden');
+    }
+  }
+
+  setMenuOpen(false);
+  window.addEventListener('pageshow', function () { setMenuOpen(false); });
+
+  if (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      setMenuOpen(!nav.classList.contains('is-open'));
+    });
+  }
+
+  nav.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('#bc-menu a')) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      setMenuOpen(false);
+      if (btn) btn.focus();
+    }
+  });
+
+  function updateScroll() {
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    if (y > 80) {
+      nav.classList.add('bc-nav--scrolled');
+      if (!nav.classList.contains('is-open')) {
+        if (y > lastY + 6) {
+          nav.classList.add('bc-nav--hidden');
+        } else if (y < lastY - 6) {
+          nav.classList.remove('bc-nav--hidden');
+        }
+      } else {
+        nav.classList.remove('bc-nav--hidden');
+      }
+    } else {
+      nav.classList.remove('bc-nav--scrolled');
+      nav.classList.remove('bc-nav--hidden');
+    }
+    lastY = y < 0 ? 0 : y;
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(updateScroll);
+    }
+  }, { passive: true });
+
+  updateScroll();
+})();
+</script>
 </body>
 </html>
