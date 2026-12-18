@@ -4970,7 +4970,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   }
 
-  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — 5 ВЫСТАВОК СЛЕВА И БЛОК ВАЛЕНТИНА СПРАВА */
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — ВЫРОВНЕННАЯ ШВЕЙЦАРСКАЯ СЕТКА ВЫСТАВОК + КАРТОЧКА АВТОРА */
   #bc-toteme-main .tt-passpartout {
     background: #161616 !important;
     color: #F6F5F3 !important;
@@ -4980,46 +4980,73 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: clamp(64px, 7vw, 112px) clamp(20px, 4vw, 64px) clamp(72px, 8vw, 120px);
+    padding: clamp(72px, 8vw, 120px) clamp(24px, 4vw, 64px);
     position: relative;
   }
   #bc-toteme-main .tt-s3-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 420px);
-    gap: clamp(40px, 5vw, 88px);
+    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 420px);
+    gap: clamp(36px, 4.5vw, 72px);
     width: 100%;
-    max-width: 1240px;
+    max-width: 1280px;
     margin: 0 auto;
-    align-items: end;
+    align-items: center;
   }
   #bc-toteme-main .tt-expos-wrap {
     width: 100%;
     min-width: 0;
   }
+  #bc-toteme-main .tt-expos-kicker {
+    margin: 0 0 18px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.14em !important;
+    text-transform: uppercase !important;
+    color: rgba(246, 245, 243, 0.48) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.48) !important;
+  }
   #bc-toteme-main .tt-expos-list {
     list-style: none;
     margin: 0;
     padding: 0;
-    border-top: 1px solid rgba(246, 245, 243, 0.16);
+    border-top: 1px solid rgba(246, 245, 243, 0.14);
   }
   #bc-toteme-main .tt-expos-item {
-    border-bottom: 1px solid rgba(246, 245, 243, 0.16);
+    border-bottom: 1px solid rgba(246, 245, 243, 0.14);
   }
   #bc-toteme-main .tt-expos-row {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    padding: clamp(18px, 2vw, 24px) 0;
+    display: grid;
+    grid-template-columns: 128px minmax(0, 1fr) 18px;
+    align-items: baseline;
+    gap: 8px 24px;
+    padding: 20px 0;
     text-decoration: none !important;
     color: #F6F5F3 !important;
     transition: opacity 220ms ease;
   }
   #bc-toteme-main .tt-expos-row:hover {
-    opacity: 0.68;
+    opacity: 0.72;
+  }
+  #bc-toteme-main .tt-expos-place {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    line-height: 1.5 !important;
+    color: rgba(246, 245, 243, 0.56) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.56) !important;
+    white-space: nowrap;
+  }
+  #bc-toteme-main .tt-expos-main {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
   }
   #bc-toteme-main .tt-expos-name {
     font-family: 'Manrope', sans-serif !important;
-    font-size: 16px !important;
+    font-size: 15px !important;
     font-weight: 400 !important;
     line-height: 1.45 !important;
     color: #F6F5F3 !important;
@@ -5027,43 +5054,47 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   #bc-toteme-main .tt-expos-sub {
     font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 300 !important;
-    line-height: 1.45 !important;
-    color: rgba(246, 245, 243, 0.82) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.82) !important;
-  }
-  #bc-toteme-main .tt-expos-meta {
-    font-family: 'Manrope', sans-serif !important;
     font-size: 13px !important;
     font-weight: 300 !important;
-    line-height: 1.4 !important;
-    color: rgba(246, 245, 243, 0.58) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
+    line-height: 1.45 !important;
+    color: rgba(246, 245, 243, 0.68) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.68) !important;
+  }
+  #bc-toteme-main .tt-expos-arrow {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    color: rgba(246, 245, 243, 0.42) !important;
+    text-align: right;
+    transition: transform 220ms ease, color 220ms ease;
+  }
+  #bc-toteme-main .tt-expos-row:hover .tt-expos-arrow {
+    transform: translateX(3px);
+    color: #F6F5F3 !important;
   }
   #bc-toteme-main .tt-expos-footer {
     display: flex;
     justify-content: flex-start;
-    margin-top: clamp(24px, 3vw, 36px);
+    margin-top: 28px;
   }
   #bc-toteme-main .tt-expos-footer .tt-link {
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
   }
 
-  /* Карточка автора справа (в стиле скриншота, ведёт на /curators/) */
+  /* Карточка автора справа с вертикальным разделителем */
   #bc-toteme-main .tt-curator-card {
     display: grid;
-    grid-template-columns: 88px minmax(0, 1fr);
+    grid-template-columns: 92px minmax(0, 1fr);
     gap: 20px;
     align-items: start;
     text-decoration: none !important;
     color: #F6F5F3 !important;
-    padding-bottom: 4px;
+    border-left: 1px solid rgba(246, 245, 243, 0.14);
+    padding-left: clamp(28px, 3.5vw, 52px);
   }
   #bc-toteme-main .tt-curator-photo {
     position: relative;
-    width: 88px;
+    width: 92px;
     aspect-ratio: 4 / 5;
     overflow: hidden;
     background: #242322;
@@ -5213,10 +5244,23 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
     #bc-toteme-main .tt-s3-grid {
       grid-template-columns: 1fr;
-      gap: 48px;
+      gap: 44px;
     }
     #bc-toteme-main .tt-expos-row {
+      grid-template-columns: 1fr 18px;
+      gap: 6px 12px;
       padding: 16px 0;
+    }
+    #bc-toteme-main .tt-expos-place {
+      grid-column: 1 / -1;
+      font-size: 12px !important;
+    }
+    #bc-toteme-main .tt-expos-main {
+      grid-column: 1;
+    }
+    #bc-toteme-main .tt-expos-arrow {
+      grid-column: 2;
+      align-self: start;
     }
     #bc-toteme-main .tt-expos-name {
       font-size: 15px !important;
@@ -5224,10 +5268,11 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     #bc-toteme-main .tt-expos-sub {
       font-size: 13px !important;
     }
-    #bc-toteme-main .tt-expos-meta {
-      font-size: 12px !important;
-    }
     #bc-toteme-main .tt-curator-card {
+      border-left: 0 !important;
+      border-top: 1px solid rgba(246, 245, 243, 0.14) !important;
+      padding-left: 0 !important;
+      padding-top: 36px !important;
       grid-template-columns: 80px minmax(0, 1fr);
       gap: 16px;
     }
@@ -5321,14 +5366,12 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
 
   /* На Главной: №197 в 2 раза крупнее, Как рождается форма и Подпись — медленное перо */
   #bc-toteme-main .bc-hw-197 {
-    height: 64px;
+    height: 60px;
     width: auto;
-    max-width: 260px;
+    max-width: 280px;
     color: #FFFFFF;
     filter: drop-shadow(0 1px 6px rgba(0, 0, 0, 0.32));
     margin-bottom: 6px;
-    --hw-dur: 2.4s;
-    --hw-delay: 0.25s;
   }
   #bc-toteme-main .bc-hw-forma {
     width: min(82vw, 430px);
@@ -5351,8 +5394,8 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   @media (max-width: 767px) {
     #bc-toteme-main .bc-hw-197 {
-      height: 56px;
-      max-width: 220px;
+      height: 48px;
+      max-width: 200px;
       margin-bottom: 6px;
     }
     #bc-toteme-main .bc-hw-forma {
@@ -5586,7 +5629,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </div>
         <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="В единственном экземпляре — Смотреть всю коллекцию"></a>
         <div class="tt-banner-footer tt-banner-footer--center tt-footer-desk">
-          <svg class="bc-hw-svg bc-hw-197 bc-hw-reveal" viewBox="0 0 1148.000000 625.000000" role="img" aria-label="№ 197"><g class="bc-hw-ink" transform="translate(0.000000,625.000000) scale(0.100000,-0.100000)"><path d="M5664 6068 c-3 -10 -12 -18 -21 -18 -9 0 -31 -16 -49 -36 -19 -19
+          <svg class="bc-hw-svg bc-hw-197" viewBox="0 0 1148.000000 625.000000" role="img" aria-label="№ 197"><g class="bc-hw-ink" transform="translate(0.000000,625.000000) scale(0.100000,-0.100000)"><path d="M5664 6068 c-3 -10 -12 -18 -21 -18 -9 0 -31 -16 -49 -36 -19 -19
 -34 -33 -34 -30 0 3 -17 -11 -38 -31 -21 -21 -61 -56 -90 -78 -28 -22 -51 -43
 -52 -46 0 -10 -84 -93 -123 -122 -20 -15 -37 -34 -37 -40 0 -7 -15 -21 -32
 -31 -38 -22 -206 -188 -234 -231 -10 -17 -30 -39 -43 -49 -13 -11 -30 -35 -38
@@ -5696,7 +5739,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
           <a class="tt-link" href="/works/">Смотреть всю коллекцию</a>
         </div>
         <div class="tt-banner-footer tt-banner-footer--center tt-footer-mob">
-          <svg class="bc-hw-svg bc-hw-197 bc-hw-reveal" viewBox="0 0 1148.000000 625.000000" role="img" aria-label="№ 197"><g class="bc-hw-ink" transform="translate(0.000000,625.000000) scale(0.100000,-0.100000)"><path d="M5664 6068 c-3 -10 -12 -18 -21 -18 -9 0 -31 -16 -49 -36 -19 -19
+          <svg class="bc-hw-svg bc-hw-197" viewBox="0 0 1148.000000 625.000000" role="img" aria-label="№ 197"><g class="bc-hw-ink" transform="translate(0.000000,625.000000) scale(0.100000,-0.100000)"><path d="M5664 6068 c-3 -10 -12 -18 -21 -18 -9 0 -31 -16 -49 -36 -19 -19
 -34 -33 -34 -30 0 3 -17 -11 -38 -31 -21 -21 -61 -56 -90 -78 -28 -22 -51 -43
 -52 -46 0 -10 -84 -93 -123 -122 -20 -15 -37 -34 -37 -40 0 -7 -15 -21 -32
 -31 -38 -22 -206 -188 -234 -231 -10 -17 -30 -39 -43 -49 -13 -11 -30 -35 -38
@@ -5816,7 +5859,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
         <a class="tt-banner-cover-link" href="/workshop/" aria-label="Из нароста — в скульптуру. Как рождается форма — В мастерскую"></a>
         <div class="tt-banner-footer tt-banner-footer--center">
           <h2 class="tt-title">Из нароста — в скульптуру.</h2>
-          <svg class="bc-hw-svg bc-hw-forma bc-hw-reveal" viewBox="0 0 2331.000000 582.000000" role="img" aria-label="Как рождается форма"><g class="bc-hw-ink" transform="translate(0.000000,582.000000) scale(0.100000,-0.100000)"><path d="M1420 5650 c0 -5 14 -10 30 -10 17 0 30 5 30 10 0 6 -13 10 -30 10
+          <svg class="bc-hw-svg bc-hw-forma" viewBox="0 0 2331.000000 582.000000" role="img" aria-label="Как рождается форма"><g class="bc-hw-ink" transform="translate(0.000000,582.000000) scale(0.100000,-0.100000)"><path d="M1420 5650 c0 -5 14 -10 30 -10 17 0 30 5 30 10 0 6 -13 10 -30 10
 -16 0 -30 -4 -30 -10z"/>
 <path d="M9000 4640 c-122 -25 -294 -109 -325 -158 -90 -140 -135 -245 -135
 -314 0 -57 37 -20 105 102 25 47 58 98 73 114 30 31 122 76 156 76 12 0 31 7
@@ -6083,45 +6126,63 @@ l-38 -80 -119 -62 c-65 -34 -150 -73 -189 -88 -38 -14 -77 -33 -86 -41 -12
       </script>
     </section>
 
-    <!-- 3. Тёмный блок: 5 выставок слева + блок Валентина Атроша справа (на страницу кураторам) -->
+    <!-- 3. Тёмный блок: выровненный список 5 выставок слева + карточка Валентина Атроша справа -->
     <section class="tt-passpartout" aria-label="Выставки и досье автора">
       <div class="tt-s3-grid">
         <div class="tt-expos-wrap">
+          <p class="tt-expos-kicker">Выставки и конкурсы · 2026</p>
           <ul class="tt-expos-list">
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/united-by-art/">
-                <span class="tt-expos-name">Международная выставка-конкурс современного искусства «UNITED BY ART», Россия — Мексика</span>
-                <span class="tt-expos-sub">3-е место в номинации «Человек и его мир», раздел: скульптура</span>
-                <span class="tt-expos-meta">Москва, 2026</span>
+                <span class="tt-expos-place">Москва, 2026</span>
+                <span class="tt-expos-main">
+                  <span class="tt-expos-name">Международная выставка-конкурс современного искусства «UNITED BY ART», Россия — Мексика</span>
+                  <span class="tt-expos-sub">3-е место в номинации «Человек и его мир», раздел: скульптура</span>
+                </span>
+                <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/istanbul-festival/">
-                <span class="tt-expos-name">Диплом участника XXVII Международного фестиваля культуры и искусств</span>
-                <span class="tt-expos-meta">Стамбул, 2026</span>
+                <span class="tt-expos-place">Стамбул, 2026</span>
+                <span class="tt-expos-main">
+                  <span class="tt-expos-name">Диплом участника XXVII Международного фестиваля культуры и искусств</span>
+                </span>
+                <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/">
-                <span class="tt-expos-name">Участник Российской премии искусств, раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</span>
-                <span class="tt-expos-meta">Москва, «Гоголь Арт», 2026</span>
+                <span class="tt-expos-place">Москва, 2026</span>
+                <span class="tt-expos-main">
+                  <span class="tt-expos-name">Участник Российской премии искусств, раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</span>
+                  <span class="tt-expos-sub">«Гоголь Арт»</span>
+                </span>
+                <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/tryn-trava/">
-                <span class="tt-expos-name">3 работы вошли в основную экспозицию выставки «Трын*Трава. Современный русский стиль»</span>
-                <span class="tt-expos-meta">Москва, Музей-усадьба Муравьёвых-Апостолов, 2026</span>
+                <span class="tt-expos-place">Москва, 2026</span>
+                <span class="tt-expos-main">
+                  <span class="tt-expos-name">3 работы вошли в основную экспозицию выставки «Трын*Трава. Современный русский стиль»</span>
+                  <span class="tt-expos-sub">Музей-усадьба Муравьёвых-Апостолов</span>
+                </span>
+                <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/off-museum/">
-                <span class="tt-expos-name">Участник ярмарки современного искусства OFF MUSEUM ART FAIR</span>
-                <span class="tt-expos-meta">Минск, 2026</span>
+                <span class="tt-expos-place">Минск, 2026</span>
+                <span class="tt-expos-main">
+                  <span class="tt-expos-name">Участник ярмарки современного искусства OFF MUSEUM ART FAIR</span>
+                </span>
+                <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
           </ul>
           <div class="tt-expos-footer">
-            <a class="tt-link" href="/events/">Ближайшие события</a>
+            <a class="tt-link" href="/events/">Все выставки и события</a>
           </div>
         </div>
 
