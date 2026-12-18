@@ -4897,30 +4897,18 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     pointer-events: auto;
     font-family: 'Manrope', sans-serif !important;
     font-size: 12px !important;
-    font-weight: 300 !important;
-    line-height: 1.6 !important;
-    letter-spacing: 0.02em !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.04em !important;
     color: #FFFFFF !important;
     -webkit-text-fill-color: #FFFFFF !important;
     text-decoration: none !important;
-    padding-bottom: 1px;
+    border-bottom: 1px solid #B6452C !important;
+    padding-bottom: 3px !important;
   }
   #bc-toteme-main .tt-link::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: 1px;
-    background: currentColor;
-    transform: scaleX(1);
-    transform-origin: left center;
-    transition: transform 280ms ease;
-  }
-  #bc-toteme-main .tt-banner-card:hover .tt-link::after,
-  #bc-toteme-main .tt-video-section:hover .tt-link::after,
-  #bc-toteme-main .tt-passpartout:hover .tt-link::after {
-    transform: scaleX(0.65);
+    display: none !important;
+    content: none !important;
   }
 
   /* 3. СЕКЦИЯ 2: ВИДЕО ИЗ МАСТЕРСКОЙ (#161616, НА ДЕСКТОПЕ РАСКРЫВАЕТСЯ НА ВСЮ ШИРИНУ ПРИ СКРОЛЛЕ, НАДПИСЬ ВНУТРИ ВНИЗУ) */
@@ -4970,7 +4958,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   }
 
-  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — ВЫРОВНЕННАЯ ШВЕЙЦАРСКАЯ СЕТКА ВЫСТАВОК + КАРТОЧКА АВТОРА */
+  /* 4. СЕКЦИЯ 3: ТЁМНЫЙ БЛОК (#161616) — ВЫСТАВКИ БЕЗ ЛЕВОЙ КОЛОНКИ + КАРТОЧКА АВТОРА */
   #bc-toteme-main .tt-passpartout {
     background: #161616 !important;
     color: #F6F5F3 !important;
@@ -4985,7 +4973,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   #bc-toteme-main .tt-s3-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 420px);
+    grid-template-columns: minmax(0, 1.5fr) minmax(300px, 420px);
     gap: clamp(36px, 4.5vw, 72px);
     width: 100%;
     max-width: 1280px;
@@ -4995,16 +4983,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   #bc-toteme-main .tt-expos-wrap {
     width: 100%;
     min-width: 0;
-  }
-  #bc-toteme-main .tt-expos-kicker {
-    margin: 0 0 18px 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.14em !important;
-    text-transform: uppercase !important;
-    color: rgba(246, 245, 243, 0.48) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.48) !important;
   }
   #bc-toteme-main .tt-expos-list {
     list-style: none;
@@ -5017,31 +4995,20 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   #bc-toteme-main .tt-expos-row {
     display: grid;
-    grid-template-columns: 128px minmax(0, 1fr) 18px;
+    grid-template-columns: minmax(0, 1fr) 18px;
     align-items: baseline;
-    gap: 8px 24px;
+    gap: 8px 20px;
     padding: 20px 0;
     text-decoration: none !important;
     color: #F6F5F3 !important;
-    transition: opacity 220ms ease;
   }
-  #bc-toteme-main .tt-expos-row:hover {
+  #bc-toteme-main .tt-expos-row:hover .tt-expos-name {
     opacity: 0.72;
-  }
-  #bc-toteme-main .tt-expos-place {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.04em !important;
-    line-height: 1.5 !important;
-    color: rgba(246, 245, 243, 0.56) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.56) !important;
-    white-space: nowrap;
   }
   #bc-toteme-main .tt-expos-main {
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 5px;
     min-width: 0;
   }
   #bc-toteme-main .tt-expos-name {
@@ -5057,19 +5024,22 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     font-size: 13px !important;
     font-weight: 300 !important;
     line-height: 1.45 !important;
-    color: rgba(246, 245, 243, 0.68) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.68) !important;
+    color: rgba(246, 245, 243, 0.76) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.76) !important;
+  }
+  #bc-toteme-main .tt-expos-meta {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    line-height: 1.4 !important;
+    color: rgba(246, 245, 243, 0.56) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.56) !important;
   }
   #bc-toteme-main .tt-expos-arrow {
     font-family: 'Manrope', sans-serif !important;
     font-size: 13px !important;
-    color: rgba(246, 245, 243, 0.42) !important;
+    color: rgba(246, 245, 243, 0.45) !important;
     text-align: right;
-    transition: transform 220ms ease, color 220ms ease;
-  }
-  #bc-toteme-main .tt-expos-row:hover .tt-expos-arrow {
-    transform: translateX(3px);
-    color: #F6F5F3 !important;
   }
   #bc-toteme-main .tt-expos-footer {
     display: flex;
@@ -5109,10 +5079,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     object-fit: cover !important;
     object-position: center top !important;
     filter: grayscale(100%);
-    transition: transform 350ms ease;
-  }
-  #bc-toteme-main .tt-curator-card:hover .tt-curator-photo img {
-    transform: scale(1.03);
   }
   #bc-toteme-main .tt-curator-info {
     display: flex;
@@ -5150,10 +5116,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     -webkit-text-fill-color: #F6F5F3 !important;
     border-bottom: 1px solid #B6452C !important;
     padding-bottom: 4px !important;
-    transition: opacity 220ms ease;
-  }
-  #bc-toteme-main .tt-curator-card:hover .tt-curator-cta {
-    opacity: 0.72;
   }
 
   /* 5. ТЁПЛЫЙ МИНЕРАЛЬНЫЙ ФУТЕР #EFEDE8 ПОД ТЁМНЫМ БЛОКОМ */
@@ -5247,26 +5209,16 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       gap: 44px;
     }
     #bc-toteme-main .tt-expos-row {
-      grid-template-columns: 1fr 18px;
-      gap: 6px 12px;
       padding: 16px 0;
-    }
-    #bc-toteme-main .tt-expos-place {
-      grid-column: 1 / -1;
-      font-size: 12px !important;
-    }
-    #bc-toteme-main .tt-expos-main {
-      grid-column: 1;
-    }
-    #bc-toteme-main .tt-expos-arrow {
-      grid-column: 2;
-      align-self: start;
     }
     #bc-toteme-main .tt-expos-name {
       font-size: 15px !important;
     }
     #bc-toteme-main .tt-expos-sub {
       font-size: 13px !important;
+    }
+    #bc-toteme-main .tt-expos-meta {
+      font-size: 12px !important;
     }
     #bc-toteme-main .tt-curator-card {
       border-left: 0 !important;
@@ -5613,7 +5565,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <h1 class="tt-title">Скульптурные арт-объекты из сувеля берёзы</h1>
         </div>
         <div class="tt-banner-footer tt-banner-footer--center tt-footer-mob">
-          <h2 class="tt-title">В единственном экземпляре</h2>
+          <h2 class="tt-title">Единственный экземпляр</h2>
           <a class="tt-link" href="/works/">Смотреть всю коллекцию</a>
         </div>
       </article>
@@ -5627,7 +5579,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager" decoding="sync">
           </picture>
         </div>
-        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="В единственном экземпляре — Смотреть всю коллекцию"></a>
+        <a class="tt-banner-cover-link" href="/works/work-197/" aria-label="Единственный экземпляр — Смотреть всю коллекцию"></a>
         <div class="tt-banner-footer tt-banner-footer--center tt-footer-desk">
           <svg class="bc-hw-svg bc-hw-197" viewBox="0 0 1148.000000 625.000000" role="img" aria-label="№ 197"><g class="bc-hw-ink" transform="translate(0.000000,625.000000) scale(0.100000,-0.100000)"><path d="M5664 6068 c-3 -10 -12 -18 -21 -18 -9 0 -31 -16 -49 -36 -19 -19
 -34 -33 -34 -30 0 3 -17 -11 -38 -31 -21 -21 -61 -56 -90 -78 -28 -22 -51 -43
@@ -5735,7 +5687,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
 24 -29 35 -8 24 -42 25 -75 3z"/>
 <path d="M7549 238 c0 -7 -2 -25 -4 -40 -5 -35 7 -43 28 -20 27 29 26 66 0 70
 -14 2 -23 -2 -24 -10z"/></g></svg>
-          <h2 class="tt-title">В единственном экземпляре</h2>
+          <h2 class="tt-title">Единственный экземпляр</h2>
           <a class="tt-link" href="/works/">Смотреть всю коллекцию</a>
         </div>
         <div class="tt-banner-footer tt-banner-footer--center tt-footer-mob">
@@ -5856,9 +5808,9 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
         <video id="ttWorkshopVideo" autoplay loop muted playsinline preload="metadata" poster="/images/workshop/process-video-1-poster.webp?v=17f433de">
           <source src="/images/workshop/process-video-1-hd.mp4?v=17f433de" type="video/mp4">
         </video>
-        <a class="tt-banner-cover-link" href="/workshop/" aria-label="Из нароста — в скульптуру. Как рождается форма — В мастерскую"></a>
+        <a class="tt-banner-cover-link" href="/workshop/" aria-label="Из нароста — в скульптуру Как рождается форма — В мастерскую"></a>
         <div class="tt-banner-footer tt-banner-footer--center">
-          <h2 class="tt-title">Из нароста — в скульптуру.</h2>
+          <h2 class="tt-title">Из нароста — в скульптуру</h2>
           <svg class="bc-hw-svg bc-hw-forma" viewBox="0 0 2331.000000 582.000000" role="img" aria-label="Как рождается форма"><g class="bc-hw-ink" transform="translate(0.000000,582.000000) scale(0.100000,-0.100000)"><path d="M1420 5650 c0 -5 14 -10 30 -10 17 0 30 5 30 10 0 6 -13 10 -30 10
 -16 0 -30 -4 -30 -10z"/>
 <path d="M9000 4640 c-122 -25 -294 -109 -325 -158 -90 -140 -135 -245 -135
@@ -6126,56 +6078,53 @@ l-38 -80 -119 -62 c-65 -34 -150 -73 -189 -88 -38 -14 -77 -33 -86 -41 -12
       </script>
     </section>
 
-    <!-- 3. Тёмный блок: выровненный список 5 выставок слева + карточка Валентина Атроша справа -->
+    <!-- 3. Тёмный блок: 5 выставок слева (без левой колонки города/года) + карточка Атрош Валентин справа -->
     <section class="tt-passpartout" aria-label="Выставки и досье автора">
       <div class="tt-s3-grid">
         <div class="tt-expos-wrap">
-          <p class="tt-expos-kicker">Выставки и конкурсы · 2026</p>
           <ul class="tt-expos-list">
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/united-by-art/">
-                <span class="tt-expos-place">Москва, 2026</span>
                 <span class="tt-expos-main">
                   <span class="tt-expos-name">Международная выставка-конкурс современного искусства «UNITED BY ART», Россия — Мексика</span>
                   <span class="tt-expos-sub">3-е место в номинации «Человек и его мир», раздел: скульптура</span>
+                  <span class="tt-expos-meta">Москва, 2026</span>
                 </span>
                 <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/istanbul-festival/">
-                <span class="tt-expos-place">Стамбул, 2026</span>
                 <span class="tt-expos-main">
                   <span class="tt-expos-name">Диплом участника XXVII Международного фестиваля культуры и искусств</span>
+                  <span class="tt-expos-meta">Стамбул, 2026</span>
                 </span>
                 <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/">
-                <span class="tt-expos-place">Москва, 2026</span>
                 <span class="tt-expos-main">
-                  <span class="tt-expos-name">Участник Российской премии искусств, раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</span>
-                  <span class="tt-expos-sub">«Гоголь Арт»</span>
+                  <span class="tt-expos-name">Диплом участника Российской премии искусств, раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</span>
+                  <span class="tt-expos-meta">Москва, «Гоголь Арт», 2026</span>
                 </span>
                 <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/tryn-trava/">
-                <span class="tt-expos-place">Москва, 2026</span>
                 <span class="tt-expos-main">
                   <span class="tt-expos-name">3 работы вошли в основную экспозицию выставки «Трын*Трава. Современный русский стиль»</span>
-                  <span class="tt-expos-sub">Музей-усадьба Муравьёвых-Апостолов</span>
+                  <span class="tt-expos-meta">Москва, Музей-усадьба Муравьёвых-Апостолов, 2026</span>
                 </span>
                 <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li class="tt-expos-item">
               <a class="tt-expos-row" href="/events/off-museum/">
-                <span class="tt-expos-place">Минск, 2026</span>
                 <span class="tt-expos-main">
                   <span class="tt-expos-name">Участник ярмарки современного искусства OFF MUSEUM ART FAIR</span>
+                  <span class="tt-expos-meta">Минск, 2026</span>
                 </span>
                 <span class="tt-expos-arrow" aria-hidden="true">→</span>
               </a>
@@ -6186,7 +6135,7 @@ l-38 -80 -119 -62 c-65 -34 -150 -73 -189 -88 -38 -14 -77 -33 -86 -41 -12
           </div>
         </div>
 
-        <a class="tt-curator-card" href="/curators/" aria-label="Валентин Атрош — для кураторов">
+        <a class="tt-curator-card" href="/curators/" aria-label="Атрош Валентин — для кураторов">
           <div class="tt-curator-photo">
             <picture>
               <source srcset="/images/curators/curator-portrait.webp" type="image/webp">
@@ -6194,8 +6143,8 @@ l-38 -80 -119 -62 c-65 -34 -150 -73 -189 -88 -38 -14 -77 -33 -86 -41 -12
             </picture>
           </div>
           <div class="tt-curator-info">
-            <div class="tt-curator-name">Валентин Атрош</div>
-            <p class="tt-curator-bio">Член Белорусского союза мастеров (с 2022) и Евразийского Художественного Союза (с 2026). Работы живут в частных коллекциях 24 стран мира.</p>
+            <div class="tt-curator-name">Атрош Валентин</div>
+            <p class="tt-curator-bio">Скульптор, член Белорусского союза мастеров и Евразийского Художественного Союза. Минск, Беларусь.</p>
             <svg class="bc-hw-svg bc-hw-podpis bc-hw-reveal" viewBox="0 0 899.000000 788.000000" role="img" aria-label="Подпись Валентина Атроша"><g class="bc-hw-ink" transform="translate(0.000000,788.000000) scale(0.100000,-0.100000)"><path d="M4186 7711 c-3 -5 -15 -7 -26 -4 -40 11 -160 -102 -191 -178 -5 -14
 -21 -46 -34 -70 -51 -93 -145 -290 -145 -305 0 -22 -47 -119 -65 -134 -8 -7
 -15 -20 -15 -29 0 -9 -5 -22 -11 -28 -11 -11 -37 -69 -77 -168 -8 -22 -22 -48
