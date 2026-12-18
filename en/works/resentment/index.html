@@ -1475,6 +1475,63 @@ html body.page-contacts a.btn-tg-solid {
     --hw-delay: 0.2s;
   }
 </style>
+
+<style id="bc-inner-fixed-menu-only">
+  /* Внутренние страницы: шапка в самом верху (не листается), зафиксирована только кнопка Меню на прозрачном фоне */
+  html.bc-js body.bc-inner-nav,
+  html body.bc-inner-nav {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
+    padding-right: 84px !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+    position: fixed !important;
+    top: 14px !important;
+    right: clamp(16px, 2.2vw, 32px) !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    transition: color 180ms ease;
+    z-index: 2000005 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger.is-over-dark,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
+      padding-right: 34px !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+      top: 10px !important;
+      right: 16px !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav bc-home-header">
@@ -2604,6 +2661,39 @@ Presented as part of the 27th International Culture & Arts Festival, Istanbul, T
   }, { passive: true });
 
   updateScroll();
+})();
+</script>
+
+<script id="bc-menu-contrast-js">
+(function () {
+  var btn = document.querySelector('header.bc-nav button.bc-menu-trigger');
+  if (!btn) return;
+  var darks = document.querySelectorAll('.bw-v2-tg-banner, .ws-dark-triptych-band, .ev-v2-studio, .bc-visit-band');
+  if (!darks.length) return;
+  var ticking = false;
+  function check() {
+    ticking = false;
+    var rBtn = btn.getBoundingClientRect();
+    var cy = rBtn.top + rBtn.height / 2;
+    var overDark = false;
+    for (var i = 0; i < darks.length; i++) {
+      var r = darks[i].getBoundingClientRect();
+      if (cy >= r.top && cy <= r.bottom) {
+        overDark = true;
+        break;
+      }
+    }
+    btn.classList.toggle('is-over-dark', overDark);
+  }
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(check);
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  check();
 })();
 </script>
 </body>

@@ -1817,7 +1817,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     html body main#bc-workshop-v2 .ws-intro { padding-bottom: 64px !important; }
     html body main#bc-workshop-v2 .ws-dark-triptych-band,
     html body main#bc-workshop-v2 .ws-section {
-      padding-top: 64px !important;
+      padding-top: 0 !important;
       padding-bottom: 64px !important;
     }
     html body.bc-inner-nav main .geography-section {
@@ -3732,7 +3732,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   html body.bc-inner-nav main#bc-works-toteme {
     background: #EFEDE8 !important;
     background-color: #EFEDE8 !important;
-    padding-top: 72px !important;
+    padding-top: 0 !important;
     margin-top: 0 !important;
   }
   html body.bc-inner-nav main#bc-works-toteme .bw-v2-wrap {
@@ -4062,7 +4062,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   }
   @media (max-width: 767px) {
     html body.bc-inner-nav main#bc-works-toteme {
-      padding-top: 64px !important;
+      padding-top: 0 !important;
     }
     html body.bc-inner-nav main#bc-works-toteme .bw-v2-wrap {
       padding: 24px 16px 0 !important;
@@ -4094,6 +4094,63 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-inner {
       grid-template-columns: 1fr !important;
       gap: 20px !important;
+    }
+  }
+</style>
+
+<style id="bc-inner-fixed-menu-only">
+  /* Внутренние страницы: шапка в самом верху (не листается), зафиксирована только кнопка Меню на прозрачном фоне */
+  html.bc-js body.bc-inner-nav,
+  html body.bc-inner-nav {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
+    padding-right: 84px !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+    position: fixed !important;
+    top: 14px !important;
+    right: clamp(16px, 2.2vw, 32px) !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    transition: color 180ms ease;
+    z-index: 2000005 !important;
+  }
+  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger.is-over-dark,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
+      padding-right: 34px !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+      top: 10px !important;
+      right: 16px !important;
     }
   }
 </style>
@@ -4400,7 +4457,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           </a>
         </article>
 
-        <!-- 3 ряд: 248, 253, 254 (только подпись Продана) -->
+                <!-- 3 ряд: 248, 211, 212 (только подпись Продана) -->
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
           <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2">
             <div class="bw-v2-media bw-v2-media--nohover">
@@ -4413,9 +4470,10 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </article>
 
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 253 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-253.jpg">
-            <div class="bw-v2-media bw-v2-media--nohover">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-253.webp" type="image/webp"><img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="lazy"></picture>
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 211 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-211.jpg">
+            <div class="bw-v2-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-211.webp" type="image/webp"><img src="/images/works/work-211.jpg" alt="Скульптура из сувеля берёзы № 211" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-211-detail.webp" type="image/webp"><img src="/images/works/work-211-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-sold-tag">Продана</span>
@@ -4424,9 +4482,10 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </article>
 
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-254.jpg">
-            <div class="bw-v2-media bw-v2-media--nohover">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-254.webp" type="image/webp"><img src="/images/works/work-254.jpg" alt="Скульптура из сувеля берёзы № 254" loading="lazy"></picture>
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 212 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-212.jpg">
+            <div class="bw-v2-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-212.webp" type="image/webp"><img src="/images/works/work-212.jpg" alt="Скульптура из сувеля берёзы № 212" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-212-detail.webp" type="image/webp"><img src="/images/works/work-212-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-sold-tag">Продана</span>
@@ -5247,6 +5306,39 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   }, { passive: true });
 
   updateScroll();
+})();
+</script>
+
+<script id="bc-menu-contrast-js">
+(function () {
+  var btn = document.querySelector('header.bc-nav button.bc-menu-trigger');
+  if (!btn) return;
+  var darks = document.querySelectorAll('.bw-v2-tg-banner, .ws-dark-triptych-band, .ev-v2-studio, .bc-visit-band');
+  if (!darks.length) return;
+  var ticking = false;
+  function check() {
+    ticking = false;
+    var rBtn = btn.getBoundingClientRect();
+    var cy = rBtn.top + rBtn.height / 2;
+    var overDark = false;
+    for (var i = 0; i < darks.length; i++) {
+      var r = darks[i].getBoundingClientRect();
+      if (cy >= r.top && cy <= r.bottom) {
+        overDark = true;
+        break;
+      }
+    }
+    btn.classList.toggle('is-over-dark', overDark);
+  }
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(check);
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  check();
 })();
 </script>
 </body>
