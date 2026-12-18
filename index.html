@@ -3288,7 +3288,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 
   html body header.bc-nav.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
 
   html body header.bc-nav a:focus-visible,
@@ -4569,7 +4569,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     }
   }
   html body.page-home header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
   html body.page-home header.bc-nav.bc-home-header.is-open {
     transform: none !important;
@@ -6962,7 +6962,7 @@ m-1702 -5472 c0 -8 -18 -52 -39 -97 -21 -45 -54 -118 -72 -162 -18 -44 -36
       nav.classList.add('bc-nav--scrolled');
       if (!nav.classList.contains('is-open')) {
         if (y > lastY + 6) {
-          nav.classList.add('bc-nav--hidden');
+          nav.classList.remove('bc-nav--hidden');
         } else if (y < lastY - 6) {
           nav.classList.remove('bc-nav--hidden');
         }

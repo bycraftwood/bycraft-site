@@ -1095,7 +1095,7 @@ html body.page-contacts a.btn-tg-solid {
     content: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.is-open {
     transform: none !important;
@@ -2592,7 +2592,7 @@ Presented as part of the 27th International Culture & Arts Festival, Istanbul, T
       nav.classList.add('bc-nav--scrolled');
       if (!nav.classList.contains('is-open')) {
         if (y > lastY + 6) {
-          nav.classList.add('bc-nav--hidden');
+          nav.classList.remove('bc-nav--hidden');
         } else if (y < lastY - 6) {
           nav.classList.remove('bc-nav--hidden');
         }

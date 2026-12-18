@@ -2459,7 +2459,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   }
 
   html body header.bc-nav.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
 
   html body header.bc-nav a:focus-visible,
@@ -3729,7 +3729,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     content: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.is-open {
     transform: none !important;
@@ -4398,7 +4398,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <div class="pd-other-meta"><span>№&nbsp;197</span><span class="pd-other-status" style="color:#625B55;"><span class="pd-other-dot pd-other-dot--sold" aria-hidden="true"></span>ПРОДАНА</span></div>
         </a>
         <a class="pd-other-card" href="/works/work-192/">
-          <div class="pd-other-img"><picture><source srcset="/images/works/work-192.webp?v=2" type="image/webp"><img src="/images/works/work-192.jpg?v=2" alt="№ 192" loading="lazy"></picture></div>
+          <div class="pd-other-img"><picture><source srcset="/images/works/work-192.webp?v=3" type="image/webp"><img src="/images/works/work-192.jpg?v=3" alt="№ 192" loading="lazy"></picture></div>
           <div class="pd-other-meta"><span>№&nbsp;192</span><span class="pd-other-status" style="color:#625B55;"><span class="pd-other-dot pd-other-dot--sold" aria-hidden="true"></span>ПРОДАНА</span></div>
         </a>
     </div>
@@ -5121,7 +5121,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       nav.classList.add('bc-nav--scrolled');
       if (!nav.classList.contains('is-open')) {
         if (y > lastY + 6) {
-          nav.classList.add('bc-nav--hidden');
+          nav.classList.remove('bc-nav--hidden');
         } else if (y < lastY - 6) {
           nav.classList.remove('bc-nav--hidden');
         }

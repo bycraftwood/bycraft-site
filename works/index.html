@@ -2084,7 +2084,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   }
 
   html body header.bc-nav.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
 
   html body header.bc-nav a:focus-visible,
@@ -3315,7 +3315,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     content: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.is-open {
     transform: none !important;
@@ -3699,7 +3699,8 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 <style id="bc-works-toteme-style">
   /* === СТРАНИЦА «РАБОТЫ» НА ФОНЕ #EFEDE8 (КАК ПОДВАЛ), БЕЗ ПОЛОСЫ ПОД ШАПКОЙ === */
   html,
-  body.bc-inner-nav {
+  html body.bc-inner-nav,
+  html.bc-js body.bc-inner-nav {
     background: #EFEDE8 !important;
     background-color: #EFEDE8 !important;
     color: #161616 !important;
@@ -4337,9 +4338,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </article>
 
         <article class="bw-v2-card" data-cat="available">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-207.jpg?v=2">
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-207.jpg?v=3">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=2" type="image/webp"><img src="/images/works/work-207.jpg?v=2" alt="Скульптура из сувеля берёзы № 207" loading="eager"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=3" type="image/webp"><img src="/images/works/work-207.jpg?v=3" alt="Скульптура из сувеля берёзы № 207" loading="eager"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-207-detail.webp" type="image/webp"><img src="/images/works/work-207-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
@@ -4355,7 +4356,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
           <a href="/works/work-192/" class="bw-v2-card-link">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-192.webp?v=2" type="image/webp"><img src="/images/works/work-192.jpg?v=2" alt="Скульптура из сувеля берёзы № 192" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-192.webp?v=3" type="image/webp"><img src="/images/works/work-192.jpg?v=3" alt="Скульптура из сувеля берёзы № 192" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-192-detail.webp" type="image/webp"><img src="/images/works/work-192-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
@@ -4385,9 +4386,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </article>
 
         <article class="bw-v2-card" data-cat="available">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 208 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-208.jpg">
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 208 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-208.jpg?v=2">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp" type="image/webp"><img src="/images/works/work-208.jpg" alt="Скульптура из сувеля берёзы № 208" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp?v=2" type="image/webp"><img src="/images/works/work-208.jpg?v=2" alt="Скульптура из сувеля берёзы № 208" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-208-detail.webp" type="image/webp"><img src="/images/works/work-208-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
@@ -5224,7 +5225,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       nav.classList.add('bc-nav--scrolled');
       if (!nav.classList.contains('is-open')) {
         if (y > lastY + 6) {
-          nav.classList.add('bc-nav--hidden');
+          nav.classList.remove('bc-nav--hidden');
         } else if (y < lastY - 6) {
           nav.classList.remove('bc-nav--hidden');
         }

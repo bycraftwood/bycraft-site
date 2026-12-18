@@ -2549,7 +2549,7 @@ html body.bc-inner-nav main section.ex-v2 .ex-v2-tabs--4 {
   }
 
   html body header.bc-nav.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
 
   html body header.bc-nav a:focus-visible,
@@ -3819,7 +3819,7 @@ html body.bc-inner-nav main section.ex-v2 .ex-v2-tabs--4 {
     content: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--hidden:not(.is-open) {
-    transform: translateY(-100%) !important;
+    transform: none !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header.is-open {
     transform: none !important;
@@ -5310,7 +5310,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       nav.classList.add('bc-nav--scrolled');
       if (!nav.classList.contains('is-open')) {
         if (y > lastY + 6) {
-          nav.classList.add('bc-nav--hidden');
+          nav.classList.remove('bc-nav--hidden');
         } else if (y < lastY - 6) {
           nav.classList.remove('bc-nav--hidden');
         }
