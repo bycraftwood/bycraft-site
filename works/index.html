@@ -2079,7 +2079,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     background-color: rgba(247, 246, 242, 0.9) !important;
     -webkit-backdrop-filter: blur(12px) !important;
     backdrop-filter: blur(12px) !important;
-    border-bottom: 1px solid rgba(26, 25, 24, 0.08) !important;
+    border-bottom: 0 !important;
     box-shadow: none !important;
   }
 
@@ -3557,396 +3557,6 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   }
 </style>
 
-<style id="bc-works-toteme-style">
-  /* === СТРАНИЦА «РАБОТЫ» В СТИЛЕ НОВОЙ ГЛАВНОЙ === */
-  html,
-  body.bc-inner-nav {
-    background: #FAFAFA !important;
-    background-color: #FAFAFA !important;
-    color: #161616 !important;
-  }
-
-  /* Убираем любую бежевую полосу / линию под шапкой */
-  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header,
-  html body.bc-inner-nav header.bc-nav.bc-home-header,
-  html body.bc-inner-nav header.bc-nav.bc-home-header.is-scrolled,
-  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--scrolled {
-    background: #FAFAFA !important;
-    background-color: #FAFAFA !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
-    border: 0 !important;
-    border-top: 0 !important;
-    border-bottom: 0 !important;
-    box-shadow: none !important;
-    outline: 0 !important;
-  }
-
-  html body.bc-inner-nav main#bc-works-toteme {
-    background: #FAFAFA !important;
-    padding-top: 72px !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-wrap {
-    width: 100% !important;
-    max-width: 1440px !important;
-    margin: 0 auto !important;
-    padding: clamp(32px, 4vw, 56px) clamp(16px, 4vw, 64px) 0 !important;
-    box-sizing: border-box !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-head {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: flex-end !important;
-    justify-content: space-between !important;
-    gap: 12px 32px !important;
-    padding: 0 0 28px !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme h1.bw-v2-title {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: clamp(26px, 2.6vw, 34px) !important;
-    line-height: 1.2 !important;
-    letter-spacing: -0.01em !important;
-    color: #161616 !important;
-    margin: 0 0 10px 0 !important;
-    background: none !important;
-    border: 0 !important;
-    padding: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-lead {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: 14px !important;
-    line-height: 1.55 !important;
-    color: #625B55 !important;
-    margin: 0 !important;
-    max-width: 56ch !important;
-  }
-
-  /* Фильтр и плоский переключатель валюты (активная валюта BYN цвет #B6452C) */
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-filterbar {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 12px 24px !important;
-    min-height: 52px !important;
-    border-top: 1px solid #E5E2DC !important;
-    border-bottom: 1px solid #E5E2DC !important;
-    padding: 0 !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tabs {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: stretch !important;
-    gap: 6px 24px !important;
-    min-height: 50px !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab {
-    display: inline-flex !important;
-    align-items: center !important;
-    background: transparent !important;
-    border: 0 !important;
-    border-bottom: 1px solid transparent !important;
-    border-radius: 0 !important;
-    padding: 12px 0 !important;
-    margin: 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
-    font-weight: 300 !important;
-    color: #625B55 !important;
-    text-decoration: none !important;
-    cursor: pointer !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab:hover,
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab.is-active {
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab.is-active {
-    font-weight: 500 !important;
-    border-bottom-color: #161616 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bc-curr-switch--pill {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 10px !important;
-    background: transparent !important;
-    border: 0 !important;
-    padding: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bc-curr-label {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.08em !important;
-    color: #8A847E !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bc-curr-seg {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 10px !important;
-    background: transparent !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn {
-    background: transparent !important;
-    border: 0 !important;
-    border-bottom: 1px solid transparent !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    padding: 4px 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.06em !important;
-    color: rgba(22, 22, 22, 0.52) !important;
-    cursor: pointer !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn[data-bc-curr="BYN"] {
-    color: #B6452C !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
-    color: #B6452C !important;
-    font-weight: 600 !important;
-    border-bottom-color: #B6452C !important;
-  }
-
-  /* Чистая галерейная сетка + смена фото на второе при наведении */
-  html body.bc-inner-nav main#bc-works-toteme .works-six-grid.bw-v2-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 44px 20px !important;
-    margin: 36px 0 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    width: 100% !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card {
-    display: flex !important;
-    flex-direction: column !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    border: 0 !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    min-width: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link {
-    display: block !important;
-    text-decoration: none !important;
-    color: inherit !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media {
-    position: relative !important;
-    width: 100% !important;
-    aspect-ratio: 4 / 5 !important;
-    overflow: hidden !important;
-    background: #EBEAE8 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media picture,
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media img {
-    position: absolute !important;
-    inset: 0 !important;
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    max-height: none !important;
-    object-fit: cover !important;
-    object-position: center !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media .bw-v2-pic-main img {
-    transition: transform 550ms cubic-bezier(.2, .7, .2, 1) !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media .bw-v2-pic-hover {
-    opacity: 0 !important;
-    z-index: 2 !important;
-    transition: opacity 380ms ease !important;
-    pointer-events: none !important;
-  }
-  @media (hover: hover) {
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link:hover .bw-v2-media .bw-v2-pic-hover {
-      opacity: 1 !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link:hover .bw-v2-media--nohover .bw-v2-pic-main img {
-      transform: scale(1.02) !important;
-    }
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
-    padding: 12px 0 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 4px !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-meta-row {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: baseline !important;
-    justify-content: space-between !important;
-    gap: 4px 12px !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme h3.bw-v2-name {
-    margin: 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 400 !important;
-    line-height: 1.35 !important;
-    letter-spacing: 0 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 6px !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail-dot {
-    width: 5px !important;
-    height: 5px !important;
-    border-radius: 50% !important;
-    background: #B6452C !important;
-    flex-shrink: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-sold-tag {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 300 !important;
-    color: #8A847E !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-price {
-    margin: 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-dims {
-    margin: 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 300 !important;
-    color: #625B55 !important;
-  }
-
-  /* Тёмный баннер Telegram в точном цвете Главной #161616 */
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-banner {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 72px 0 0 !important;
-    padding: clamp(56px, 6vw, 96px) clamp(16px, 4vw, 64px) !important;
-    background: #161616 !important;
-    background-color: #161616 !important;
-    color: #F6F5F3 !important;
-    display: block !important;
-    box-sizing: border-box !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-inner {
-    max-width: 1312px !important;
-    margin: 0 auto !important;
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) auto !important;
-    align-items: end !important;
-    gap: 28px 48px !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-left,
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-right {
-    padding: 0 !important;
-    border: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-kicker {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.12em !important;
-    text-transform: uppercase !important;
-    color: rgba(246, 245, 243, 0.58) !important;
-    -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
-    margin: 0 0 12px !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme h2.bw-v2-tg-title {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: clamp(20px, 2vw, 26px) !important;
-    line-height: 1.35 !important;
-    color: #F6F5F3 !important;
-    -webkit-text-fill-color: #F6F5F3 !important;
-    max-width: 38ch !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme a.bw-v2-tg-link {
-    position: relative !important;
-    display: inline-block !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
-    font-weight: 300 !important;
-    letter-spacing: 0.02em !important;
-    color: #F6F5F3 !important;
-    -webkit-text-fill-color: #F6F5F3 !important;
-    text-decoration: none !important;
-    padding-bottom: 3px !important;
-    border-bottom: 1px solid #B6452C !important;
-    white-space: nowrap !important;
-  }
-
-  /* Тёплый минеральный подвал #EFEDE8 как на Главной */
-  html body.bc-inner-nav footer.site-footer {
-    background: #EFEDE8 !important;
-    background-color: #EFEDE8 !important;
-    border-top: 1px solid #DDD8CE !important;
-  }
-
-  /* Планшет и телефон: 2 колонки как в каталоге Toteme */
-  @media (max-width: 1024px) {
-    html body.bc-inner-nav main#bc-works-toteme .works-six-grid.bw-v2-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 32px 14px !important;
-    }
-  }
-  @media (max-width: 767px) {
-    html body.bc-inner-nav main#bc-works-toteme {
-      padding-top: 64px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-wrap {
-      padding: 24px 16px 0 !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tabs {
-      gap: 4px 16px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab {
-      font-size: 12px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .works-six-grid.bw-v2-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 28px 10px !important;
-      margin-top: 24px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme h3.bw-v2-name,
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-price {
-      font-size: 13px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail,
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-sold-tag,
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-dims {
-      font-size: 11px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-banner {
-      margin-top: 56px !important;
-      padding: 48px 16px !important;
-    }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-inner {
-      grid-template-columns: 1fr !important;
-      gap: 20px !important;
-    }
-  }
-</style>
-
 <style id="bc-hw-style">
   /* === ЖИВОЕ ПЕРО (РЕАЛЬНЫЙ ВЕКТОРНЫЙ ПОЧЕРК ВАЛЕНТИНА) === */
   .bc-hw-svg {
@@ -4083,6 +3693,407 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     margin-left: auto;
     --hw-dur: 2.4s;
     --hw-delay: 0.2s;
+  }
+</style>
+
+<style id="bc-works-toteme-style">
+  /* === СТРАНИЦА «РАБОТЫ» НА ФОНЕ #EFEDE8 (КАК ПОДВАЛ), БЕЗ ПОЛОСЫ ПОД ШАПКОЙ === */
+  html,
+  body.bc-inner-nav {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    color: #161616 !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  /* Шапка сливается с #EFEDE8 без рамок, теней и бежевых полос */
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-scrolled,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.bc-nav--scrolled {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+    outline: 0 !important;
+  }
+  html.bc-js body.bc-inner-nav header.bc-nav.bc-home-header.is-open,
+  html body.bc-inner-nav header.bc-nav.bc-home-header.is-open {
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  html body.bc-inner-nav main#bc-works-toteme {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    padding-top: 72px !important;
+    margin-top: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-wrap {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: clamp(32px, 4vw, 56px) clamp(16px, 4vw, 64px) 0 !important;
+    box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-head {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+    gap: 12px 32px !important;
+    padding: 0 0 28px !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme h1.bw-v2-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(26px, 2.6vw, 34px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.01em !important;
+    color: #161616 !important;
+    margin: 0 0 10px 0 !important;
+    background: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-lead {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    color: #625B55 !important;
+    margin: 0 !important;
+    max-width: 56ch !important;
+  }
+
+  /* Фильтр и плоский переключатель валюты (BYN цвет #B6452C) */
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-filterbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px 24px !important;
+    min-height: 52px !important;
+    border-top: 1px solid #D8D3C8 !important;
+    border-bottom: 1px solid #D8D3C8 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tabs {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    gap: 6px 24px !important;
+    min-height: 50px !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab {
+    display: inline-flex !important;
+    align-items: center !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid transparent !important;
+    border-radius: 0 !important;
+    padding: 12px 0 !important;
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab:hover,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab.is-active {
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab.is-active {
+    font-weight: 500 !important;
+    border-bottom-color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bc-curr-switch--pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bc-curr-label {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.08em !important;
+    color: #8A847E !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bc-curr-seg {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn {
+    background: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 4px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.06em !important;
+    color: rgba(22, 22, 22, 0.52) !important;
+    cursor: pointer !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn[data-bc-curr="BYN"] {
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+    font-weight: 600 !important;
+    border-bottom-color: #B6452C !important;
+  }
+
+  /* Чистая галерейная сетка без рамок, наклеек и кнопок + второе фото при наведении */
+  html body.bc-inner-nav main#bc-works-toteme .works-six-grid.bw-v2-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 44px 20px !important;
+    margin: 36px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    width: 100% !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card {
+    display: flex !important;
+    flex-direction: column !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link {
+    display: block !important;
+    text-decoration: none !important;
+    color: inherit !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media {
+    position: relative !important;
+    width: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media picture,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media .bw-v2-pic-main img {
+    transition: transform 550ms cubic-bezier(.2, .7, .2, 1) !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-media .bw-v2-pic-hover {
+    opacity: 0 !important;
+    z-index: 2 !important;
+    transition: opacity 380ms ease !important;
+    pointer-events: none !important;
+  }
+  @media (hover: hover) {
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link:hover .bw-v2-media .bw-v2-pic-hover {
+      opacity: 1 !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link:hover .bw-v2-media--nohover .bw-v2-pic-main img {
+      transform: scale(1.02) !important;
+    }
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
+    padding: 12px 0 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-meta-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    gap: 4px 12px !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme h3.bw-v2-name {
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    line-height: 1.35 !important;
+    letter-spacing: 0 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    flex-shrink: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-sold-tag {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-price {
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-dims {
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+  }
+
+  /* Тёмный баннер Telegram в точном цвете Главной #161616 */
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-banner {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 72px 0 0 !important;
+    padding: clamp(56px, 6vw, 96px) clamp(16px, 4vw, 64px) !important;
+    background: #161616 !important;
+    background-color: #161616 !important;
+    color: #F6F5F3 !important;
+    display: block !important;
+    box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-inner {
+    max-width: 1312px !important;
+    margin: 0 auto !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: end !important;
+    gap: 28px 48px !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-left,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-right {
+    padding: 0 !important;
+    border: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-kicker {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: rgba(246, 245, 243, 0.58) !important;
+    -webkit-text-fill-color: rgba(246, 245, 243, 0.58) !important;
+    margin: 0 0 12px !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme h2.bw-v2-tg-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(20px, 2vw, 26px) !important;
+    line-height: 1.35 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    max-width: 38ch !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme a.bw-v2-tg-link {
+    position: relative !important;
+    display: inline-block !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    letter-spacing: 0.02em !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    text-decoration: none !important;
+    padding-bottom: 3px !important;
+    border-bottom: 1px solid #B6452C !important;
+    white-space: nowrap !important;
+  }
+
+  /* Тёплый минеральный подвал #EFEDE8 */
+  html body.bc-inner-nav footer.site-footer {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    border-top: 1px solid #DDD8CE !important;
+  }
+
+  /* Планшет и телефон: 2 колонки */
+  @media (max-width: 1024px) {
+    html body.bc-inner-nav main#bc-works-toteme .works-six-grid.bw-v2-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 32px 14px !important;
+    }
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main#bc-works-toteme {
+      padding-top: 64px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-wrap {
+      padding: 24px 16px 0 !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tabs {
+      gap: 4px 16px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab {
+      font-size: 12px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .works-six-grid.bw-v2-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 28px 10px !important;
+      margin-top: 24px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme h3.bw-v2-name,
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-price {
+      font-size: 13px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail,
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-sold-tag,
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-dims {
+      font-size: 11px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-banner {
+      margin-top: 56px !important;
+      padding: 48px 16px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-tg-inner {
+      grid-template-columns: 1fr !important;
+      gap: 20px !important;
+    }
   }
 </style>
 </head>
@@ -4274,9 +4285,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       <div class="bw-v2-filterbar" role="region" aria-label="Фильтр коллекции">
         <nav class="bw-v2-tabs" aria-label="Статус работы">
           <button type="button" class="bw-v2-tab is-active" data-status="all" aria-pressed="true">Все (9)</button>
-          <button type="button" class="bw-v2-tab" data-status="available" aria-pressed="false"><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:#B6452C;margin-right:6px;vertical-align:middle;" aria-hidden="true"></span>Доступны к покупке (1)</button>
+          <button type="button" class="bw-v2-tab" data-status="available" aria-pressed="false"><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:#B6452C;margin-right:6px;vertical-align:middle;" aria-hidden="true"></span>Доступны к покупке (3)</button>
           <a class="bw-v2-tab" href="/works/exhibitions/">Выставочные (5)</a>
-          <button type="button" class="bw-v2-tab" data-status="archive" aria-pressed="false">Архив (8)</button>
+          <button type="button" class="bw-v2-tab" data-status="archive" aria-pressed="false">Архив (6)</button>
         </nav>
 
         <div class="bc-curr-bar bc-curr-bar--works">
@@ -4292,7 +4303,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       </div>
 
       <div class="works-six-grid bw-v2-grid">
-        <!-- 1 ряд: 200, 197, 208 -->
+        <!-- 1 ряд: 200, 197, 207 -->
         <article class="bw-v2-card" data-cat="available">
           <a href="/works/work-200/" class="bw-v2-card-link">
             <div class="bw-v2-media">
@@ -4325,22 +4336,22 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           </a>
         </article>
 
-        <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 208 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-208.jpg">
+        <article class="bw-v2-card" data-cat="available">
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-207.jpg?v=2">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp" type="image/webp"><img src="/images/works/work-208.jpg" alt="Скульптура из сувеля берёзы № 208" loading="eager"></picture>
-              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-208-detail.webp" type="image/webp"><img src="/images/works/work-208-detail.jpg" alt="" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=2" type="image/webp"><img src="/images/works/work-207.jpg?v=2" alt="Скульптура из сувеля берёзы № 207" loading="eager"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-207-detail.webp" type="image/webp"><img src="/images/works/work-207-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
               <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;208</h3>
-                <span class="bw-v2-sold-tag">Продана</span>
+                <h3 class="bw-v2-name">Работа №&nbsp;207</h3>
+                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
               </div>
             </div>
           </a>
         </article>
 
-        <!-- 2 ряд: 192, 188, 207 -->
+        <!-- 2 ряд: 192, 188, 208 -->
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
           <a href="/works/work-192/" class="bw-v2-card-link">
             <div class="bw-v2-media">
@@ -4373,26 +4384,29 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           </a>
         </article>
 
-        <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-207.jpg?v=2">
+        <article class="bw-v2-card" data-cat="available">
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 208 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-208.jpg">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=2" type="image/webp"><img src="/images/works/work-207.jpg?v=2" alt="Скульптура из сувеля берёзы № 207" loading="lazy"></picture>
-              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-207-detail.webp" type="image/webp"><img src="/images/works/work-207-detail.jpg" alt="" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp" type="image/webp"><img src="/images/works/work-208.jpg" alt="Скульптура из сувеля берёзы № 208" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-208-detail.webp" type="image/webp"><img src="/images/works/work-208-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
               <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;207</h3>
-                <span class="bw-v2-sold-tag">Продана</span>
+                <h3 class="bw-v2-name">Работа №&nbsp;208</h3>
+                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
               </div>
             </div>
           </a>
         </article>
 
-        <!-- 3 ряд: 248, 253, 254 (подписи Работа № ... убраны) -->
+        <!-- 3 ряд: 248, 253, 254 (только подпись Продана) -->
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
           <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2">
             <div class="bw-v2-media bw-v2-media--nohover">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-248.webp?v=2" type="image/webp"><img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="lazy"></picture>
+            </div>
+            <div class="bw-v2-caption">
+              <span class="bw-v2-sold-tag">Продана</span>
             </div>
           </a>
         </article>
@@ -4402,6 +4416,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media bw-v2-media--nohover">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-253.webp" type="image/webp"><img src="/images/works/work-253.jpg" alt="Скульптура из сувеля берёзы № 253" loading="lazy"></picture>
             </div>
+            <div class="bw-v2-caption">
+              <span class="bw-v2-sold-tag">Продана</span>
+            </div>
           </a>
         </article>
 
@@ -4409,6 +4426,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 254 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-254.jpg">
             <div class="bw-v2-media bw-v2-media--nohover">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-254.webp" type="image/webp"><img src="/images/works/work-254.jpg" alt="Скульптура из сувеля берёзы № 254" loading="lazy"></picture>
+            </div>
+            <div class="bw-v2-caption">
+              <span class="bw-v2-sold-tag">Продана</span>
             </div>
           </a>
         </article>
