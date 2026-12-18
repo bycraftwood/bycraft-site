@@ -351,13 +351,13 @@ html body.page-contacts a.btn-tg-solid {
   .bc-hw-svg.bc-hw-reveal:not(.is-hw-done) .bc-hw-ink {
     clip-path: inset(0 100% 0 0);
     -webkit-clip-path: inset(0 100% 0 0);
-    fill-opacity: 0.35;
+    fill-opacity: 0.3;
     stroke-opacity: 1;
   }
   .bc-hw-svg.bc-hw-reveal.is-hw-active .bc-hw-ink {
     animation:
-      bcHwSweep var(--hw-dur, 1.25s) cubic-bezier(0.22, 0.61, 0.36, 1) var(--hw-delay, 0.08s) forwards,
-      bcHwInk var(--hw-dur, 1.25s) ease var(--hw-delay, 0.08s) forwards;
+      bcHwSweep var(--hw-dur, 2.8s) cubic-bezier(0.22, 0.55, 0.36, 1) var(--hw-delay, 0.12s) forwards,
+      bcHwInk var(--hw-dur, 2.8s) ease var(--hw-delay, 0.12s) forwards;
   }
   @keyframes bcHwSweep {
     from {
@@ -371,12 +371,12 @@ html body.page-contacts a.btn-tg-solid {
   }
   @keyframes bcHwInk {
     0% {
-      fill-opacity: 0.25;
+      fill-opacity: 0.2;
       stroke-opacity: 1;
     }
-    70% {
-      fill-opacity: 0.92;
-      stroke-opacity: 0.65;
+    80% {
+      fill-opacity: 0.9;
+      stroke-opacity: 0.7;
     }
     100% {
       fill-opacity: 1;
@@ -393,33 +393,37 @@ html body.page-contacts a.btn-tg-solid {
     }
   }
 
-  /* Размеры и размещение рукописных элементов */
+  /* Логотип Bycraft в 2 раза крупнее (60px десктоп, 48px мобильный) и медленнее */
   header.bc-nav.bc-home-header .bc-nav__brand {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    padding: 4px 0 !important;
+    padding: 0 !important;
   }
   header.bc-nav.bc-home-header .bc-hw-logo {
-    height: 30px;
-    max-width: 136px;
+    height: 60px;
+    max-width: 280px;
     width: auto;
+    --hw-dur: 2.6s;
+    --hw-delay: 0.15s;
   }
   @media (max-width: 767px) {
     header.bc-nav.bc-home-header .bc-hw-logo {
-      height: 24px !important;
-      max-width: 110px !important;
+      height: 48px !important;
+      max-width: 165px !important;
     }
   }
 
-  /* На Главной: №197, Как рождается форма, Подпись */
+  /* На Главной: №197 в 2 раза крупнее, Как рождается форма и Подпись — медленное перо */
   #bc-toteme-main .bc-hw-197 {
-    height: 32px;
+    height: 64px;
     width: auto;
-    max-width: 130px;
+    max-width: 260px;
     color: #FFFFFF;
     filter: drop-shadow(0 1px 6px rgba(0, 0, 0, 0.32));
-    margin-bottom: 2px;
+    margin-bottom: 6px;
+    --hw-dur: 2.4s;
+    --hw-delay: 0.25s;
   }
   #bc-toteme-main .bc-hw-forma {
     width: min(82vw, 430px);
@@ -428,6 +432,8 @@ html body.page-contacts a.btn-tg-solid {
     color: #FFFFFF;
     filter: drop-shadow(0 1px 8px rgba(0, 0, 0, 0.38));
     margin: 2px 0;
+    --hw-dur: 3.4s;
+    --hw-delay: 0.15s;
   }
   #bc-toteme-main .bc-hw-podpis {
     height: 54px;
@@ -435,10 +441,14 @@ html body.page-contacts a.btn-tg-solid {
     max-width: 150px;
     color: #F6F5F3;
     margin: 0 0 14px 0;
+    --hw-dur: 2.8s;
+    --hw-delay: 0.15s;
   }
   @media (max-width: 767px) {
     #bc-toteme-main .bc-hw-197 {
-      height: 28px;
+      height: 56px;
+      max-width: 220px;
+      margin-bottom: 6px;
     }
     #bc-toteme-main .bc-hw-forma {
       width: min(84vw, 310px);
@@ -456,6 +466,8 @@ html body.page-contacts a.btn-tg-solid {
     max-width: 120px;
     color: #1A1918;
     margin-left: auto;
+    --hw-dur: 2.4s;
+    --hw-delay: 0.2s;
   }
 </style>
 </head>
