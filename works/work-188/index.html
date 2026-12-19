@@ -4110,6 +4110,38 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   }
 </style>
 
+
+
+<style id="bc-footer-unified-patch">
+  /* Единый подвал на всех страницах: заголовки #B6452C + рукописный Bycraft */
+  html body footer.site-footer .footer-col-title {
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+  }
+  html body footer.site-footer a.footer-brand {
+    display: inline-block !important;
+    padding: 0 !important;
+    text-decoration: none !important;
+    background: none !important;
+  }
+  html body footer.site-footer .bc-hw-footer-logo {
+    height: 44px !important;
+    width: auto !important;
+    max-width: 180px !important;
+    color: #1A1918 !important;
+    display: block !important;
+  }
+  html body footer.site-footer .bc-hw-footer-logo .bc-hw-ink {
+    fill: currentColor !important;
+    stroke: none !important;
+  }
+  @media (max-width: 767px) {
+    html body footer.site-footer .bc-hw-footer-logo {
+      height: 36px !important;
+      max-width: 150px !important;
+    }
+  }
+</style>
 <style id="bc-inner-fixed-menu-only">
   /* Внутренние страницы: шапка вверху, Меню фиксируется ТОЛЬКО на мобильном, язык на мобильном внутри меню */
   html.bc-js body.bc-inner-nav,
@@ -4201,6 +4233,10 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       padding: 6px 0 !important;
     }
   }
+  html, body {
+    overflow-x: clip !important;
+  }
+  header.bc-nav.bc-home-header, header.bc-nav.bc-home-header .bc-home-header__right { transform: none !important; filter: none !important; }
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -4367,7 +4403,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <li><a href="/works/">Работы</a></li>
         <li><a href="/workshop/">Мастерская</a></li>
         <li><a href="/events/">События</a></li>
-        <li><a href="/designers/">Дизайнерам интерьеров</a></li>
+        <li><a href="/designers/">Дизайнерам</a></li>
         <li><a href="/curators/">Кураторам</a></li>
         <li><a href="/contacts/">Контакты</a></li>
       </ul>
