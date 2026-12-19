@@ -3767,10 +3767,10 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     font-family: 'Manrope', sans-serif !important;
     font-weight: 300 !important;
     font-size: 14px !important;
-    line-height: 1.55 !important;
+    line-height: 1.6 !important;
     color: #625B55 !important;
     margin: 0 !important;
-    max-width: 56ch !important;
+    max-width: 68ch !important;
   }
 
   /* Фильтр и плоский переключатель валюты (BYN цвет #B6452C) */
@@ -3877,7 +3877,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     width: 100% !important;
   }
   html body.bc-inner-nav main#bc-works-toteme .bw-v2-card {
-    display: flex !important;
+    display: flex;
     flex-direction: column !important;
     background: transparent !important;
     background-color: transparent !important;
@@ -3885,6 +3885,10 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     padding: 0 !important;
     margin: 0 !important;
     min-width: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card[hidden],
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card[style*="none"] {
+    display: none !important;
   }
   html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link {
     display: block !important;
@@ -4069,6 +4073,15 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     }
     html body.bc-inner-nav main#bc-works-toteme .bw-v2-tabs {
       gap: 4px 16px !important;
+      width: 100% !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bc-curr-bar--works {
+      width: 100% !important;
+      display: flex !important;
+      justify-content: flex-end !important;
+      align-items: center !important;
+      padding: 8px 0 !important;
+      margin: 0 !important;
     }
     html body.bc-inner-nav main#bc-works-toteme .bw-v2-tab {
       font-size: 12px !important;
@@ -4099,7 +4112,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
 </style>
 
 <style id="bc-inner-fixed-menu-only">
-  /* Внутренние страницы: шапка в самом верху (не листается), зафиксирована только кнопка Меню на прозрачном фоне */
+  /* Внутренние страницы: шапка вверху, Меню фиксируется ТОЛЬКО на мобильном, язык на мобильном внутри меню */
   html.bc-js body.bc-inner-nav,
   html body.bc-inner-nav {
     padding-top: 0 !important;
@@ -4126,31 +4139,67 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     overflow: visible !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
-    padding-right: 84px !important;
+    padding-right: 0 !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
-    position: fixed !important;
-    top: 14px !important;
-    right: clamp(16px, 2.2vw, 32px) !important;
+    position: static !important;
     background: transparent !important;
     background-color: transparent !important;
     color: #161616 !important;
     -webkit-text-fill-color: #161616 !important;
-    transition: color 180ms ease;
-    z-index: 2000005 !important;
   }
-  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger.is-over-dark,
   html body.bc-inner-nav header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+    position: fixed !important;
+    top: 14px !important;
+    right: clamp(16px, 2.2vw, 32px) !important;
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
+    z-index: 2000005 !important;
+  }
+  #bc-menu .bc-lang--mobile {
+    display: none !important;
   }
   @media (max-width: 767px) {
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right .bc-lang {
+      display: none !important;
+    }
     html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
-      padding-right: 34px !important;
+      padding-right: 0 !important;
     }
     html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+      position: fixed !important;
       top: 10px !important;
       right: 16px !important;
+      transition: color 180ms ease;
+      z-index: 2000005 !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger.is-over-dark,
+    html body.bc-inner-nav header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+      top: 10px !important;
+      right: 16px !important;
+      color: #F6F5F3 !important;
+      -webkit-text-fill-color: #F6F5F3 !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 14px !important;
+      letter-spacing: 0.08em !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile a {
+      color: rgba(246, 245, 243, 0.6) !important;
+      -webkit-text-fill-color: rgba(246, 245, 243, 0.6) !important;
+      text-decoration: none !important;
+      padding: 6px 0 !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile [aria-current] {
+      color: #F6F5F3 !important;
+      -webkit-text-fill-color: #F6F5F3 !important;
+      font-weight: 600 !important;
+      border-bottom: 1px solid #B6452C !important;
+      padding: 6px 0 !important;
     }
   }
 </style>
@@ -4323,6 +4372,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <li><a href="/curators/">Кураторам</a></li>
         <li><a href="/contacts/">Контакты</a></li>
       </ul>
+      <div class="bc-lang bc-lang--mobile" role="group" aria-label="Язык / Language">
+      <a href="/en/works/" hreflang="en" lang="en" aria-label="English version">EN</a><span class="bc-lang__sep" aria-hidden="true">/</span><span aria-current="true" lang="ru">RU</span>
+    </div>
       <div class="bc-overlay-socials">
         <a href="https://t.me/bycraft" target="_blank" rel="noopener">Telegram-канал ↗</a>
         <a href="https://www.instagram.com/bycraft.by/" target="_blank" rel="noopener">Instagram ↗</a>
@@ -4335,8 +4387,8 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <div class="bw-v2-wrap">
       <div class="bw-v2-head">
         <div>
-          <h1 class="bw-v2-title">Коллекция</h1>
-          <p class="bw-v2-lead">Каждая работа создаётся в единственном экземпляре.</p>
+          <h1 class="bw-v2-title">Создано природой. Завершено человеком</h1>
+          <p class="bw-v2-lead">Каждая работа создаётся из уникального берёзового сувеля и существует в единственном экземпляре — Природу невозможно заказать. Вы можете обладать только тем, что уже родилось в диалоге стихии и мастера. Единственный способ стать владельцем объекта — выбрать его из текущей коллекции.</p>
         </div>
       </div>
 
@@ -4458,23 +4510,24 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
         <!-- 3 ряд: 248, 211 (в наличии), 192 (подписи как во всех) -->
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 248 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-248.jpg?v=2">
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 146 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-146.jpg?v=3">
             <div class="bw-v2-media bw-v2-media--nohover">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-248.webp?v=2" type="image/webp"><img src="/images/works/work-248.jpg?v=2" alt="Скульптура из сувеля берёзы № 248" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-146.webp?v=3" type="image/webp"><img src="/images/works/work-146.jpg?v=3" alt="Скульптура из сувеля берёзы № 146" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
               <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;248</h3>
+                <h3 class="bw-v2-name">Работа №&nbsp;146</h3>
                 <span class="bw-v2-sold-tag">Продана</span>
               </div>
+              <p class="bw-v2-dims">Д 52 × Ш 45 × В 15 см</p>
             </div>
           </a>
         </article>
 
         <article class="bw-v2-card" data-cat="available">
-          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 211 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-211.jpg">
+          <a href="/contacts/" class="bw-v2-card-link" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 211 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-211.jpg?v=2">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-211.webp" type="image/webp"><img src="/images/works/work-211.jpg" alt="Скульптура из сувеля берёзы № 211" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-211.webp?v=2" type="image/webp"><img src="/images/works/work-211.jpg?v=2" alt="Скульптура из сувеля берёзы № 211" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-211-detail.webp" type="image/webp"><img src="/images/works/work-211-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">
@@ -4489,7 +4542,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <article class="bw-v2-card bw-v2-card--sold" data-cat="archive">
           <a href="/works/work-192/" class="bw-v2-card-link">
             <div class="bw-v2-media">
-              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-192.webp?v=3" type="image/webp"><img src="/images/works/work-192.jpg?v=3" alt="Скульптура из сувеля берёзы № 192" loading="lazy"></picture>
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-192.webp?v=4" type="image/webp"><img src="/images/works/work-192.jpg?v=4" alt="Скульптура из сувеля берёзы № 192" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-192-detail.webp" type="image/webp"><img src="/images/works/work-192-detail.jpg" alt="" loading="lazy"></picture>
             </div>
             <div class="bw-v2-caption">

@@ -4110,7 +4110,7 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
 </style>
 
 <style id="bc-inner-fixed-menu-only">
-  /* Внутренние страницы: шапка в самом верху (не листается), зафиксирована только кнопка Меню на прозрачном фоне */
+  /* Внутренние страницы: шапка вверху, Меню фиксируется ТОЛЬКО на мобильном, язык на мобильном внутри меню */
   html.bc-js body.bc-inner-nav,
   html body.bc-inner-nav {
     padding-top: 0 !important;
@@ -4137,31 +4137,67 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     overflow: visible !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
-    padding-right: 84px !important;
+    padding-right: 0 !important;
   }
   html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
-    position: fixed !important;
-    top: 14px !important;
-    right: clamp(16px, 2.2vw, 32px) !important;
+    position: static !important;
     background: transparent !important;
     background-color: transparent !important;
     color: #161616 !important;
     -webkit-text-fill-color: #161616 !important;
-    transition: color 180ms ease;
-    z-index: 2000005 !important;
   }
-  html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger.is-over-dark,
   html body.bc-inner-nav header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+    position: fixed !important;
+    top: 14px !important;
+    right: clamp(16px, 2.2vw, 32px) !important;
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
+    z-index: 2000005 !important;
+  }
+  #bc-menu .bc-lang--mobile {
+    display: none !important;
   }
   @media (max-width: 767px) {
+    html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right .bc-lang {
+      display: none !important;
+    }
     html body.bc-inner-nav header.bc-nav.bc-home-header .bc-home-header__right {
-      padding-right: 34px !important;
+      padding-right: 0 !important;
     }
     html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger {
+      position: fixed !important;
       top: 10px !important;
       right: 16px !important;
+      transition: color 180ms ease;
+      z-index: 2000005 !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header button.bc-menu-trigger.is-over-dark,
+    html body.bc-inner-nav header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
+      top: 10px !important;
+      right: 16px !important;
+      color: #F6F5F3 !important;
+      -webkit-text-fill-color: #F6F5F3 !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 14px !important;
+      letter-spacing: 0.08em !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile a {
+      color: rgba(246, 245, 243, 0.6) !important;
+      -webkit-text-fill-color: rgba(246, 245, 243, 0.6) !important;
+      text-decoration: none !important;
+      padding: 6px 0 !important;
+    }
+    html body.bc-inner-nav header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile [aria-current] {
+      color: #F6F5F3 !important;
+      -webkit-text-fill-color: #F6F5F3 !important;
+      font-weight: 600 !important;
+      border-bottom: 1px solid #B6452C !important;
+      padding: 6px 0 !important;
     }
   }
 </style>
@@ -4334,6 +4370,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <li><a href="/curators/">Кураторам</a></li>
         <li><a href="/contacts/">Контакты</a></li>
       </ul>
+      <div class="bc-lang bc-lang--mobile" role="group" aria-label="Язык / Language">
+      <a href="/en/works/work-192/" hreflang="en" lang="en" aria-label="English version">EN</a><span class="bc-lang__sep" aria-hidden="true">/</span><span aria-current="true" lang="ru">RU</span>
+    </div>
       <div class="bc-overlay-socials">
         <a href="https://t.me/bycraft" target="_blank" rel="noopener">Telegram-канал ↗</a>
         <a href="https://www.instagram.com/bycraft.by/" target="_blank" rel="noopener">Instagram ↗</a>
@@ -4360,15 +4399,15 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   <div class="pd-v2-grid">
     <div class="pd-v2-gallery">
       <div class="pd-v2-thumbs">
-          <button type="button" class="pd-v2-thumb is-active" data-webp="/images/works/work-192.webp?v=3" data-jpg="/images/works/work-192.jpg?v=3" data-label="Общий ракурс (геометрия формы)" aria-label="Фото 1: Общий ракурс (геометрия формы)"><picture><source srcset="/images/works/work-192.webp?v=3" type="image/webp"><img src="/images/works/work-192.jpg?v=3" alt=""></picture></button>
+          <button type="button" class="pd-v2-thumb is-active" data-webp="/images/works/work-192.webp?v=4" data-jpg="/images/works/work-192.jpg?v=4" data-label="Общий ракурс (геометрия формы)" aria-label="Фото 1: Общий ракурс (геометрия формы)"><picture><source srcset="/images/works/work-192.webp?v=4" type="image/webp"><img src="/images/works/work-192.jpg?v=4" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-192-detail.webp" data-jpg="/images/works/work-192-detail.jpg" data-label="Второй ракурс (чатоянси и край)" aria-label="Фото 2: Второй ракурс (чатоянси и край)"><picture><source srcset="/images/works/work-192-detail.webp" type="image/webp"><img src="/images/works/work-192-detail.jpg" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-192-detail-1.webp" data-jpg="/images/works/work-192-detail-1.jpg" data-label="Крупный план (волокна и подставка)" aria-label="Фото 3: Крупный план (волокна и подставка)"><picture><source srcset="/images/works/work-192-detail-1.webp" type="image/webp"><img src="/images/works/work-192-detail-1.jpg" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-192-detail-2.webp" data-jpg="/images/works/work-192-detail-2.jpg" data-label="Дополнительный ракурс" aria-label="Фото 4: Дополнительный ракурс"><picture><source srcset="/images/works/work-192-detail-2.webp" type="image/webp"><img src="/images/works/work-192-detail-2.jpg" alt=""></picture></button>
         </div>
       <div class="pd-v2-main">
         <picture>
-          <source id="pd-v2-main-webp" srcset="/images/works/work-192.webp?v=3" type="image/webp">
-          <img id="pd-v2-main-img" src="/images/works/work-192.jpg?v=3" alt="Скульптурный арт-объект № 192 из сувеля берёзы">
+          <source id="pd-v2-main-webp" srcset="/images/works/work-192.webp?v=4" type="image/webp">
+          <img id="pd-v2-main-img" src="/images/works/work-192.jpg?v=4" alt="Скульптурный арт-объект № 192 из сувеля берёзы">
         </picture>
         <div id="pd-v2-badge" class="pd-v2-badge">1/4 • Общий ракурс (геометрия формы)</div>
         <button type="button" id="pd-v2-zoom" class="pd-v2-zoom" title="Увеличить фото" aria-label="Увеличить фото">
