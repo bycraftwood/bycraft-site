@@ -5412,10 +5412,10 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
 
-
-
 <style id="bc-footer-unified-patch">
-  /* Единый подвал на всех страницах: заголовки #B6452C + рукописный Bycraft */
+  /* Единый подвал на всех страницах: заголовки #B6452C (перебивает bc-footer-v2-style) + рукописный Bycraft */
+  html.bc-js body footer.site-footer > .container p.footer-col-title,
+  html body footer.site-footer > .container p.footer-col-title,
   html body footer.site-footer .footer-col-title {
     color: #B6452C !important;
     -webkit-text-fill-color: #B6452C !important;
@@ -5445,7 +5445,14 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
 </style>
 <style id="bc-home-fixed-menu-only">
-  /* Главная: на ПК шапка вверху и не едет вниз; кнопка Меню фиксируется ТОЛЬКО на мобильном; язык на мобильном внутри меню */
+  /* Главная: шапка вверху на ПК, в открытом меню на ПК без RU/EN, на мобильном Меню движется за скроллом */
+  html,
+  html body,
+  html.bc-js body {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+    height: auto !important;
+  }
   html.bc-js body.page-home header.bc-nav.bc-home-header,
   html body.page-home header.bc-nav.bc-home-header,
   html body.page-home header.bc-nav.bc-home-header.is-scrolled,
@@ -5456,16 +5463,20 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     left: 0 !important;
     right: 0 !important;
     transform: none !important;
+    filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
     background: transparent !important;
     background-color: transparent !important;
     background-image: linear-gradient(180deg, rgba(22, 22, 22, 0.3) 0%, rgba(22, 22, 22, 0) 100%) !important;
-    -webkit-backdrop-filter: none !important;
-    backdrop-filter: none !important;
     color: #FFFFFF !important;
   }
   html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
     padding-right: 0 !important;
+    transform: none !important;
+    filter: none !important;
   }
+  html.bc-js body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger,
   html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
     position: static !important;
     background: transparent !important;
@@ -5474,37 +5485,48 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
     -webkit-text-fill-color: #FFFFFF !important;
     filter: none !important;
   }
+  html.bc-js body.page-home header.bc-nav.bc-home-header.is-open button.bc-menu-trigger,
   html body.page-home header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
     position: fixed !important;
     top: 14px !important;
     right: clamp(16px, 2.2vw, 32px) !important;
     color: #F6F5F3 !important;
     -webkit-text-fill-color: #F6F5F3 !important;
-    z-index: 2000005 !important;
+    z-index: 2147483000 !important;
   }
-  #bc-menu .bc-lang--mobile {
+  /* На ПК в открытом меню убираем и верхний RU/EN, и нижний EN/RU */
+  html.bc-js body.page-home header.bc-nav.bc-home-header.is-open .bc-home-header__right .bc-lang,
+  html body.page-home header.bc-nav.bc-home-header.is-open .bc-home-header__right .bc-lang,
+  html.bc-js body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang.bc-lang--mobile,
+  html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang.bc-lang--mobile {
     display: none !important;
   }
   @media (max-width: 767px) {
+    html.bc-js body.page-home header.bc-nav.bc-home-header .bc-home-header__right .bc-lang,
     html body.page-home header.bc-nav.bc-home-header .bc-home-header__right .bc-lang {
       display: none !important;
     }
-    html body.page-home header.bc-nav.bc-home-header .bc-home-header__right {
-      padding-right: 0 !important;
-    }
+    html.bc-js body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger,
     html body.page-home header.bc-nav.bc-home-header button.bc-menu-trigger {
       position: fixed !important;
       top: 10px !important;
       right: 16px !important;
+      width: 44px !important;
+      height: 44px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
       filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.42));
-      z-index: 2000005 !important;
+      z-index: 2147483000 !important;
     }
+    html.bc-js body.page-home header.bc-nav.bc-home-header.is-open button.bc-menu-trigger,
     html body.page-home header.bc-nav.bc-home-header.is-open button.bc-menu-trigger {
       top: 10px !important;
       right: 16px !important;
       filter: none !important;
     }
-    html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile {
+    html.bc-js body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang.bc-lang--mobile,
+    html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang.bc-lang--mobile {
       display: inline-flex !important;
       align-items: center !important;
       gap: 10px !important;
@@ -5512,13 +5534,13 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       font-size: 14px !important;
       letter-spacing: 0.08em !important;
     }
-    html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile a {
+    html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang.bc-lang--mobile a {
       color: rgba(246, 245, 243, 0.6) !important;
       -webkit-text-fill-color: rgba(246, 245, 243, 0.6) !important;
       text-decoration: none !important;
       padding: 6px 0 !important;
     }
-    html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang--mobile [aria-current] {
+    html body.page-home header.bc-nav.bc-home-header #bc-menu .bc-lang.bc-lang--mobile [aria-current] {
       color: #F6F5F3 !important;
       -webkit-text-fill-color: #F6F5F3 !important;
       font-weight: 600 !important;
@@ -5526,10 +5548,6 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
       padding: 6px 0 !important;
     }
   }
-  html, body {
-    overflow-x: clip !important;
-  }
-  header.bc-nav.bc-home-header, header.bc-nav.bc-home-header .bc-home-header__right { transform: none !important; filter: none !important; }
 </style>
 </head>
 <body class="page-home page-cube">
