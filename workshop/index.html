@@ -4540,6 +4540,13 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     display: block !important;
   }
 /* === /BC_WS_FORM_V2 === */
+
+  /* === BC_WS_HIDE_ON_SUCCESS === */
+  html body.bc-inner-nav main#bc-workshop-v2 #wsVisitForm[hidden],
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-form-head[hidden] {
+    display: none !important;
+  }
+/* === /BC_WS_HIDE_ON_SUCCESS === */
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -4803,16 +4810,12 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <div>
             <span class="ws-visit-kicker">20 КМ ОТ МИНСКА · ПО ЗАПИСИ</span>
             <h2 class="ws-visit-title">Индивидуальный визит в мастерскую</h2>
-            <p class="ws-visit-text">Приглашаем в мастерскую под Минском: вы сможете увидеть процесс создания скульптур, прикоснуться к материалу, выбрать работу лично</p>
-            <div>
-              <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ws-link-quiet">Telegram @bycraft</a>
-            </div>
+            <p class="ws-visit-text">Приглашаем в мастерскую под Минском: вы сможете увидеть процесс создания скульптур, прикоснуться к материалу, выбрать работу лично. Оставьте заявку — мы свяжемся в течение рабочего дня для выбора удобной даты</p>
           </div>
 
           <div>
             <div class="ws-visit-form-head">
               <h3 class="ws-visit-form-title">Согласовать время визита</h3>
-              <p class="ws-visit-form-sub">Оставьте заявку — мы свяжемся в течение рабочего дня для выбора удобной даты.</p>
             </div>
             <form id="wsVisitForm" class="ws-visit-form" onsubmit="return window.wsHandleVisitSubmit ? window.wsHandleVisitSubmit(event) : false;">
               <div class="ws-visit-row2">
@@ -4845,7 +4848,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               <button type="submit" id="wsVisitSubmitBtn" class="ws-visit-submit">Согласовать визит</button>
             </form>
             <div id="wsVisitSuccess" class="ws-visit-success" hidden>
-              Заявка получена. Мы свяжемся с вами в течение рабочего дня для согласования даты и времени.
+              Заявка получена. Мы свяжемся с вами в течение рабочего дня для согласования даты и времени
             </div>
           </div>
         </div>
@@ -5912,11 +5915,15 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     var done = function () {
       if (finished) return;
       finished = true;
-      form.style.display = "none";
-      if (formHead) formHead.style.display = "none";
+      form.hidden = true;
+      form.style.setProperty("display", "none", "important");
+      if (formHead) {
+        formHead.hidden = true;
+        formHead.style.setProperty("display", "none", "important");
+      }
       if (successBox) {
         successBox.hidden = false;
-        successBox.style.display = "block";
+        successBox.style.setProperty("display", "block", "important");
       }
     };
 
