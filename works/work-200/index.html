@@ -4073,6 +4073,442 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   }
 </style>
 
+<style id="bc-pd-toteme-style">
+  /* === КАРТОЧКА РАБОТЫ В СТИЛЕ ГЛАВНОЙ (БЕЗ РАМОК, FAQ, В НАЛИЧИИ БЕЗ КАПСА) === */
+  html,
+  html.bc-js body.bc-inner-nav,
+  html body.bc-inner-nav,
+  html body.bc-inner-nav main,
+  html body.bc-inner-nav section.product-detail.pd-v2 {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2,
+  html body.bc-inner-nav > section.product-detail.pd-v2 {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: clamp(20px, 3vw, 40px) clamp(16px, 4vw, 64px) clamp(64px, 7vw, 104px) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Крошки прописными */
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs a,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs span {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    text-transform: none !important;
+    letter-spacing: 0.01em !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs .pd-v2-crumb-cur {
+    color: #161616 !important;
+    font-weight: 500 !important;
+  }
+
+  /* Валюта BYN / RUB (#B6452C) */
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-switch--pill {
+    background: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-seg {
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    gap: 10px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-btn {
+    background: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 4px 0 !important;
+    font-size: 12px !important;
+    color: rgba(22, 22, 22, 0.52) !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-btn.is-active {
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+    border-bottom-color: #B6452C !important;
+    font-weight: 600 !important;
+  }
+
+  /* Убираем с фото подписи и увеличитель */
+  html body.bc-inner-nav section.product-detail.pd-v2 #pd-v2-badge,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-badge,
+  html body.bc-inner-nav section.product-detail.pd-v2 #pd-v2-zoom,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-zoom {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-main,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-thumb {
+    background: #E5E1D9 !important;
+    border: 0 !important;
+  }
+
+  /* Статус без рамки и пилюли */
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill--sold {
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    flex-shrink: 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-dot--sold {
+    background: transparent !important;
+    border: 1px solid #625B55 !important;
+  }
+
+  /* Заголовок + рукописный номер */
+  html body.bc-inner-nav section.product-detail.pd-v2 h1.pd-v2-title {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px 12px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(24px, 2.4vw, 32px) !important;
+    line-height: 1.22 !important;
+    letter-spacing: -0.01em !important;
+    color: #161616 !important;
+    margin: 0 0 8px 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-hw-num {
+    height: 38px !important;
+    width: auto !important;
+    max-width: 140px !important;
+    color: #161616 !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-hw-num .bc-hw-ink {
+    fill: currentColor !important;
+    stroke: none !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-subtitle {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 13px !important;
+    text-transform: none !important;
+    letter-spacing: 0.01em !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+    margin: 0 !important;
+  }
+
+  /* Стоимость объекта — БЕЗ белых рамок, линий и коробок */
+  html.bc-js body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-box,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-box {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-label {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #625B55 !important;
+    margin: 0 0 4px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-val {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 22px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-specs dt {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-specs dd {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 300 !important;
+    color: #161616 !important;
+  }
+
+  /* Кнопки у работ в наличии */
+  html body.bc-inner-nav section.product-detail.pd-v2 button.pd-v2-btn-primary {
+    border-radius: 0 !important;
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    letter-spacing: 0.02em !important;
+    border: 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 button.pd-v2-btn-primary:hover {
+    background: #B6452C !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline {
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    border: 1px solid #161616 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 13px !important;
+    letter-spacing: 0.01em !important;
+    text-align: center !important;
+    min-height: 46px !important;
+    padding: 12px 18px !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline:hover {
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+
+  /* FAQ-аккордеон: Доставка, Уход, Видеообзор */
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq {
+    display: flex !important;
+    flex-direction: column !important;
+    border-top: 1px solid #D8D3C8 !important;
+    margin-top: 8px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-item {
+    border-bottom: 1px solid #D8D3C8 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-q {
+    list-style: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 14px 0 !important;
+    cursor: pointer !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    user-select: none !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-q::-webkit-details-marker {
+    display: none !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-plus {
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    transition: transform 200ms ease !important;
+    line-height: 1 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-item[open] .pd-faq-plus {
+    transform: rotate(45deg) !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-a {
+    padding: 0 0 14px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    line-height: 1.55 !important;
+    color: #625B55 !important;
+  }
+
+  /* История объекта */
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story {
+    border-top: 1px solid #D8D3C8 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story-kicker {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.1em !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(20px, 2vw, 26px) !important;
+    line-height: 1.3 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story-body p {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 300 !important;
+    line-height: 1.65 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-stamp-row {
+    border-top-color: #D8D3C8 !important;
+  }
+
+  /* Нижний блок: без заголовка "Работы в наличии", ссылка "Все работы в наличии" как на Главной, отступ как на Работах */
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other {
+    border-top: 1px solid #D8D3C8 !important;
+    padding-top: 36px !important;
+    margin-top: 56px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-head {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin: 0 0 22px 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-other-all {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid #B6452C !important;
+    padding-bottom: 3px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 14px 4px !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img {
+    position: relative !important;
+    aspect-ratio: 4 / 5 !important;
+    width: 100% !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+    margin: 0 0 10px 0 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img picture,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img .bw-v2-pic-hover {
+    opacity: 0 !important;
+    z-index: 2 !important;
+    transition: opacity 380ms ease !important;
+    pointer-events: none !important;
+  }
+  @media (hover: hover) {
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-card:hover .pd-other-img .bw-v2-pic-hover {
+      opacity: 1 !important;
+    }
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    gap: 4px 10px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    text-transform: none !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+  }
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin: 4px 0 0 !important;
+  }
+  html body.bc-inner-nav footer.site-footer {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    border-top: 1px solid #DDD8CE !important;
+  }
+
+  @media (max-width: 1024px) {
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px 4px !important;
+    }
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-hw-num {
+      height: 32px !important;
+    }
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px 4px !important;
+    }
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-meta,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price {
+      font-size: 13px !important;
+    }
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status {
+      font-size: 11px !important;
+    }
+  }
+</style>
 <style id="bc-footer-unified-patch">
   /* Единый подвал на всех страницах: заголовки #B6452C (перебивает bc-footer-v2-style) + рукописный Bycraft */
   html.bc-js body footer.site-footer > .container p.footer-col-title,
@@ -4217,399 +4653,6 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       font-weight: 600 !important;
       border-bottom: 1px solid #B6452C !important;
       padding: 6px 0 !important;
-    }
-  }
-</style>
-
-<style id="bc-pd-toteme-style">
-  /* === КАРТОЧКА РАБОТЫ В СТИЛЕ ГЛАВНОЙ (#EFEDE8 + Manrope 300/400 + FAQ) === */
-  html,
-  html.bc-js body.bc-inner-nav,
-  html body.bc-inner-nav,
-  html body.bc-inner-nav main,
-  html body.bc-inner-nav section.product-detail.pd-v2 {
-    background: #EFEDE8 !important;
-    background-color: #EFEDE8 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav main {
-    padding-top: 0 !important;
-    margin-top: 0 !important;
-  }
-  html body.bc-inner-nav main section.product-detail.pd-v2,
-  html body.bc-inner-nav > section.product-detail.pd-v2 {
-    width: 100% !important;
-    max-width: 1440px !important;
-    margin: 0 auto !important;
-    padding: clamp(20px, 3vw, 40px) clamp(16px, 4vw, 64px) clamp(64px, 7vw, 104px) !important;
-    box-sizing: border-box !important;
-  }
-
-  /* Крошки прописными (без uppercase) */
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs a,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs span {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 300 !important;
-    text-transform: none !important;
-    letter-spacing: 0.01em !important;
-    color: #625B55 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-crumbs .pd-v2-crumb-cur {
-    color: #161616 !important;
-    font-weight: 500 !important;
-  }
-
-  /* Плоский переключатель валют BYN / RUB (#B6452C) */
-  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-switch--pill {
-    background: transparent !important;
-    border: 0 !important;
-    padding: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-seg {
-    background: transparent !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    padding: 0 !important;
-    gap: 10px !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-btn {
-    background: transparent !important;
-    border: 0 !important;
-    border-bottom: 1px solid transparent !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    padding: 4px 0 !important;
-    font-size: 12px !important;
-    color: rgba(22, 22, 22, 0.52) !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-btn.is-active {
-    color: #B6452C !important;
-    -webkit-text-fill-color: #B6452C !important;
-    border-bottom-color: #B6452C !important;
-    font-weight: 600 !important;
-  }
-
-  /* Убираем с фото подписи и увеличитель */
-  html body.bc-inner-nav section.product-detail.pd-v2 #pd-v2-badge,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-badge,
-  html body.bc-inner-nav section.product-detail.pd-v2 #pd-v2-zoom,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-zoom {
-    display: none !important;
-    visibility: hidden !important;
-    pointer-events: none !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-main,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-thumb {
-    background: #E5E1D9 !important;
-    border: 0 !important;
-  }
-
-  /* Статус без рамки и пилюли — в стиле Главной */
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 7px !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-    -webkit-text-fill-color: #161616 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill--sold {
-    font-weight: 300 !important;
-    color: #625B55 !important;
-    -webkit-text-fill-color: #625B55 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-dot {
-    width: 5px !important;
-    height: 5px !important;
-    border-radius: 50% !important;
-    background: #B6452C !important;
-    flex-shrink: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-dot--sold {
-    background: transparent !important;
-    border: 1px solid #625B55 !important;
-  }
-
-  /* Весь текст в стиле Главной: Manrope 300/400 */
-  html body.bc-inner-nav section.product-detail.pd-v2 h1.pd-v2-title {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: clamp(24px, 2.4vw, 32px) !important;
-    line-height: 1.22 !important;
-    letter-spacing: -0.01em !important;
-    color: #161616 !important;
-    margin: 0 0 8px 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-subtitle {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: 13px !important;
-    text-transform: none !important;
-    letter-spacing: 0.01em !important;
-    color: #625B55 !important;
-    -webkit-text-fill-color: #625B55 !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-box {
-    background: transparent !important;
-    background-color: transparent !important;
-    border: 0 !important;
-    border-top: 1px solid #D8D3C8 !important;
-    border-bottom: 1px solid #D8D3C8 !important;
-    border-radius: 0 !important;
-    padding: 16px 0 !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-label {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.08em !important;
-    text-transform: uppercase !important;
-    color: #625B55 !important;
-    margin: 0 0 4px !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-val {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 22px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-specs dt {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 400 !important;
-    color: #625B55 !important;
-    -webkit-text-fill-color: #625B55 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-specs dd {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 300 !important;
-    color: #161616 !important;
-  }
-
-  /* Кнопка «Забронировать объект» у работ в наличии */
-  html body.bc-inner-nav section.product-detail.pd-v2 button.pd-v2-btn-primary {
-    border-radius: 0 !important;
-    background: #161616 !important;
-    color: #F6F5F3 !important;
-    -webkit-text-fill-color: #F6F5F3 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 400 !important;
-    font-size: 14px !important;
-    letter-spacing: 0.02em !important;
-    border: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 button.pd-v2-btn-primary:hover {
-    background: #B6452C !important;
-  }
-
-  /* FAQ-аккордеон: Доставка, Уход, Видеообзор */
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq {
-    display: flex !important;
-    flex-direction: column !important;
-    border-top: 1px solid #D8D3C8 !important;
-    margin-top: 8px !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-item {
-    border-bottom: 1px solid #D8D3C8 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-q {
-    list-style: none !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    padding: 14px 0 !important;
-    cursor: pointer !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-    user-select: none !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-q::-webkit-details-marker {
-    display: none !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-plus {
-    font-size: 16px !important;
-    font-weight: 300 !important;
-    color: #625B55 !important;
-    transition: transform 200ms ease !important;
-    line-height: 1 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-item[open] .pd-faq-plus {
-    transform: rotate(45deg) !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-faq-a {
-    padding: 0 0 14px 0 !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
-    font-weight: 300 !important;
-    line-height: 1.55 !important;
-    color: #625B55 !important;
-  }
-
-  /* История объекта */
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story {
-    border-top: 1px solid #D8D3C8 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story-kicker {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 11px !important;
-    font-weight: 400 !important;
-    letter-spacing: 0.1em !important;
-    color: #625B55 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story-title {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: clamp(20px, 2vw, 26px) !important;
-    line-height: 1.3 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-story-body p {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 300 !important;
-    line-height: 1.65 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-stamp-row {
-    border-top-color: #D8D3C8 !important;
-  }
-
-  /* Блок «Работы в наличии» с тем же отступом карточек, что и на странице Работы */
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other {
-    border-top: 1px solid #D8D3C8 !important;
-    padding-top: 40px !important;
-    margin-top: 56px !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-head {
-    display: flex !important;
-    align-items: baseline !important;
-    justify-content: space-between !important;
-    margin: 0 0 24px 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-title {
-    font-family: 'Manrope', sans-serif !important;
-    font-weight: 300 !important;
-    font-size: clamp(20px, 2vw, 26px) !important;
-    line-height: 1.25 !important;
-    color: #161616 !important;
-    margin: 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-all {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 12px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-    -webkit-text-fill-color: #161616 !important;
-    text-decoration: none !important;
-    border-bottom: 1px solid #B6452C !important;
-    padding-bottom: 3px !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 14px 4px !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img {
-    position: relative !important;
-    aspect-ratio: 4 / 5 !important;
-    width: 100% !important;
-    overflow: hidden !important;
-    background: #E5E1D9 !important;
-    margin: 0 0 10px 0 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img picture,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img img {
-    position: absolute !important;
-    inset: 0 !important;
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-img .bw-v2-pic-hover {
-    opacity: 0 !important;
-    z-index: 2 !important;
-    transition: opacity 380ms ease !important;
-    pointer-events: none !important;
-  }
-  @media (hover: hover) {
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-card:hover .pd-other-img .bw-v2-pic-hover {
-      opacity: 1 !important;
-    }
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-meta {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: baseline !important;
-    justify-content: space-between !important;
-    gap: 4px 10px !important;
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 6px !important;
-    font-size: 12px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-dot {
-    width: 5px !important;
-    height: 5px !important;
-    border-radius: 50% !important;
-    background: #B6452C !important;
-  }
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price {
-    font-family: 'Manrope', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 400 !important;
-    color: #161616 !important;
-    margin: 4px 0 0 !important;
-  }
-  html body.bc-inner-nav footer.site-footer {
-    background: #EFEDE8 !important;
-    background-color: #EFEDE8 !important;
-    border-top: 1px solid #DDD8CE !important;
-  }
-
-  @media (max-width: 1024px) {
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 12px 4px !important;
-    }
-  }
-  @media (max-width: 767px) {
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 12px 4px !important;
-    }
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-meta,
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price {
-      font-size: 13px !important;
-    }
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status {
-      font-size: 11px !important;
     }
   }
 </style>
@@ -4833,9 +4876,8 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
     <div class="pd-v2-info">
       <div>
-        <div class="pd-v2-status-row" style="justify-content:space-between;width:100%;">
-          <span class="pd-v2-status-pill"><span class="pd-v2-status-dot" aria-hidden="true"></span>В наличии в мастерской (Минск)</span>
-          <svg class="bc-hw-svg bc-hw-200 bc-hw-reveal" viewBox="0 0 1333.000000 541.000000" role="img" aria-label="№ 200"><g class="bc-hw-ink" transform="translate(0.000000,541.000000) scale(0.100000,-0.100000)"><path d="M6287 5213 c-5 -46 4 -60 26 -35 26 28 26 66 1 70 -18 3 -22 -3 -27
+        <div class="pd-v2-status-row"><span class="pd-v2-status-pill"><span class="pd-v2-status-dot" aria-hidden="true"></span>В наличии в мастерской (Минск)</span></div>
+        <h1 class="pd-v2-title"><span>Скульптурный арт-объект</span> <svg class="bc-hw-svg pd-hw-num" viewBox="0 0 1333.000000 541.000000" role="img" aria-label="№ 200"><g class="bc-hw-ink" transform="translate(0.000000,541.000000) scale(0.100000,-0.100000)"><path d="M6287 5213 c-5 -46 4 -60 26 -35 26 28 26 66 1 70 -18 3 -22 -3 -27
 -35z"/>
 <path d="M2877 3755 c-12 -14 -40 -46 -62 -71 -22 -26 -71 -79 -110 -119 -65
 -67 -95 -100 -264 -287 -34 -37 -61 -72 -61 -78 0 -6 -19 -31 -42 -56 -77 -84
@@ -4928,9 +4970,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 21 59 28 75 8 17 25 55 39 86 24 54 77 139 147 236 17 24 34 53 39 66 5 12 16
 29 26 37 9 7 23 27 32 44 9 17 31 47 49 66 19 19 34 39 34 44 0 5 43 52 96
 104 l96 94 49 -6 c48 -7 51 -5 97 37 104 97 224 152 302 141 21 -4 52 -21 80
--47z"/></g></svg>
-        </div>
-        <h1 class="pd-v2-title">Скульптурный арт-объект №&nbsp;200</h1>
+-47z"/></g></svg></h1>
         <p class="pd-v2-subtitle">Единственный экземпляр</p>
       </div>
 
@@ -4951,6 +4991,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <span>Забронировать объект</span>
             <span aria-hidden="true">→</span>
           </button>
+          <a class="pd-v2-btn-outline" href="https://t.me/bycraft_by?text=200" target="_blank" rel="noopener">
+            <span>Запросить видеообзор в Telegram при естественном освещении</span>
+          </a>
         </div>
 
       <div class="pd-faq" aria-label="Частые вопросы о доставке и уходе">
@@ -4996,25 +5039,24 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
   <section class="pd-other">
       <div class="pd-other-head">
-        <h2 class="pd-other-title">Работы в наличии</h2>
         <a href="/works/?status=available" class="pd-other-all">Все работы в наличии</a>
       </div>
       <div class="pd-other-grid">
-        <a class="pd-other-card" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 207 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-207.jpg?v=3">
+        <a class="pd-other-card" href="/works/work-207/">
           <div class="pd-other-img">
             <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=3" type="image/webp"><img src="/images/works/work-207.jpg?v=3" alt="№ 207" loading="lazy"></picture>
             <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-207-detail.webp" type="image/webp"><img src="/images/works/work-207-detail.jpg" alt="" loading="lazy"></picture>
           </div>
           <div class="pd-other-meta"><span>Работа №&nbsp;207</span><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span></div>
         </a>
-        <a class="pd-other-card" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 208 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-208.jpg?v=2">
+        <a class="pd-other-card" href="/works/work-208/">
           <div class="pd-other-img">
             <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp?v=2" type="image/webp"><img src="/images/works/work-208.jpg?v=2" alt="№ 208" loading="lazy"></picture>
             <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-208-detail.webp" type="image/webp"><img src="/images/works/work-208-detail.jpg" alt="" loading="lazy"></picture>
           </div>
           <div class="pd-other-meta"><span>Работа №&nbsp;208</span><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span></div>
         </a>
-        <a class="pd-other-card" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 212 (в наличии)" data-form-sub="Оставьте контакт — расскажем о стоимости, размерах и деталях доставки" data-image="/images/works/work-212.jpg">
+        <a class="pd-other-card" href="/works/work-212/">
           <div class="pd-other-img">
             <picture class="bw-v2-pic-main"><source srcset="/images/works/work-212.webp" type="image/webp"><img src="/images/works/work-212.jpg" alt="№ 212" loading="lazy"></picture>
             <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-212-detail.webp" type="image/webp"><img src="/images/works/work-212-detail.jpg" alt="" loading="lazy"></picture>

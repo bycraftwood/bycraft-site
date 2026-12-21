@@ -4975,7 +4975,7 @@ html body.page-home .cube-expo .lookbook-img img.lookbook-img-main {
   }
   @media (min-width: 768px) {
     #bc-toteme-main .tt-video-wrap {
-      transition: transform 90ms linear;
+      
     }
   }
 
@@ -5742,7 +5742,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <img src="/images/works/work-146.jpg?v=3" alt="Скульптурные арт-объекты из сувеля берёзы № 146" loading="eager" decoding="sync">
           </picture>
         </div>
-        <a class="tt-banner-cover-link" href="/contacts/" onclick="if(window.openBycraftModal){window.openBycraftModal(event);return false;}" data-form-title="Работа № 146 (продана)" data-form-sub="Оставьте контакт — расскажем о деталях и похожих работах в наличии" data-image="/images/works/work-146.jpg?v=3" aria-label="Скульптурные арт-объекты из сувеля берёзы"></a>
+        <a class="tt-banner-cover-link" href="/works/work-146/" aria-label="Скульптурные арт-объекты из сувеля берёзы"></a>
         <div class="tt-banner-footer tt-banner-footer--center tt-footer-desk">
           <h1 class="tt-title">Скульптурные арт-объекты<br>из сувеля берёзы</h1>
         </div>
@@ -5987,8 +5987,8 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
     <!-- 2. Видео из мастерской (на десктопе увеличивается до 100% ширины при скролле, надпись внизу видео) -->
     <section class="tt-video-section" aria-label="Мастерская BYCRAFT">
       <div class="tt-video-wrap">
-        <video id="ttWorkshopVideo" autoplay loop muted playsinline preload="metadata" poster="/images/workshop/process-video-1-poster.webp?v=17f433de">
-          <source src="/images/workshop/process-video-1-hd.mp4?v=17f433de" type="video/mp4">
+        <video id="ttWorkshopVideo" autoplay loop muted playsinline preload="auto" poster="/images/workshop/process-video-1-poster.webp?v=ff54cbf4">
+          <source src="/images/workshop/process-video-1-hd.mp4?v=ff54cbf4" type="video/mp4">
         </video>
         <a class="tt-banner-cover-link" href="/workshop/" aria-label="Из нароста — в скульптуру Как рождается форма — В мастерскую"></a>
         <div class="tt-banner-footer tt-banner-footer--center">
@@ -6215,14 +6215,32 @@ l-38 -80 -119 -62 c-65 -34 -150 -73 -189 -88 -38 -14 -77 -33 -86 -41 -12
           var s = v.querySelector('source');
           var ver = ((s && s.getAttribute('src')) || '').split('?v=')[1] || '1';
           var isMob = window.matchMedia && window.matchMedia('(max-width: 767px)').matches;
+          function ensurePlay() {
+            if (v.paused) {
+              var pr = v.play();
+              if (pr && pr.catch) pr.catch(function () {});
+            }
+          }
           if (isMob) {
             v.poster = '/images/workshop/process-video-1-mobile-poster.webp?v=' + ver;
             var mobSrc = '/images/workshop/process-video-1-mobile.mp4?v=' + ver;
             if (s) s.src = mobSrc;
             v.src = mobSrc;
             v.load();
-            var p = v.play();
-            if (p && p.catch) p.catch(function () {});
+            ensurePlay();
+          } else if ('IntersectionObserver' in window) {
+            var vio = new IntersectionObserver(function (entries) {
+              for (var i = 0; i < entries.length; i++) {
+                if (entries[i].isIntersecting) {
+                  ensurePlay();
+                }
+              }
+            }, { threshold: 0.05 });
+            vio.observe(v);
+            v.addEventListener('canplay', ensurePlay);
+            ensurePlay();
+          } else {
+            ensurePlay();
           }
 
           var wrap = v.parentElement;
