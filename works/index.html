@@ -4109,6 +4109,34 @@ html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
       gap: 20px !important;
     }
   }
+
+  /* === BC_WORKS_OVERLAY_NUM === */
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-num-overlay {
+    position: absolute !important;
+    top: 12px !important;
+    right: 14px !important;
+    z-index: 3 !important;
+    pointer-events: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    letter-spacing: 0.04em !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45) !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
+    padding: 10px 0 0 !important;
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-num-overlay {
+      top: 10px !important;
+      right: 10px !important;
+      font-size: 12px !important;
+    }
+  }
+/* === /BC_WORKS_OVERLAY_NUM === */
 </style>
 
 <style id="bc-footer-unified-patch">
@@ -4474,13 +4502,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-200.webp?v=3" type="image/webp"><img src="/images/works/work-200.jpg?v=3" alt="Скульптура из сувеля берёзы № 200" loading="eager"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-200-detail.webp" type="image/webp"><img src="/images/works/work-200-detail.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;200</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;200</h3>
-                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              </div>
-              <p class="bw-v2-price"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></p>
+              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>
             </div>
           </a>
         </article>
@@ -4490,13 +4516,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-197.webp?v=4" type="image/webp"><img src="/images/works/work-197.jpg?v=4" alt="Скульптура из сувеля берёзы № 197" loading="eager"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-197-detail-1.webp" type="image/webp"><img src="/images/works/work-197-detail-1.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;197</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;197</h3>
-                <span class="bw-v2-sold-tag">Продана</span>
-              </div>
-              <p class="bw-v2-dims">24 × 37 × 33 см</p>
+              <span class="bw-v2-sold-tag">Продана</span>
             </div>
           </a>
         </article>
@@ -4506,12 +4530,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=3" type="image/webp"><img src="/images/works/work-207.jpg?v=3" alt="Скульптура из сувеля берёзы № 207" loading="eager"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-207-detail.webp" type="image/webp"><img src="/images/works/work-207-detail.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;207</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;207</h3>
-                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              </div>
+              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>
             </div>
           </a>
         </article>
@@ -4522,12 +4545,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp?v=2" type="image/webp"><img src="/images/works/work-208.jpg?v=2" alt="Скульптура из сувеля берёзы № 208" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-208-detail.webp" type="image/webp"><img src="/images/works/work-208-detail.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;208</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;208</h3>
-                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              </div>
+              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>
             </div>
           </a>
         </article>
@@ -4537,12 +4559,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-212.webp?v=2" type="image/webp"><img src="/images/works/work-212.jpg?v=2" alt="Скульптура из сувеля берёзы № 212" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-212-detail.webp" type="image/webp"><img src="/images/works/work-212-detail.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;212</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;212</h3>
-                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              </div>
+              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>
             </div>
           </a>
         </article>
@@ -4552,13 +4573,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-188.webp?v=2" type="image/webp"><img src="/images/works/work-188.jpg?v=2" alt="Скульптура из сувеля берёзы № 188" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-188-detail-2.webp" type="image/webp"><img src="/images/works/work-188-detail-2.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;188</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;188</h3>
-                <span class="bw-v2-sold-tag">Продана</span>
-              </div>
-              <p class="bw-v2-dims">20 × 47 × 33 см</p>
+              <span class="bw-v2-sold-tag">Продана</span>
             </div>
           </a>
         </article>
@@ -4568,13 +4587,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <a href="/works/work-146/" class="bw-v2-card-link">
             <div class="bw-v2-media bw-v2-media--nohover">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-146.webp?v=4" type="image/webp"><img src="/images/works/work-146.jpg?v=4" alt="Скульптура из сувеля берёзы № 146" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;146</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;146</h3>
-                <span class="bw-v2-sold-tag">Продана</span>
-              </div>
-              <p class="bw-v2-dims">Д 52 × Ш 45 × В 15 см</p>
+              <span class="bw-v2-sold-tag">Продана</span>
             </div>
           </a>
         </article>
@@ -4584,12 +4601,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-211.webp?v=3" type="image/webp"><img src="/images/works/work-211.jpg?v=3" alt="Скульптура из сувеля берёзы № 211" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-211-detail.webp" type="image/webp"><img src="/images/works/work-211-detail.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;211</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;211</h3>
-                <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              </div>
+              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>
             </div>
           </a>
         </article>
@@ -4599,13 +4615,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div class="bw-v2-media">
               <picture class="bw-v2-pic-main"><source srcset="/images/works/work-192.webp?v=5" type="image/webp"><img src="/images/works/work-192.jpg?v=5" alt="Скульптура из сувеля берёзы № 192" loading="lazy"></picture>
               <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-192-detail.webp" type="image/webp"><img src="/images/works/work-192-detail.jpg" alt="" loading="lazy"></picture>
+            
+              <span class="bw-v2-num-overlay">№&nbsp;192</span>
             </div>
             <div class="bw-v2-caption">
-              <div class="bw-v2-meta-row">
-                <h3 class="bw-v2-name">Работа №&nbsp;192</h3>
-                <span class="bw-v2-sold-tag">Продана</span>
-              </div>
-              <p class="bw-v2-dims">19 × 52 × 37 см</p>
+              <span class="bw-v2-sold-tag">Продана</span>
             </div>
           </a>
         </article>
