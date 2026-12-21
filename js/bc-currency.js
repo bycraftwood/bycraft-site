@@ -3,8 +3,8 @@
   'use strict';
 
   var STORAGE_KEY = 'bc_currency';
-  var RATE_CACHE_KEY = 'bc_rate_cache_v2';
-  var CACHE_TTL_MS = 6 * 3600 * 1000;
+  var RATE_CACHE_KEY = 'bc_rate_cache_v3';
+  var CACHE_TTL_MS = 2 * 3600 * 1000;
 
   var RU_TZ = {
     'Europe/Moscow': 1, 'Europe/Kaliningrad': 1, 'Europe/Samara': 1,
@@ -44,21 +44,6 @@
     return dd + '.' + mm + '.' + d.getFullYear();
   }
 
-  function formatIsoDate(iso) {
-    var m = String(iso || '').match(/(\d{4})-(\d{2})-(\d{2})/);
-    return m ? (m[3] + '.' + m[2] + '.' + m[1]) : '';
-  }
-
-  function formatUnixDate(sec) {
-    if (!sec) return '';
-    var d = new Date(sec * 1000);
-    var dd = String(d.getDate());
-    var mm = String(d.getMonth() + 1);
-    if (dd.length < 2) dd = '0' + dd;
-    if (mm.length < 2) mm = '0' + mm;
-    return dd + '.' + mm + '.' + d.getFullYear();
-  }
-
   function formatRubAmount(bynAmount, rate) {
     var raw = bynAmount * rate;
     var rounded = Math.round(raw / 10) * 10;
@@ -68,7 +53,7 @@
   function updateDynamicRubAttributes(rate, dateStr) {
     if (!rate || !isFinite(rate) || rate <= 10 || rate >= 100) return;
     activeRate = rate;
-    activeDate = dateStr || '';
+    activeDate = dateStr || todayStr();
 
     var els = document.querySelectorAll('.bc-price[data-byn][data-rub]');
     for (var i = 0; i < els.length; i++) {
@@ -86,10 +71,9 @@
       els[i].setAttribute('data-rub', newRub);
     }
 
-    var showDate = activeDate || todayStr();
     var notes = document.querySelectorAll('[data-bc-rub-note]');
     for (var k = 0; k < notes.length; k++) {
-      notes[k].textContent = 'по курсу на ' + showDate;
+      notes[k].textContent = 'по курсу на ' + (activeDate || todayStr());
     }
   }
 
@@ -179,19 +163,20 @@
     return null;
   }
 
-  function saveCachedRate(rate, dateStr) {
+  function saveCachedRate(rate) {
+    var today = todayStr();
     try {
       window.localStorage.setItem(RATE_CACHE_KEY, JSON.stringify({
         rate: rate,
-        date: dateStr || todayStr(),
-        day: todayStr(),
+        date: today,
+        day: today,
         ts: Date.now()
       }));
     } catch (e) {}
   }
 
   function fetchJson(url) {
-    var opts = { method: 'GET' };
+    var opts = { method: 'GET', cache: 'no-store' };
     var timer = null;
     if (typeof AbortController !== 'undefined') {
       var ctrl = new AbortController();
@@ -215,37 +200,31 @@
       function () {
         return fetchJson('https://api.nbrb.by/exrates/rates/RUB?parammode=2').then(function (d) {
           if (!d || !d.Cur_OfficialRate || !d.Cur_Scale) throw new Error('bad nbrb');
-          return {
-            rate: d.Cur_Scale / d.Cur_OfficialRate,
-            date: formatIsoDate(d.Date)
-          };
-        });
-      },
-      function () {
-        return fetchJson('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/byn.min.json').then(function (d) {
-          if (!d || !d.byn || !d.byn.rub) throw new Error('bad jsdelivr');
-          return {
-            rate: d.byn.rub,
-            date: formatIsoDate(d.date)
-          };
-        });
-      },
-      function () {
-        return fetchJson('https://latest.currency-api.pages.dev/v1/currencies/byn.min.json').then(function (d) {
-          if (!d || !d.byn || !d.byn.rub) throw new Error('bad pages.dev');
-          return {
-            rate: d.byn.rub,
-            date: formatIsoDate(d.date)
-          };
+          return { rate: d.Cur_Scale / d.Cur_OfficialRate };
         });
       },
       function () {
         return fetchJson('https://open.er-api.com/v6/latest/BYN').then(function (d) {
           if (!d || !d.rates || !d.rates.RUB) throw new Error('bad er-api');
-          return {
-            rate: d.rates.RUB,
-            date: formatUnixDate(d.time_last_update_unix)
-          };
+          return { rate: d.rates.RUB };
+        });
+      },
+      function () {
+        return fetchJson('https://www.cbr-xml-daily.ru/daily_json.js').then(function (d) {
+          if (!d || !d.Valute || !d.Valute.BYN || !d.Valute.BYN.Value || !d.Valute.BYN.Nominal) throw new Error('bad cbr');
+          return { rate: d.Valute.BYN.Value / d.Valute.BYN.Nominal };
+        });
+      },
+      function () {
+        return fetchJson('https://latest.currency-api.pages.dev/v1/currencies/byn.min.json').then(function (d) {
+          if (!d || !d.byn || !d.byn.rub) throw new Error('bad pages.dev');
+          return { rate: d.byn.rub };
+        });
+      },
+      function () {
+        return fetchJson('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/byn.min.json').then(function (d) {
+          if (!d || !d.byn || !d.byn.rub) throw new Error('bad jsdelivr');
+          return { rate: d.byn.rub };
         });
       }
     ];
@@ -258,8 +237,9 @@
           next();
           return;
         }
-        saveCachedRate(res.rate, res.date);
-        updateDynamicRubAttributes(res.rate, res.date);
+        var today = todayStr();
+        saveCachedRate(res.rate);
+        updateDynamicRubAttributes(res.rate, today);
         applyCurrency(detectCurrency());
       }).catch(function () {
         next();
@@ -271,7 +251,7 @@
   function init() {
     var cached = readCachedRate();
     if (cached) {
-      updateDynamicRubAttributes(cached.rate, cached.date);
+      updateDynamicRubAttributes(cached.rate, todayStr());
     }
     applyCurrency(detectCurrency());
     if (!cached) {
@@ -290,7 +270,7 @@
     var curr = btn.getAttribute('data-bc-curr');
     if (curr !== 'BYN' && curr !== 'RUB') return;
     try { window.localStorage.setItem(STORAGE_KEY, curr); } catch (err) {}
-    if (activeRate) updateDynamicRubAttributes(activeRate, activeDate);
+    if (activeRate) updateDynamicRubAttributes(activeRate, todayStr());
     else if (curr === 'RUB') fetchLiveRate();
     applyCurrency(curr);
   });
