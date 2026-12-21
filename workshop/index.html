@@ -4444,6 +4444,35 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
   }
 
   /* === BC_WS_FORM_V2 === */
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-kicker {
+    display: block !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    color: #625B55 !important;
+    margin: 0 0 10px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-form-head {
+    margin: 0 0 18px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-form-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+    color: #161616 !important;
+    margin: 0 0 6px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-form-sub {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    line-height: 1.5 !important;
+    color: #625B55 !important;
+    margin: 0 !important;
+  }
   html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-row {
     width: 100% !important;
     margin: 2px 0 0 0 !important;
@@ -4483,10 +4512,26 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     line-height: 1.4 !important;
     color: #625B55 !important;
   }
-  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit:disabled {
-    opacity: 0.42 !important;
-    cursor: not-allowed !important;
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-hint.is-error {
+    color: #B6452C !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit {
+    text-transform: none !important;
+    letter-spacing: 0.02em !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
     background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    opacity: 1 !important;
+    cursor: pointer !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit:hover {
+    background: #B6452C !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit:disabled {
+    opacity: 0.65 !important;
+    cursor: default !important;
   }
   html body.bc-inner-nav main#bc-workshop-v2 #wsVisitSuccess[hidden] {
     display: none !important;
@@ -4756,14 +4801,19 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       <div class="ws-container">
         <div class="ws-visit-grid">
           <div>
-            <h2 class="ws-visit-title">Посмотреть работы вживую</h2>
-            <p class="ws-visit-text">20 км от Минска (с/т Рябиновка). Осмотр скульптур при дневном свете и встреча с автором по предварительной записи.</p>
+            <span class="ws-visit-kicker">20 КМ ОТ МИНСКА · ПО ЗАПИСИ</span>
+            <h2 class="ws-visit-title">Индивидуальный визит в мастерскую</h2>
+            <p class="ws-visit-text">Приглашаем в мастерскую под Минском: вы сможете увидеть процесс создания скульптур, прикоснуться к материалу, выбрать работу лично</p>
             <div>
               <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ws-link-quiet">Telegram @bycraft</a>
             </div>
           </div>
 
           <div>
+            <div class="ws-visit-form-head">
+              <h3 class="ws-visit-form-title">Согласовать время визита</h3>
+              <p class="ws-visit-form-sub">Оставьте заявку — мы свяжемся в течение рабочего дня для выбора удобной даты.</p>
+            </div>
             <form id="wsVisitForm" class="ws-visit-form" onsubmit="return window.wsHandleVisitSubmit ? window.wsHandleVisitSubmit(event) : false;">
               <div class="ws-visit-row2">
                 <div class="ws-field">
@@ -4792,7 +4842,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
                 </label>
                 <p id="wsVisitConsentHint" class="ws-consent-hint">Отметьте согласие, чтобы отправить заявку</p>
               </div>
-              <button type="submit" id="wsVisitSubmitBtn" class="ws-visit-submit" disabled>Согласовать визит</button>
+              <button type="submit" id="wsVisitSubmitBtn" class="ws-visit-submit">Согласовать визит</button>
             </form>
             <div id="wsVisitSuccess" class="ws-visit-success" hidden>
               Заявка получена. Мы свяжемся с вами в течение рабочего дня для согласования даты и времени.
@@ -5785,19 +5835,20 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
   function syncConsent() {
     var consent = document.getElementById("wsVisitConsent");
-    var btn = document.getElementById("wsVisitSubmitBtn");
     var hint = document.getElementById("wsVisitConsentHint");
-    if (!consent || !btn) return;
-    var ok = !!consent.checked;
-    btn.disabled = !ok;
-    if (hint) hint.style.display = ok ? "none" : "block";
+    if (!consent || !hint) return;
+    if (consent.checked) {
+      hint.classList.remove("is-error");
+      hint.style.display = "none";
+    } else {
+      hint.style.display = "block";
+    }
   }
 
   function initConsent() {
     var consent = document.getElementById("wsVisitConsent");
     if (!consent) return;
     consent.addEventListener("change", syncConsent);
-    syncConsent();
   }
 
   if (document.readyState === "loading") {
@@ -5809,6 +5860,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   window.wsHandleVisitSubmit = function (e) {
     if (e && e.preventDefault) e.preventDefault();
     var form = document.getElementById("wsVisitForm");
+    var formHead = document.querySelector(".ws-visit-form-head");
     var successBox = document.getElementById("wsVisitSuccess");
     var btn = document.getElementById("wsVisitSubmitBtn");
     var nameEl = document.getElementById("wsVisitName");
@@ -5816,10 +5868,15 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     var roleEl = document.getElementById("wsVisitRole");
     var timeEl = document.getElementById("wsVisitTime");
     var consentEl = document.getElementById("wsVisitConsent");
+    var hintEl = document.getElementById("wsVisitConsentHint");
 
     if (!form || !nameEl || !contactEl) return false;
     if (consentEl && !consentEl.checked) {
-      syncConsent();
+      if (hintEl) {
+        hintEl.style.display = "block";
+        hintEl.classList.add("is-error");
+      }
+      consentEl.focus();
       return false;
     }
 
@@ -5856,6 +5913,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       if (finished) return;
       finished = true;
       form.style.display = "none";
+      if (formHead) formHead.style.display = "none";
       if (successBox) {
         successBox.hidden = false;
         successBox.style.display = "block";
@@ -5864,7 +5922,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
     var safetyTimer = setTimeout(done, 4500);
 
-    // Запасная отправка на почту в фоне (не блокирует интерфейс)
     try {
       fetch("https://formsubmit.co/ajax/bycraftwood@mail.ru", {
         method: "POST",
@@ -5874,7 +5931,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       }).catch(function () {});
     } catch (err) {}
 
-    // Основная отправка в Telegram-бот
     var opts = {
       method: "POST",
       headers: { "Content-Type": "application/json" },
