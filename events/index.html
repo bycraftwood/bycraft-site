@@ -4254,6 +4254,166 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     border-top: 1px solid #DDD8CE !important;
   }
 </style>
+<style id="bc-events-toteme-patch">
+  /* === СТРАНИЦА «СОБЫТИЯ» В СТИЛЕ СТРАНИЦЫ «РАБОТЫ» === */
+  html body.bc-inner-nav main .ev-v2 {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: clamp(32px, 4vw, 56px) clamp(16px, 4vw, 64px) clamp(56px, 6vw, 88px) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Убираем рамку и розовую подложку у "Сезон 2026 скоро анонс ближайших событий" */
+  html body.bc-inner-nav main .ev-v2-topbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin: 0 0 12px 0 !important;
+  }
+  html body.bc-inner-nav main .ev-v2-live-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav main .ev-v2-live-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Заголовок и подзаголовок как на странице "Работы" */
+  html body.bc-inner-nav main .ev-v2-head {
+    border-bottom: 0 !important;
+    padding: 0 0 28px 0 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main h1.ev-v2-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(26px, 2.6vw, 34px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.01em !important;
+    color: #161616 !important;
+    margin: 0 0 10px 0 !important;
+    max-width: 100% !important;
+  }
+  html body.bc-inner-nav main p.ev-v2-lead {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #625B55 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* Фильтры 1-в-1 как на странице "Работы" */
+  html body.bc-inner-nav main .ev-v2-filterbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px 24px !important;
+    min-height: 52px !important;
+    border-top: 1px solid #D8D3C8 !important;
+    border-bottom: 1px solid #D8D3C8 !important;
+    padding: 0 !important;
+    margin: 0 0 36px 0 !important;
+  }
+  html body.bc-inner-nav main .ev-v2-pills {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    gap: 6px 24px !important;
+    min-height: 50px !important;
+  }
+  html body.bc-inner-nav main button.ev-v2-filter-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 12px 0 !important;
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+    cursor: pointer !important;
+    transition: color 0.2s ease, border-color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main button.ev-v2-filter-btn:hover,
+  html body.bc-inner-nav main button.ev-v2-filter-btn.is-active {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav main button.ev-v2-filter-btn.is-active {
+    font-weight: 500 !important;
+    border-bottom-color: #161616 !important;
+  }
+  html body.bc-inner-nav main .ev-v2-city-wrap {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav main .ev-v2-city-select {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid #D8D3C8 !important;
+    border-radius: 0 !important;
+    padding: 4px 18px 4px 2px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    cursor: pointer !important;
+  }
+
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main .ev-v2 {
+      padding: 24px 16px 48px !important;
+    }
+    html body.bc-inner-nav main .ev-v2-pills {
+      gap: 4px 16px !important;
+      width: 100% !important;
+    }
+    html body.bc-inner-nav main button.ev-v2-filter-btn {
+      font-size: 12px !important;
+    }
+    html body.bc-inner-nav main .ev-v2-city-wrap {
+      padding: 0 0 10px 0 !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav bc-home-header">
@@ -4437,12 +4597,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <main>
     <div class="ev-v2">
   <div class="ev-v2-topbar">
-    <nav class="ev-v2-crumbs" aria-label="Навигация">
-      <a href="/">Главная</a>
-      <span aria-hidden="true">/</span>
-      <span>События и выставки</span>
-    </nav>
-    <span class="ev-v2-live-pill"><span class="ev-v2-live-dot" aria-hidden="true"></span>Сезон 2026 · 2 ближайших события офлайн</span>
+    <span class="ev-v2-live-pill"><span class="ev-v2-live-dot" aria-hidden="true"></span>Сезон 2026 скоро анонс ближайших событий</span>
   </div>
 
   <div class="ev-v2-head">
@@ -4452,63 +4607,13 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     
   </div>
 
-  <!-- Ближайшая флагманская выставка -->
-  <section class="ev-v2-featured" aria-label="Ближайшее событие">
-    <div class="ev-v2-feat-media">
-      <picture>
-        <source srcset="/images/events/event-mlyn-december.webp" type="image/webp">
-        <img src="/images/events/event-mlyn-december.jpg" alt="Выставка изделий ручной работы «Чароўны Млын», Минск" loading="eager">
-      </picture>
-      <div class="ev-v2-feat-grad" aria-hidden="true"></div>
-      <div class="ev-v2-feat-badges">
-        <span class="ev-v2-feat-badge-dark"><span class="ev-v2-live-dot" aria-hidden="true"></span>Ближайшая выставка</span>
-        <span class="ev-v2-feat-badge-light">Минск · БелЭкспо</span>
-      </div>
-      <div class="ev-v2-feat-ov">
-        <span class="ev-v2-feat-ov-kicker">10–13 декабря 2026</span>
-        <p class="ev-v2-feat-ov-text">Увидеть скульптуры BYCRAFT вживую и познакомиться с автором.</p>
-      </div>
-    </div>
-
-    <div class="ev-v2-feat-body">
-      <div>
-        <p class="ev-v2-feat-date">10–13 декабря 2026 · Минск</p>
-        <h2 class="ev-v2-feat-title">Выставка изделий ручной работы «Чароўны Млын»</h2>
-        <p class="ev-v2-feat-desc">Зимний «Чароўны Млын» — крупнейшая минская выставка-ярмарка авторских предметов интерьера, скульптуры и ремёсел накануне праздников. На стенде BYCRAFT можно рассмотреть фактуру сувеля при живом освещении.</p>
-
-        <div class="ev-v2-feat-meta">
-          <div><strong>Площадка:</strong> БелЭкспо, Минск, пр. Победителей, 14</div>
-          <div><strong>Часы работы:</strong> 10 дек: 12:00–19:00 · 11–12 дек: 11:00–19:30 · 13 дек: 11:00–18:00</div>
-          <div><strong>Сайт выставки:</strong> <a href="https://mill.by/" target="_blank" rel="noopener noreferrer">mill.by</a></div>
-        </div>
-      </div>
-
-      <div>
-        <div class="ev-v2-feat-actions">
-          <button type="button" class="ev-v2-btn-dark ev-v2-open-modal"
-            data-title="Выставка изделий ручной работы «Чароўны Млын»"
-            data-date="10–13 декабря 2026 · Минск, пр. Победителей, 14"
-            data-desc="Зимний Млын проходит накануне любимых праздников — Нового года и Рождества, собирая талантливых мастеров и дизайнеров со всей Беларуси. 10 дек: 12:00–19:00 · 11, 12 дек: 11:00–19:30 · 13 дек: 11:00–18:00. Сайт: https://mill.by/">Подробнее о выставке</button>
-          <button type="button" class="ev-v2-btn-light ev-v2-ics-btn"
-            data-ics-file="bycraft-mlyn-2026.ics"
-            data-ics-title="BYCRAFT на выставке «Чароўны Млын»"
-            data-ics-start="20261210T120000"
-            data-ics-end="20261213T180000"
-            data-ics-loc="БелЭкспо, пр. Победителей, 14, Минск"
-            data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Валентин Атрош).">В календарь (.ics)</button>
-        </div>
-        
-      </div>
-    </div>
-  </section>
-
   <!-- Фильтры -->
   <div class="ev-v2-filterbar" role="region" aria-label="Фильтр событий">
     <div class="ev-v2-pills">
-      <button type="button" class="ev-v2-filter-btn is-active" data-cat="all">Все события (9)</button>
+      <button type="button" class="ev-v2-filter-btn is-active" data-cat="all">Все события (10)</button>
       <button type="button" class="ev-v2-filter-btn" data-cat="upcoming">Ближайшие (1)</button>
       <button type="button" class="ev-v2-filter-btn" data-cat="significant">Значимые и награды (3)</button>
-      <button type="button" class="ev-v2-filter-btn" data-cat="archive">Архив (5)</button>
+      <button type="button" class="ev-v2-filter-btn" data-cat="archive">Архив (6)</button>
     </div>
 
     <div class="ev-v2-city-wrap">
@@ -4551,6 +4656,27 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Валентин Атрош).">
           <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
         </button>
+      </div>
+    </article>
+
+      <article class="ev-v2-card" data-cat="archive" data-city="minsk">
+      <div>
+        <div class="ev-v2-card-media">
+          <picture><source srcset="/images/events/event-mlyn-december.webp" type="image/webp"><img src="/images/events/event-mlyn-december.jpg" alt="Выставка изделий ручной работы «Чароўны Млын», Минск" loading="lazy"></picture>
+          <span class="ev-v2-card-tag ev-v2-card-tag--archive">Архив · Декабрь 2026</span>
+        </div>
+        <div class="ev-v2-card-body">
+          <p class="ev-v2-card-date"><span>10–13 декабря 2026</span><span class="ev-v2-card-city">Минск</span></p>
+          <h3 class="ev-v2-card-title">Выставка изделий ручной работы «Чароўны Млын»</h3>
+          <p class="ev-v2-card-desc">Зимний «Чароўны Млын» — крупнейшая минская выставка-ярмарка авторских предметов интерьера, скульптуры и ремёсел накануне праздников.</p>
+          <p class="ev-v2-card-place">Минск, БелЭкспо, пр. Победителей, 14</p>
+        </div>
+      </div>
+      <div class="ev-v2-card-foot">
+        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
+          data-title="Выставка изделий ручной работы «Чароўны Млын»"
+          data-date="10–13 декабря 2026 · Минск, пр. Победителей, 14"
+          data-desc="Зимний Млын проходит накануне любимых праздников — Нового года и Рождества, собирая талантливых мастеров и дизайнеров со всей Беларуси. 10 дек: 12:00–19:00 · 11, 12 дек: 11:00–19:30 · 13 дек: 11:00–18:00. Сайт: https://mill.by/">Подробнее о выставке</button>
       </div>
     </article>
 
@@ -4704,31 +4830,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       </div>
     </article>
     </div>
-
-  <!-- Тёмный блок визита в мастерскую -->
-  <section class="ev-v2-studio" aria-label="Визит в мастерскую">
-    <div>
-      <p class="ev-v2-studio-kicker">Визит в мастерскую · Минск</p>
-      <h2 class="ev-v2-studio-title">Индивидуальный визит в мастерскую и знакомство с автором</h2>
-      <p class="ev-v2-studio-text">Приглашаем в мастерскую под Минском: вы сможете увидеть процесс создания скульптур, прикоснуться к материалу, оценить переливы сувеля при живом освещении и выбрать работу лично.</p>
-
-      <div class="ev-v2-studio-pts">
-        <div class="ev-v2-studio-pt"><span class="ev-v2-studio-num">01</span><span>Личная встреча с Валентином Атрошем по записи</span></div>
-        <div class="ev-v2-studio-pt"><span class="ev-v2-studio-num">02</span><span>Просмотр всех доступных работ при живом свете</span></div>
-        <div class="ev-v2-studio-pt"><span class="ev-v2-studio-num">03</span><span>Подбор объекта для частного или проектного интерьера</span></div>
-      </div>
-    </div>
-
-    <div class="ev-v2-studio-box">
-      <h3 class="ev-v2-studio-box-title">Согласовать время визита</h3>
-      <p class="ev-v2-studio-box-sub">Оставьте заявку — мы свяжемся в течение рабочего дня для выбора удобной даты.</p>
-      <button type="button" class="ev-v2-studio-cta"
-        data-form-title="Записаться на визит в мастерскую"
-        data-form-sub=""
-        onclick="window.openBycraftModal && window.openBycraftModal(event); return false;">Записаться на визит</button>
-      <a href="https://t.me/bycraft_by" target="_blank" rel="noopener" class="ev-v2-studio-tg">Написать в Telegram ↗</a>
-    </div>
-  </section>
 
   <!-- Блок для кураторов и прессы -->
   
