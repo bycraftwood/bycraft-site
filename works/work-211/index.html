@@ -4676,6 +4676,201 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     }
   }
 /* === /BC_PD_CARD_POLISH === */
+
+/* === BC_PD_UX_UPGRADE === */
+  /* Разрешаем position: sticky внутри карточки */
+  html body.bc-inner-nav main,
+  html body.bc-inner-nav main section.product-detail.pd-v2 {
+    overflow: visible !important;
+  }
+
+  /* 1. Цена и переключатель BYN / RUB в одной строке */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: flex-start !important;
+    gap: 8px 18px !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-val,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-val {
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-bar--detail,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-bar--detail {
+    display: inline-flex !important;
+    align-items: center !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-label,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-label,
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note {
+    display: none !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .bc-curr-switch--pill,
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-switch--pill {
+    background: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .bc-curr-seg,
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-seg {
+    display: inline-flex !important;
+    align-items: center !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    gap: 10px !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .bc-curr-seg .bc-curr-btn,
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-seg .bc-curr-btn {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 2px 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    color: rgba(22, 22, 22, 0.48) !important;
+    -webkit-text-fill-color: rgba(22, 22, 22, 0.48) !important;
+    cursor: pointer !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .bc-curr-seg .bc-curr-btn.is-active,
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-seg .bc-curr-btn.is-active {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #B6452C !important;
+    -webkit-text-fill-color: #B6452C !important;
+    border-bottom-color: #B6452C !important;
+    font-weight: 600 !important;
+  }
+
+  /* 2. На компьютере правая колонка (и галерея) плавно фиксируется при прокрутке */
+  @media (min-width: 900px) {
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-grid,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-grid {
+      align-items: start !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-gallery,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-gallery {
+      position: -webkit-sticky !important;
+      position: sticky !important;
+      top: 28px !important;
+      align-self: start !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-info,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-info {
+      position: -webkit-sticky !important;
+      position: sticky !important;
+      top: 28px !important;
+      align-self: start !important;
+    }
+  }
+
+  /* 3. На компьютере свайп скрыт; на телефоне (<= 899px) включается свайп пальцем */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe {
+    display: none !important;
+  }
+
+  @media (max-width: 899px) {
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-info,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-info {
+      position: static !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-gallery--has-swipe .pd-v2-thumbs,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-gallery--has-swipe .pd-v2-thumbs,
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-gallery--has-swipe .pd-v2-main,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-gallery--has-swipe .pd-v2-main {
+      display: none !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-gallery--has-swipe .pd-v2-swipe,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-gallery--has-swipe .pd-v2-swipe {
+      display: block !important;
+      width: 100% !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-track,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-track {
+      display: flex !important;
+      flex-direction: row !important;
+      flex-wrap: nowrap !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      scroll-snap-type: x mandatory !important;
+      -webkit-overflow-scrolling: touch !important;
+      scrollbar-width: none !important;
+      gap: 0 !important;
+      width: 100% !important;
+      background: #E5E1D9 !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-track::-webkit-scrollbar,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-track::-webkit-scrollbar {
+      display: none !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-slide,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-slide {
+      flex: 0 0 100% !important;
+      width: 100% !important;
+      min-width: 100% !important;
+      aspect-ratio: 4 / 5 !important;
+      scroll-snap-align: start !important;
+      scroll-snap-stop: always !important;
+      overflow: hidden !important;
+      position: relative !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-slide picture,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-slide picture,
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-slide img,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-slide img {
+      display: block !important;
+      width: 100% !important;
+      height: 100% !important;
+      aspect-ratio: 4 / 5 !important;
+      object-fit: cover !important;
+      object-position: center !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-dots,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-dots {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 8px !important;
+      padding: 12px 0 2px 0 !important;
+      margin: 0 !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-dot,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-dot {
+      width: 6px !important;
+      height: 6px !important;
+      min-width: 6px !important;
+      min-height: 6px !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      border: 0 !important;
+      border-radius: 50% !important;
+      background: rgba(22, 22, 22, 0.22) !important;
+      cursor: pointer !important;
+      transition: background-color 0.2s ease, transform 0.2s ease !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-swipe-dot.is-active,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-swipe-dot.is-active {
+      background: #161616 !important;
+      transform: scale(1.25) !important;
+    }
+  }
+/* === /BC_PD_UX_UPGRADE === */
 </style>
 <style id="bc-footer-unified-patch">
   /* Единый подвал на всех страницах: заголовки #B6452C (перебивает bc-footer-v2-style) + рукописный Bycraft */
@@ -5018,7 +5213,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   </div>
 
   <div class="pd-v2-grid">
-    <div class="pd-v2-gallery">
+    <div class="pd-v2-gallery pd-v2-gallery--has-swipe">
       <div class="pd-v2-thumbs">
           <button type="button" class="pd-v2-thumb is-active" data-webp="/images/works/work-211.webp?v=3" data-jpg="/images/works/work-211.jpg?v=3" data-label="Общий ракурс" aria-label="Фото 1: Общий ракурс"><picture><source srcset="/images/works/work-211.webp?v=3" type="image/webp"><img src="/images/works/work-211.jpg?v=3" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-211-detail.webp" data-jpg="/images/works/work-211-detail.jpg" data-label="Второй ракурс" aria-label="Фото 2: Второй ракурс"><picture><source srcset="/images/works/work-211-detail.webp" type="image/webp"><img src="/images/works/work-211-detail.jpg" alt=""></picture></button>
@@ -5031,6 +5226,19 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </picture>
         <div id="pd-v2-badge" class="pd-v2-badge">1/3 • Общий ракурс</div>
         <button type="button" id="pd-v2-zoom" class="pd-v2-zoom" title="Увеличить фото" aria-label="Увеличить фото"></button>
+      </div>
+    
+      <div class="pd-v2-swipe" aria-label="Галерея фотографий">
+        <div class="pd-v2-swipe-track">
+        <div class="pd-v2-swipe-slide"><picture><source srcset="/images/works/work-211.webp?v=3" type="image/webp"><img src="/images/works/work-211.jpg?v=3" alt="Скульптурный арт-объект № 211 из сувеля берёзы — Общий ракурс" loading="eager"></picture></div>
+        <div class="pd-v2-swipe-slide"><picture><source srcset="/images/works/work-211-detail.webp" type="image/webp"><img src="/images/works/work-211-detail.jpg" alt="Скульптурный арт-объект № 211 из сувеля берёзы — Второй ракурс" loading="eager"></picture></div>
+        <div class="pd-v2-swipe-slide"><picture><source srcset="/images/works/work-211-detail-1.webp" type="image/webp"><img src="/images/works/work-211-detail-1.jpg" alt="Скульптурный арт-объект № 211 из сувеля берёзы — Крупный план" loading="eager"></picture></div>
+        </div>
+        <div class="pd-v2-swipe-dots" aria-hidden="true">
+        <button type="button" class="pd-v2-swipe-dot is-active" aria-label="Фото 1"></button>
+        <button type="button" class="pd-v2-swipe-dot" aria-label="Фото 2"></button>
+        <button type="button" class="pd-v2-swipe-dot" aria-label="Фото 3"></button>
+        </div>
       </div>
     </div>
 
@@ -5991,6 +6199,29 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
     });
   }
+
+/* bc-pd-swipe-js */
+  var swipeTrack = root.querySelector('.pd-v2-swipe-track');
+  var swipeDots = Array.prototype.slice.call(root.querySelectorAll('.pd-v2-swipe-dot'));
+  if (swipeTrack && swipeDots.length) {
+    var syncSwipeDots = function () {
+      var w = swipeTrack.clientWidth || 1;
+      var i = Math.round(swipeTrack.scrollLeft / w);
+      if (i < 0) i = 0;
+      if (i >= swipeDots.length) i = swipeDots.length - 1;
+      swipeDots.forEach(function (d, idx) {
+        d.classList.toggle('is-active', idx === i);
+      });
+    };
+    swipeTrack.addEventListener('scroll', syncSwipeDots, { passive: true });
+    swipeDots.forEach(function (dot, idx) {
+      dot.addEventListener('click', function () {
+        var w = swipeTrack.clientWidth || 0;
+        swipeTrack.scrollTo({ left: idx * w, behavior: 'smooth' });
+      });
+    });
+  }
+/* /bc-pd-swipe-js */
 })();
 </script>
 
