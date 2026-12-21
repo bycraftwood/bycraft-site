@@ -35,6 +35,15 @@
     return 'BYN';
   }
 
+  function todayStr() {
+    var d = new Date();
+    var dd = String(d.getDate());
+    var mm = String(d.getMonth() + 1);
+    if (dd.length < 2) dd = '0' + dd;
+    if (mm.length < 2) mm = '0' + mm;
+    return dd + '.' + mm + '.' + d.getFullYear();
+  }
+
   function formatIsoDate(iso) {
     var m = String(iso || '').match(/(\d{4})-(\d{2})-(\d{2})/);
     return m ? (m[3] + '.' + m[2] + '.' + m[1]) : '';
@@ -77,11 +86,10 @@
       els[i].setAttribute('data-rub', newRub);
     }
 
-    if (activeDate) {
-      var notes = document.querySelectorAll('[data-bc-rub-note]');
-      for (var k = 0; k < notes.length; k++) {
-        notes[k].textContent = 'по курсу на ' + activeDate;
-      }
+    var showDate = activeDate || todayStr();
+    var notes = document.querySelectorAll('[data-bc-rub-note]');
+    for (var k = 0; k < notes.length; k++) {
+      notes[k].textContent = 'по курсу на ' + showDate;
     }
   }
 
@@ -164,7 +172,7 @@
       var raw = window.localStorage.getItem(RATE_CACHE_KEY);
       if (!raw) return null;
       var data = JSON.parse(raw);
-      if (data && data.rate && data.ts && (Date.now() - data.ts) < CACHE_TTL_MS) {
+      if (data && data.rate && data.ts && data.day === todayStr() && (Date.now() - data.ts) < CACHE_TTL_MS) {
         return data;
       }
     } catch (e) {}
@@ -175,7 +183,8 @@
     try {
       window.localStorage.setItem(RATE_CACHE_KEY, JSON.stringify({
         rate: rate,
-        date: dateStr,
+        date: dateStr || todayStr(),
+        day: todayStr(),
         ts: Date.now()
       }));
     } catch (e) {}
@@ -282,6 +291,7 @@
     if (curr !== 'BYN' && curr !== 'RUB') return;
     try { window.localStorage.setItem(STORAGE_KEY, curr); } catch (err) {}
     if (activeRate) updateDynamicRubAttributes(activeRate, activeDate);
+    else if (curr === 'RUB') fetchLiveRate();
     applyCurrency(curr);
   });
 

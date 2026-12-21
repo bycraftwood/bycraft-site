@@ -85,9 +85,6 @@
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../css/style.css?v=2169">
 
-
-
-
 <!-- BYCRAFT 4:3 Photos & Modal Styles -->
 <style id="bc-unified-styles">
 /* 1. Возвращение строгого формата 4:3 для фото на карточке работы и в галереях */
@@ -260,13 +257,6 @@ img {
   .bc-modal__container { padding: 26px 18px 20px !important; }
 }
 </style>
-
-
-
-
-
-
-
 
 <!-- BYCRAFT Unified Core: Header, 4:3 Gallery, Modal & Mobile Responsive Start -->
 <style id="bc-unified-styles">
@@ -687,7 +677,6 @@ footer a[href^="mailto:"],
 }
 </style>
 
-
 <!-- BYCRAFT Unified Core End -->
 
   
@@ -880,8 +869,6 @@ footer a[href^="mailto:"],
     }
   </style>
 
-
-
 <style id="bycraft-mobile-nav-v4">
 /* Мобильное меню v4: закрыто по умолчанию, открывается только по кнопке */
 @media screen and (max-width: 900px) {
@@ -1005,7 +992,6 @@ footer a[href^="mailto:"],
 }
 </style>
 
-
 <style id="work-photos-no-scale">
 .work-detail-photos-grid img,
 .work-detail-photos-grid picture img {
@@ -1026,7 +1012,6 @@ footer a[href^="mailto:"],
   .work-detail-photos-grid { overflow: hidden !important; max-width: 100% !important; }
 }
 </style>
-
 
 <style id="footer-force-v2140">
 html body footer.site-footer, html body .site-footer {
@@ -4684,14 +4669,15 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     overflow: visible !important;
   }
 
-  /* 1. Цена и переключатель BYN / RUB в одной строке */
+  /* 1. Цена слева, переключатель BYN / RUB и "по курсу на ..." справа */
   html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row,
   html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row {
     display: flex !important;
     flex-wrap: wrap !important;
-    align-items: baseline !important;
-    justify-content: flex-start !important;
-    gap: 8px 18px !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    gap: 8px 16px !important;
+    width: 100% !important;
   }
   html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-val,
   html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-val {
@@ -4702,17 +4688,34 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   }
   html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-bar--detail,
   html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-bar--detail {
-    display: inline-flex !important;
-    align-items: center !important;
+    margin-left: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    text-align: right !important;
+    gap: 4px !important;
     width: auto !important;
-    margin: 0 !important;
     padding: 0 !important;
   }
   html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-label,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-label,
-  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note {
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-label {
     display: none !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note[hidden],
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note[hidden] {
+    display: none !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note:not([hidden]),
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-price-row .bc-curr-note:not([hidden]) {
+    display: block !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+    color: #625B55 !important;
+    text-align: right !important;
+    white-space: nowrap !important;
+    margin: 0 !important;
   }
   html body.bc-inner-nav main section.product-detail.pd-v2 .bc-curr-switch--pill,
   html body.bc-inner-nav section.product-detail.pd-v2 .bc-curr-switch--pill {
@@ -4755,6 +4758,25 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     -webkit-text-fill-color: #B6452C !important;
     border-bottom-color: #B6452C !important;
     font-weight: 600 !important;
+  }
+
+  /* Главная кнопка "Забронировать работу" без капса, в одном стиле с контурной */
+  html body.bc-inner-nav main section.product-detail.pd-v2 button.pd-v2-btn-primary,
+  html body.bc-inner-nav section.product-detail.pd-v2 button.pd-v2-btn-primary {
+    border-radius: 0 !important;
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    letter-spacing: 0.02em !important;
+    text-transform: none !important;
+    border: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 button.pd-v2-btn-primary:hover,
+  html body.bc-inner-nav section.product-detail.pd-v2 button.pd-v2-btn-primary:hover {
+    background: #B6452C !important;
   }
 
   /* 2. На компьютере правая колонка (и галерея) плавно фиксируется при прокрутке */
@@ -5230,14 +5252,13 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       <div>
         <div class="pd-v2-status-row"><span class="pd-v2-status-pill pd-v2-status-pill--sold"><span class="pd-v2-status-dot pd-v2-status-dot--sold" aria-hidden="true"></span>Продана · В частной коллекции</span></div>
         <h1 class="pd-v2-title">Скульптурный арт-объект №&nbsp;146</h1>
-        <p class="pd-v2-subtitle">Единственный экземпляр</p>
       </div>
 
       
 
       <dl class="pd-v2-specs">
         <div><dt>Габариты</dt><dd>Д 52 × Ш 45 × В 15 см</dd></div>
-        <div><dt>Вес объекта</dt><dd>по запросу</dd></div>
+        <div><dt>Вес</dt><dd>по запросу</dd></div>
         <div><dt>Материал</dt><dd>Сувель берёзы · Обжиг огнём</dd></div>
         <div><dt>Год</dt><dd>2026</dd></div>
       </dl>
@@ -5260,28 +5281,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     </div>
   </div>
 
-  <div class="pd-v2-story">
-    <div>
-      <span class="pd-v2-story-kicker">История объекта</span>
-      <h2 class="pd-v2-story-title">Особенности формы №&nbsp;146</h2>
-    </div>
-    <div class="pd-v2-story-body">
-      <p>Рисунок волокон сувеля невозможно предсказать. Каждая скульптура диктует свою форму в процессе обработки, поэтому сделать две одинаковые работы невозможно. Края этой работы обожжены огнём: тёмный контур подчёркивает тёплый медовый узор внутри, хорошо смотрится на журнальном столике, консоли или комоде.</p>
-          <p>Каждая скульптура маркируется уникальным номером и личной подписью мастера.</p>
-      <div class="pd-v2-stamp-row">
-        <div class="pd-v2-stamp">
-          <div class="pd-v2-stamp-badge">BC</div>
-          <div>
-            <div class="pd-v2-stamp-title">Авторское клеймо и сертификат</div>
-            <div class="pd-v2-stamp-sub">Валентин Атрош · «BYCRAFT · 146 · 2026»</div>
-          </div>
-        </div>
-        <div class="pd-v2-cert-thumb">
-          <img src="/images/works/sertifikat.jpg" alt="Сертификат подлинности" loading="lazy" onerror="this.onerror=null;this.src='/images/works/sertifikat.webp'">
-        </div>
-      </div>
-    </div>
-  </div>
+  
 
   <section class="pd-other">
       <div class="pd-other-head">
@@ -5510,13 +5510,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 </footer>
   <script src="../../js/main.js?v=1050"></script>
 
-
-
-
-
-
-
-
 <script id="bycraft-lightbox-fix">
 (function() {
   function initLightboxFix() {
@@ -5597,8 +5590,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 })();
 </script>
 
-
-
 <script id="bycraft-mobile-nav-v4">
 (function () {
   function ready(fn) {
@@ -5655,25 +5646,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   });
 })();
 </script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <script id="bc-unified-scripts">
 (function () {
@@ -5976,7 +5948,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 })();
 </script>
 
-
 <script id="bc-modal-photo-patch">
 (function () {
   function findWorkImage(fromEl) {
@@ -6031,7 +6002,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 })();
 </script>
 
-
 <script id="bycraft-similar-title">
 (function () {
   var _open = window.openBycraftModal;
@@ -6056,7 +6026,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   };
 })();
 </script>
-
 
 <script id="bycraft-form-title-data">
 (function(){
@@ -6084,7 +6053,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 </script>
 
 <script src="/js/bc-nav.js?v=1" defer></script>
-<script src="/js/bc-currency.js?v=6"></script>
+<script src="/js/bc-currency.js?v=7"></script>
 <script id="bc-pd-share-js">
 (function () {
   document.addEventListener('click', function (e) {
