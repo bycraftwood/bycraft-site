@@ -18,7 +18,7 @@
   <meta property="og:title" content="Скульптура № 192 из сувеля берёзы — в наличии · BYCRAFT">
   <meta property="og:description" content="Скульптура № 192 из берёзового сувеля, обжиг огнём. В наличии: 2 300 BYN / 65 800 ₽. Единственный экземпляр, авторская работа Валентина Атроша.">
   <meta property="og:url" content="https://bycraft.by/works/work-192/">
-  <meta property="og:image" content="https://bycraft.by/images/works/work-192.jpg">
+  <meta property="og:image" content="https://bycraft.by/images/works/work-192.jpg?v=5">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ru_RU">
@@ -27,7 +27,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Скульптура № 192 из сувеля берёзы — в наличии · BYCRAFT">
   <meta name="twitter:description" content="Скульптура № 192 из берёзового сувеля, обжиг огнём. В наличии: 2 300 BYN / 65 800 ₽. Единственный экземпляр, авторская работа Валентина Атроша.">
-  <meta name="twitter:image" content="https://bycraft.by/images/works/work-192.jpg">
+  <meta name="twitter:image" content="https://bycraft.by/images/works/work-192.jpg?v=5">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -71,7 +71,7 @@
   "height": "19 cm",
   "width": "52 cm",
   "depth": "37 cm",
-  "image": "https://bycraft.by/images/works/work-192.jpg",
+  "image": "https://bycraft.by/images/works/work-192.jpg?v=5",
   "url": "https://bycraft.by/works/work-192/",
   "offers": {
     "@type": "Offer",
@@ -4504,6 +4504,177 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       font-size: 11px !important;
     }
   }
+
+/* === BC_PD_CARD_POLISH === */
+  /* 1. Статус "В наличии": без рамки, без розовой подложки и без капса */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-status-row,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-row {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-status-pill,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-status-pill--sold,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill--sold {
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+  }
+
+  /* 2. Кнопка "Запросить видеообзор": как "Забронировать объект", при наведении тёмная со светлым текстом */
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-outline,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline {
+    border-radius: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    border: 1px solid #161616 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    letter-spacing: 0.02em !important;
+    text-transform: none !important;
+    text-align: center !important;
+    min-height: 46px !important;
+    padding: 12px 18px !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-outline:hover,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline:hover,
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-outline:focus-visible,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline:focus-visible {
+    background: #161616 !important;
+    background-color: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border-color: #161616 !important;
+    opacity: 1 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-outline:hover span,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline:hover span,
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-outline:focus-visible span,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-outline:focus-visible span {
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+
+  /* 3. Ссылка "Поделиться с дизайнером" под кнопками */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-quiet-links,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-quiet-links {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin: 2px 0 6px 0 !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-quiet-links button.pd-quiet-link.pd-share-btn,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-quiet-links button.pd-quiet-link.pd-share-btn {
+    display: inline-block !important;
+    width: auto !important;
+    min-height: 0 !important;
+    padding: 0 0 2px 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(22, 22, 22, 0.35) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0.01em !important;
+    text-transform: none !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+    cursor: pointer !important;
+    transition: color 0.2s ease, border-color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-quiet-links button.pd-quiet-link.pd-share-btn:hover,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-quiet-links button.pd-quiet-link.pd-share-btn:hover {
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    border-bottom-color: #B6452C !important;
+  }
+
+  /* 4. Нижний блок "работы в наличии": ссылка справа, отступы как на странице Работы, статус без капса */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-head,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-head {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    margin: 0 0 22px 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-grid,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 14px 4px !important;
+    row-gap: 14px !important;
+    column-gap: 4px !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-status,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    color: #161616 !important;
+  }
+  @media (max-width: 1024px) {
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-grid,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px 4px !important;
+      row-gap: 12px !important;
+      column-gap: 4px !important;
+    }
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-grid,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px 4px !important;
+      row-gap: 12px !important;
+      column-gap: 4px !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-status,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status {
+      font-size: 11px !important;
+    }
+  }
+/* === /BC_PD_CARD_POLISH === */
 </style>
 <style id="bc-footer-unified-patch">
   /* Единый подвал на всех страницах: заголовки #B6452C (перебивает bc-footer-v2-style) + рукописный Bycraft */
@@ -4850,15 +5021,15 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   <div class="pd-v2-grid">
     <div class="pd-v2-gallery">
       <div class="pd-v2-thumbs">
-          <button type="button" class="pd-v2-thumb is-active" data-webp="/images/works/work-192.webp?v=4" data-jpg="/images/works/work-192.jpg?v=4" data-label="Общий ракурс (геометрия формы)" aria-label="Фото 1: Общий ракурс (геометрия формы)"><picture><source srcset="/images/works/work-192.webp?v=4" type="image/webp"><img src="/images/works/work-192.jpg?v=4" alt=""></picture></button>
+          <button type="button" class="pd-v2-thumb is-active" data-webp="/images/works/work-192.webp?v=5" data-jpg="/images/works/work-192.jpg?v=5" data-label="Общий ракурс (геометрия формы)" aria-label="Фото 1: Общий ракурс (геометрия формы)"><picture><source srcset="/images/works/work-192.webp?v=5" type="image/webp"><img src="/images/works/work-192.jpg?v=5" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-192-detail.webp" data-jpg="/images/works/work-192-detail.jpg" data-label="Второй ракурс (чатоянси и край)" aria-label="Фото 2: Второй ракурс (чатоянси и край)"><picture><source srcset="/images/works/work-192-detail.webp" type="image/webp"><img src="/images/works/work-192-detail.jpg" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-192-detail-1.webp" data-jpg="/images/works/work-192-detail-1.jpg" data-label="Крупный план (волокна и подставка)" aria-label="Фото 3: Крупный план (волокна и подставка)"><picture><source srcset="/images/works/work-192-detail-1.webp" type="image/webp"><img src="/images/works/work-192-detail-1.jpg" alt=""></picture></button>
           <button type="button" class="pd-v2-thumb" data-webp="/images/works/work-192-detail-2.webp" data-jpg="/images/works/work-192-detail-2.jpg" data-label="Дополнительный ракурс" aria-label="Фото 4: Дополнительный ракурс"><picture><source srcset="/images/works/work-192-detail-2.webp" type="image/webp"><img src="/images/works/work-192-detail-2.jpg" alt=""></picture></button>
         </div>
       <div class="pd-v2-main">
         <picture>
-          <source id="pd-v2-main-webp" srcset="/images/works/work-192.webp?v=4" type="image/webp">
-          <img id="pd-v2-main-img" src="/images/works/work-192.jpg?v=4" alt="Скульптурный арт-объект № 192 из сувеля берёзы">
+          <source id="pd-v2-main-webp" srcset="/images/works/work-192.webp?v=5" type="image/webp">
+          <img id="pd-v2-main-img" src="/images/works/work-192.jpg?v=5" alt="Скульптурный арт-объект № 192 из сувеля берёзы">
         </picture>
         <div id="pd-v2-badge" class="pd-v2-badge">1/4 • Общий ракурс (геометрия формы)</div>
         <button type="button" id="pd-v2-zoom" class="pd-v2-zoom" title="Увеличить фото" aria-label="Увеличить фото">
@@ -4882,18 +5053,18 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <div><dt>Материал</dt><dd>Сувель берёзы · Обжиг огнём</dd></div> <div><dt>Год</dt><dd>2026</dd></div>
       </dl>
 
-      <div class="pd-faq" aria-label="Частые вопросы о доставке и уходе">
+      <div class="pd-faq" aria-label="Доставка, оплата и уход за изделием">
           <details class="pd-faq-item">
             <summary class="pd-faq-q"><span>Доставка</span><span class="pd-faq-plus" aria-hidden="true">+</span></summary>
             <div class="pd-faq-a">Минск — курьером (1–2 дня), Москва и СПб — СДЭК (3–5 дней), РФ — СДЭК (4–8 дней), ЕС / США / Канада — по запросу.</div>
           </details>
           <details class="pd-faq-item">
-            <summary class="pd-faq-q"><span>Уход за изделием</span><span class="pd-faq-plus" aria-hidden="true">+</span></summary>
-            <div class="pd-faq-a">Изделия из берёзового сувеля не требуют дополнительного ухода.</div>
+            <summary class="pd-faq-q"><span>Оплата</span><span class="pd-faq-plus" aria-hidden="true">+</span></summary>
+            <div class="pd-faq-a">Наличный, безналичный расчёт. Для граждан РФ — оплата по СБП, Сбербанк, Т-Банк.</div>
           </details>
           <details class="pd-faq-item">
-            <summary class="pd-faq-q"><span>Видеообзор</span><span class="pd-faq-plus" aria-hidden="true">+</span></summary>
-            <div class="pd-faq-a">Покажем объект в Telegram со всех ракурсов при естественном освещении.</div>
+            <summary class="pd-faq-q"><span>Уход за изделием</span><span class="pd-faq-plus" aria-hidden="true">+</span></summary>
+            <div class="pd-faq-a">Изделия из берёзового сувеля не требуют дополнительного ухода.</div>
           </details>
         </div>
       </div>
