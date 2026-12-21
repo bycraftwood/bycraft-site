@@ -4442,6 +4442,59 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       grid-template-columns: 1fr !important;
     }
   }
+
+  /* === BC_WS_FORM_V2 === */
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-row {
+    width: 100% !important;
+    margin: 2px 0 0 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-label {
+    display: grid !important;
+    grid-template-columns: 18px 1fr !important;
+    column-gap: 10px !important;
+    align-items: start !important;
+    width: 100% !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-label input[type="checkbox"] {
+    width: 16px !important;
+    height: 16px !important;
+    min-width: 16px !important;
+    min-height: 16px !important;
+    margin: 2px 0 0 0 !important;
+    padding: 0 !important;
+    accent-color: #161616 !important;
+    cursor: pointer !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-label a {
+    color: #161616 !important;
+    text-decoration: underline !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-consent-hint {
+    margin: 6px 0 0 28px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit:disabled {
+    opacity: 0.42 !important;
+    cursor: not-allowed !important;
+    background: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 #wsVisitSuccess[hidden] {
+    display: none !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 #wsVisitSuccess:not([hidden]) {
+    display: block !important;
+  }
+/* === /BC_WS_FORM_V2 === */
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -4722,14 +4775,24 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
                   <input id="wsVisitContact" name="contact" type="text" required placeholder="+375 29 ... или @username">
                 </div>
               </div>
-              <div class="ws-field">
-                <label for="wsVisitTime">Удобный день / время</label>
-                <input id="wsVisitTime" name="time" type="text" placeholder="Например: среда после 16:00 или суббота днём">
+              <div class="ws-visit-row2">
+                <div class="ws-field">
+                  <label for="wsVisitRole">Кто вы?</label>
+                  <input id="wsVisitRole" name="role" type="text" placeholder="Клиент, дизайнер...">
+                </div>
+                <div class="ws-field">
+                  <label for="wsVisitTime">Удобный день / время</label>
+                  <input id="wsVisitTime" name="time" type="text" placeholder="Например: среда после 16:00">
+                </div>
               </div>
-              <button type="submit" id="wsVisitSubmitBtn" class="ws-visit-submit">Согласовать визит</button>
-              <p class="ws-visit-privacy">
-                Отправляя заявку, вы соглашаетесь с <a href="/privacy/">политикой обработки персональных данных</a>.
-              </p>
+              <div class="ws-consent-row">
+                <label for="wsVisitConsent" class="ws-consent-label">
+                  <input type="checkbox" id="wsVisitConsent" name="consent">
+                  <span>Согласен(на) на <a href="/privacy/" target="_blank" rel="noopener">обработку персональных данных</a></span>
+                </label>
+                <p id="wsVisitConsentHint" class="ws-consent-hint">Отметьте согласие, чтобы отправить заявку</p>
+              </div>
+              <button type="submit" id="wsVisitSubmitBtn" class="ws-visit-submit" disabled>Согласовать визит</button>
             </form>
             <div id="wsVisitSuccess" class="ws-visit-success" hidden>
               Заявка получена. Мы свяжемся с вами в течение рабочего дня для согласования даты и времени.
@@ -5719,6 +5782,30 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 <script id="bc-ws-visit-form-js">
 (function () {
   var WORKER_URL = "https://bycraft-form-notify.bycraftwood.workers.dev";
+
+  function syncConsent() {
+    var consent = document.getElementById("wsVisitConsent");
+    var btn = document.getElementById("wsVisitSubmitBtn");
+    var hint = document.getElementById("wsVisitConsentHint");
+    if (!consent || !btn) return;
+    var ok = !!consent.checked;
+    btn.disabled = !ok;
+    if (hint) hint.style.display = ok ? "none" : "block";
+  }
+
+  function initConsent() {
+    var consent = document.getElementById("wsVisitConsent");
+    if (!consent) return;
+    consent.addEventListener("change", syncConsent);
+    syncConsent();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initConsent);
+  } else {
+    initConsent();
+  }
+
   window.wsHandleVisitSubmit = function (e) {
     if (e && e.preventDefault) e.preventDefault();
     var form = document.getElementById("wsVisitForm");
@@ -5726,11 +5813,19 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     var btn = document.getElementById("wsVisitSubmitBtn");
     var nameEl = document.getElementById("wsVisitName");
     var contactEl = document.getElementById("wsVisitContact");
+    var roleEl = document.getElementById("wsVisitRole");
     var timeEl = document.getElementById("wsVisitTime");
+    var consentEl = document.getElementById("wsVisitConsent");
+
     if (!form || !nameEl || !contactEl) return false;
+    if (consentEl && !consentEl.checked) {
+      syncConsent();
+      return false;
+    }
 
     var name = (nameEl.value || "").trim();
     var contact = (contactEl.value || "").trim();
+    var role = roleEl ? (roleEl.value || "").trim() : "";
     var timeText = timeEl ? (timeEl.value || "").trim() : "";
     if (!name || !contact) return false;
 
@@ -5743,7 +5838,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       _subject: "BYCRAFT: Запись на визит в мастерскую",
       name: name,
       contact: contact,
-      role: "Визит в мастерскую",
+      role: role || "Визит в мастерскую",
       country: "",
       comment: timeText ? ("Удобный день / время: " + timeText) : "Уточнить удобный день и время",
       work_number: "",
@@ -5756,24 +5851,45 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       referrer: document.referrer || ""
     };
 
+    var finished = false;
     var done = function () {
+      if (finished) return;
+      finished = true;
       form.style.display = "none";
-      if (successBox) successBox.hidden = false;
+      if (successBox) {
+        successBox.hidden = false;
+        successBox.style.display = "block";
+      }
     };
 
-    var p1 = fetch("https://formsubmit.co/ajax/bycraftwood@mail.ru", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(payload)
-    }).catch(function () { return null; });
+    var safetyTimer = setTimeout(done, 4500);
 
-    var p2 = fetch(WORKER_URL, {
+    // Запасная отправка на почту в фоне (не блокирует интерфейс)
+    try {
+      fetch("https://formsubmit.co/ajax/bycraftwood@mail.ru", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload),
+        keepalive: true
+      }).catch(function () {});
+    } catch (err) {}
+
+    // Основная отправка в Telegram-бот
+    var opts = {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload)
-    }).catch(function () { return null; });
+    };
+    if (typeof AbortController !== "undefined") {
+      var ctrl = new AbortController();
+      opts.signal = ctrl.signal;
+      setTimeout(function () { try { ctrl.abort(); } catch (err) {} }, 4000);
+    }
 
-    Promise.all([p1, p2]).then(done).catch(done);
+    fetch(WORKER_URL, opts)
+      .then(function () { clearTimeout(safetyTimer); done(); })
+      .catch(function () { clearTimeout(safetyTimer); done(); });
+
     return false;
   };
 })();
