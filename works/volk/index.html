@@ -4336,6 +4336,454 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     }
   }
 </style>
+<style id="bc-exhibit-toteme-style">
+  /* === ВЫСТАВОЧНАЯ КАРТОЧКА В СТИЛЕ ОБЫЧНЫХ КАРТОЧЕК (ФОН #EFEDE8, 4:5, БЕЗ РАМОК) === */
+  html,
+  html.bc-js body.bc-inner-nav,
+  html body.bc-inner-nav,
+  html body.bc-inner-nav main,
+  html body.bc-inner-nav main section.ex-v2,
+  html body.bc-inner-nav footer.site-footer {
+    background: #EFEDE8 !important;
+    background-color: #EFEDE8 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main,
+  html body.bc-inner-nav main section.ex-v2 {
+    overflow: visible !important;
+  }
+  html body.bc-inner-nav main {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: clamp(20px, 3vw, 40px) clamp(16px, 4vw, 64px) clamp(64px, 7vw, 104px) !important;
+    box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav footer.site-footer {
+    border-top: 1px solid #DDD8CE !important;
+  }
+
+  /* Верхняя полоса и крошки: Работы / Выставочные работы / ... */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-topstrip {
+    border-bottom: 1px solid #D8D3C8 !important;
+    padding-bottom: 16px !important;
+    margin-bottom: 28px !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-crumbs,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-crumbs a,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-crumbs span {
+    display: inline-flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 300 !important;
+    text-transform: none !important;
+    letter-spacing: 0.01em !important;
+    color: #625B55 !important;
+    text-decoration: none !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-crumbs a:hover {
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-crumbs .ex-v2-crumb-cur {
+    color: #161616 !important;
+    font-weight: 500 !important;
+  }
+
+  /* Статус без рамки, розовой подложки и капса */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-pill--sold {
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-pill-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    flex-shrink: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-pill-dot--sold {
+    background: transparent !important;
+    border: 1px solid #625B55 !important;
+  }
+
+  /* Шапка работы и текстовые блоки без белых рамок */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-hero {
+    border-bottom: 1px solid #D8D3C8 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 h1.ex-v2-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(26px, 2.8vw, 36px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.01em !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-lead {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-metrics {
+    border-top: 1px solid #D8D3C8 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-chronicle,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-box {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-top: 1px solid #D8D3C8 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 16px 0 0 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-chron-item,
+  html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item {
+    border-top-color: #D8D3C8 !important;
+  }
+
+  /* Фото 4:5, убираем подпись на фото и увеличитель */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-grad,
+  html body.bc-inner-nav main section.ex-v2 #ex-v2-caption,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-caption,
+  html body.bc-inner-nav main section.ex-v2 #ex-v2-zoom,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-zoom {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-stage {
+    aspect-ratio: 4 / 5 !important;
+    background: #E5E1D9 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-stage img {
+    aspect-ratio: 4 / 5 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  /* На компьютере: слева миниатюры без текста, справа фото 4:5, обе колонки sticky */
+  @media (min-width: 900px) {
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-viewer-grid {
+      align-items: start !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-wrap {
+      display: flex !important;
+      flex-direction: row-reverse !important;
+      gap: 16px !important;
+      align-items: flex-start !important;
+      position: -webkit-sticky !important;
+      position: sticky !important;
+      top: 28px !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-stage {
+      flex: 1 1 0 !important;
+      min-width: 0 !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tabs,
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tabs--4 {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 12px !important;
+      width: 76px !important;
+      flex-shrink: 0 !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tab {
+      width: 76px !important;
+      height: 95px !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      background: #E5E1D9 !important;
+      border: 1.5px solid transparent !important;
+      border-radius: 0 !important;
+      overflow: hidden !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tab:hover {
+      border-color: #9E988E !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tab.is-active {
+      background: #E5E1D9 !important;
+      border-color: #161616 !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tab picture,
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-tab img {
+      display: block !important;
+      width: 100% !important;
+      height: 100% !important;
+      aspect-ratio: 4 / 5 !important;
+      object-fit: cover !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-console {
+      position: -webkit-sticky !important;
+      position: sticky !important;
+      top: 28px !important;
+      align-self: start !important;
+    }
+  }
+
+  /* На компьютере свайп скрыт; на телефоне (<= 899px) включается свайп пальцем */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe {
+    display: none !important;
+  }
+  @media (max-width: 899px) {
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-wrap,
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-console {
+      position: static !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-wrap--has-swipe .ex-v2-tabs,
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-wrap--has-swipe .ex-v2-stage {
+      display: none !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-stage-wrap--has-swipe .ex-v2-swipe {
+      display: block !important;
+      width: 100% !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-track {
+      display: flex !important;
+      flex-direction: row !important;
+      flex-wrap: nowrap !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      scroll-snap-type: x mandatory !important;
+      -webkit-overflow-scrolling: touch !important;
+      scrollbar-width: none !important;
+      gap: 0 !important;
+      width: 100% !important;
+      background: #E5E1D9 !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-track::-webkit-scrollbar {
+      display: none !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-slide {
+      flex: 0 0 100% !important;
+      width: 100% !important;
+      min-width: 100% !important;
+      aspect-ratio: 4 / 5 !important;
+      scroll-snap-align: start !important;
+      scroll-snap-stop: always !important;
+      overflow: hidden !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-slide picture,
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-slide img {
+      display: block !important;
+      width: 100% !important;
+      height: 100% !important;
+      aspect-ratio: 4 / 5 !important;
+      object-fit: cover !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-dots {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 8px !important;
+      padding: 12px 0 2px 0 !important;
+      margin: 0 !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-dot {
+      width: 6px !important;
+      height: 6px !important;
+      min-width: 6px !important;
+      min-height: 6px !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      border: 0 !important;
+      border-radius: 50% !important;
+      background: rgba(22, 22, 22, 0.22) !important;
+      cursor: pointer !important;
+      transition: background-color 0.2s ease, transform 0.2s ease !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-swipe-dot.is-active {
+      background: #161616 !important;
+      transform: scale(1.25) !important;
+    }
+  }
+
+  /* Кнопки и ссылка "Поделиться с дизайнером" */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-btn-primary,
+  html body.bc-inner-nav main section.ex-v2 a.ex-v2-btn-primary {
+    border-radius: 0 !important;
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.02em !important;
+    text-transform: none !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-btn-primary:hover,
+  html body.bc-inner-nav main section.ex-v2 a.ex-v2-btn-primary:hover {
+    background: #B6452C !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 a.ex-v2-btn-outline {
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    border: 1px solid #161616 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.02em !important;
+    text-transform: none !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 a.ex-v2-btn-outline:hover {
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-quiet-link {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    color: #625B55 !important;
+    border-bottom: 1px solid rgba(22, 22, 22, 0.35) !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-quiet-link:hover {
+    color: #161616 !important;
+    border-bottom-color: #B6452C !important;
+  }
+
+  /* Нижний блок "Все выставочные работы" — как "Все работы в наличии" */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other {
+    border-top: 1px solid #D8D3C8 !important;
+    padding-top: 36px !important;
+    margin-top: 56px !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-head {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    margin: 0 0 22px 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 a.ex-v2-other-link {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid #B6452C !important;
+    padding-bottom: 3px !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 14px 4px !important;
+    row-gap: 14px !important;
+    column-gap: 4px !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-img {
+    position: relative !important;
+    aspect-ratio: 4 / 5 !important;
+    width: 100% !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+    margin: 0 0 10px 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    gap: 4px 10px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-status {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    color: #625B55 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-status--avail {
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: transparent !important;
+    border: 1px solid #625B55 !important;
+    flex-shrink: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-status--avail .ex-v2-other-dot {
+    background: #B6452C !important;
+    border: 0 !important;
+  }
+  @media (max-width: 1024px) {
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-other-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px 4px !important;
+      row-gap: 12px !important;
+      column-gap: 4px !important;
+    }
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-other-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px 4px !important;
+      row-gap: 12px !important;
+      column-gap: 4px !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-other-meta,
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-other-title {
+      font-size: 13px !important;
+    }
+    html body.bc-inner-nav main section.ex-v2 .ex-v2-other-status {
+      font-size: 11px !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav bc-home-header">
@@ -4519,9 +4967,15 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <main>
     <section class="ex-v2" aria-labelledby="ex-v2-h1">
   <div class="ex-v2-topstrip">
-    <a href="/works/exhibitions/" class="ex-v2-back">← Выставочные работы</a>
+    <nav class="ex-v2-crumbs" aria-label="Навигация">
+      <a href="/works/">Работы</a>
+      <span aria-hidden="true">/</span>
+      <a href="/works/exhibitions/">Выставочные работы</a>
+      <span aria-hidden="true">/</span>
+      <span class="ex-v2-crumb-cur">«Волк»</span>
+    </nav>
     <div class="ex-v2-top-actions">
-      <span class="ex-v2-pill"><span class="ex-v2-pill-dot" aria-hidden="true"></span>Выставочная работа · Продана</span>
+      <span class="ex-v2-pill ex-v2-pill--sold"><span class="ex-v2-pill-dot ex-v2-pill-dot--sold" aria-hidden="true"></span>Продана · В частной коллекции</span>
     </div>
   </div>
 
@@ -4577,7 +5031,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   </div>
 
   <div class="ex-v2-viewer-grid">
-    <div class="ex-v2-stage-wrap">
+    <div class="ex-v2-stage-wrap ex-v2-stage-wrap--has-swipe">
       <div class="ex-v2-stage">
         <picture>
           <source id="ex-v2-main-webp" srcset="/images/works/work-exhibit-05.webp?v=2" type="image/webp">
@@ -4591,18 +5045,22 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       </div>
 
       <div class="ex-v2-tabs" role="tablist" aria-label="Ракурсы работы">
-        <button type="button" class="ex-v2-tab is-active" data-webp="/images/works/work-exhibit-05.webp?v=2" data-jpg="/images/works/work-exhibit-05.jpg?v=2" data-cap="01 / Общий ракурс">
-          <span class="ex-v2-tab-num">Ракурс 01</span>
-          <span class="ex-v2-tab-label">Общий вид</span>
-        </button>
-        <button type="button" class="ex-v2-tab" data-webp="/images/works/work-exhibit-05-detail.webp" data-jpg="/images/works/work-exhibit-05-detail.jpg" data-cap="02 / Детали природной формы">
-          <span class="ex-v2-tab-num">Ракурс 02</span>
-          <span class="ex-v2-tab-label">Детали формы</span>
-        </button>
-        <button type="button" class="ex-v2-tab" data-webp="/images/works/work-exhibit-05-detail-1.webp" data-jpg="/images/works/work-exhibit-05-detail-1.jpg" data-cap="03 / Фактура сувеля и обжиг">
-          <span class="ex-v2-tab-num">Ракурс 03</span>
-          <span class="ex-v2-tab-label">Фактура и обжиг</span>
-        </button>
+        <button type="button" class="ex-v2-tab is-active" data-webp="/images/works/work-exhibit-05.webp?v=2" data-jpg="/images/works/work-exhibit-05.jpg?v=2" data-cap="01 / Общий ракурс"><picture><source srcset="/images/works/work-exhibit-05.webp?v=2" type="image/webp"><img src="/images/works/work-exhibit-05.jpg?v=2" alt=""></picture></button>
+        <button type="button" class="ex-v2-tab" data-webp="/images/works/work-exhibit-05-detail.webp" data-jpg="/images/works/work-exhibit-05-detail.jpg" data-cap="02 / Детали природной формы"><picture><source srcset="/images/works/work-exhibit-05-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-05-detail.jpg" alt=""></picture></button>
+        <button type="button" class="ex-v2-tab" data-webp="/images/works/work-exhibit-05-detail-1.webp" data-jpg="/images/works/work-exhibit-05-detail-1.jpg" data-cap="03 / Фактура сувеля и обжиг"><picture><source srcset="/images/works/work-exhibit-05-detail-1.webp" type="image/webp"><img src="/images/works/work-exhibit-05-detail-1.jpg" alt=""></picture></button>
+      </div>
+    
+      <div class="ex-v2-swipe" aria-label="Галерея фотографий">
+        <div class="ex-v2-swipe-track">
+        <div class="ex-v2-swipe-slide"><picture><source srcset="/images/works/work-exhibit-05.webp?v=2" type="image/webp"><img src="/images/works/work-exhibit-05.jpg?v=2" alt="Скульптура «Волк» — общий ракурс — 01 / Общий ракурс" loading="eager"></picture></div>
+        <div class="ex-v2-swipe-slide"><picture><source srcset="/images/works/work-exhibit-05-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-05-detail.jpg" alt="Скульптура «Волк» — общий ракурс — 02 / Детали природной формы" loading="eager"></picture></div>
+        <div class="ex-v2-swipe-slide"><picture><source srcset="/images/works/work-exhibit-05-detail-1.webp" type="image/webp"><img src="/images/works/work-exhibit-05-detail-1.jpg" alt="Скульптура «Волк» — общий ракурс — 03 / Фактура сувеля и обжиг" loading="eager"></picture></div>
+        </div>
+        <div class="ex-v2-swipe-dots" aria-hidden="true">
+        <button type="button" class="ex-v2-swipe-dot is-active" aria-label="Фото 1"></button>
+        <button type="button" class="ex-v2-swipe-dot" aria-label="Фото 2"></button>
+        <button type="button" class="ex-v2-swipe-dot" aria-label="Фото 3"></button>
+        </div>
       </div>
     </div>
 
@@ -4625,13 +5083,8 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <span aria-hidden="true">→</span>
       </a>
 
-      <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ex-v2-btn-outline">
-        <span>Telegram-канал с новыми работами</span>
-        <span aria-hidden="true">↗</span>
-      </a>
-
       <div class="ex-v2-quiet-row">
-        <button type="button" class="ex-v2-quiet-link ex-v2-share-btn" data-copy-url="https://bycraft.by/works/volk/">Поделиться ссылкой</button>
+        <button type="button" class="ex-v2-quiet-link ex-v2-share-btn" data-copy-url="https://bycraft.by/works/volk/">Поделиться с дизайнером</button>
       </div>
 
       <div class="ex-v2-guarantees">
@@ -4648,28 +5101,24 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   </div>
 
   <section class="ex-v2-other">
-    <div class="ex-v2-other-head"><a href="/works/exhibitions/" class="ex-v2-other-link">Все выставочные работы →</a></div>
+    <div class="ex-v2-other-head"><a href="/works/exhibitions/" class="ex-v2-other-link">Все выставочные работы</a></div>
 
     <div class="ex-v2-other-grid">
       <a href="/works/pered-licom/" class="ex-v2-other-card">
         <div class="ex-v2-other-img"><picture><source srcset="/images/works/work-exhibit-02.webp?v=2" type="image/webp"><img src="/images/works/work-exhibit-02.jpg?v=2" alt="Перед лицом" loading="lazy"></picture></div>
-        <p class="ex-v2-other-title">«Перед лицом», 2026</p>
-        <p class="ex-v2-other-status">В продаже с 2027 года</p>
+        <div class="ex-v2-other-meta"><p class="ex-v2-other-title">«Перед лицом», 2026</p><p class="ex-v2-other-status ex-v2-other-status--avail"><span class="ex-v2-other-dot" aria-hidden="true"></span>В продаже с 2027 года</p></div>
       </a>
       <a href="/works/ispoved/" class="ex-v2-other-card">
         <div class="ex-v2-other-img"><picture><source srcset="/images/works/work-exhibit-03.webp" type="image/webp"><img src="/images/works/work-exhibit-03.jpg" alt="Исповедь" loading="lazy"></picture></div>
-        <p class="ex-v2-other-title">«Исповедь», 2026</p>
-        <p class="ex-v2-other-status">Продана</p>
+        <div class="ex-v2-other-meta"><p class="ex-v2-other-title">«Исповедь», 2026</p><p class="ex-v2-other-status"><span class="ex-v2-other-dot" aria-hidden="true"></span>Продана</p></div>
       </a>
       <a href="/works/obida/" class="ex-v2-other-card">
         <div class="ex-v2-other-img"><picture><source srcset="/images/works/work-exhibit-04.webp" type="image/webp"><img src="/images/works/work-exhibit-04.jpg" alt="Обида" loading="lazy"></picture></div>
-        <p class="ex-v2-other-title">«Обида», 2026</p>
-        <p class="ex-v2-other-status">Продана</p>
+        <div class="ex-v2-other-meta"><p class="ex-v2-other-title">«Обида», 2026</p><p class="ex-v2-other-status"><span class="ex-v2-other-dot" aria-hidden="true"></span>Продана</p></div>
       </a>
       <a href="/works/osnovanie/" class="ex-v2-other-card">
         <div class="ex-v2-other-img"><picture><source srcset="/images/works/work-exhibit-01.webp" type="image/webp"><img src="/images/works/work-exhibit-01.jpg" alt="Основание" loading="lazy"></picture></div>
-        <p class="ex-v2-other-title">«Основание», 2025</p>
-        <p class="ex-v2-other-status">Продана</p>
+        <div class="ex-v2-other-meta"><p class="ex-v2-other-title">«Основание», 2025</p><p class="ex-v2-other-status"><span class="ex-v2-other-dot" aria-hidden="true"></span>Продана</p></div>
       </a>
     </div>
   </section>
@@ -5536,6 +5985,29 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       done();
     }
   });
+
+/* bc-ex-swipe-js */
+  var swipeTrack = root.querySelector('.ex-v2-swipe-track');
+  var swipeDots = Array.prototype.slice.call(root.querySelectorAll('.ex-v2-swipe-dot'));
+  if (swipeTrack && swipeDots.length) {
+    var syncDots = function () {
+      var w = swipeTrack.clientWidth || 1;
+      var i = Math.round(swipeTrack.scrollLeft / w);
+      if (i < 0) i = 0;
+      if (i >= swipeDots.length) i = swipeDots.length - 1;
+      swipeDots.forEach(function (d, idx) {
+        d.classList.toggle('is-active', idx === i);
+      });
+    };
+    swipeTrack.addEventListener('scroll', syncDots, { passive: true });
+    swipeDots.forEach(function (dot, idx) {
+      dot.addEventListener('click', function () {
+        var w = swipeTrack.clientWidth || 0;
+        swipeTrack.scrollTo({ left: idx * w, behavior: 'smooth' });
+      });
+    });
+  }
+/* /bc-ex-swipe-js */
 })();
 </script>
 
