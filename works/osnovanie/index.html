@@ -80,7 +80,6 @@
 
 
 
-
 <!-- BYCRAFT 4:3 Photos & Modal Styles -->
 <style id="bc-unified-styles">
 /* 1. Возвращение строгого формата 4:3 для фото на карточке работы и в галереях */
@@ -253,9 +252,6 @@ img {
   .bc-modal__container { padding: 26px 18px 20px !important; }
 }
 </style>
-
-
-
 
 
 
@@ -680,16 +676,12 @@ footer a[href^="mailto:"],
 }
 </style>
 
-
 <!-- BYCRAFT Unified Core End -->
 
   
+
   
-  
-  
-  
-  
-  
+
   
   <style id="bycraft-6-cols-enforced">
     /* ==========================================================
@@ -874,7 +866,6 @@ footer a[href^="mailto:"],
   </style>
 
 
-
 <style id="bycraft-mobile-nav-v4">
 /* Мобильное меню v4: закрыто по умолчанию, открывается только по кнопке */
 @media screen and (max-width: 900px) {
@@ -998,7 +989,6 @@ footer a[href^="mailto:"],
 }
 </style>
 
-
 <style id="work-photos-no-scale">
 .work-detail-photos-grid img,
 .work-detail-photos-grid picture img {
@@ -1019,7 +1009,6 @@ footer a[href^="mailto:"],
   .work-detail-photos-grid { overflow: hidden !important; max-width: 100% !important; }
 }
 </style>
-
 
 <style id="footer-force-v2140">
 html body footer.site-footer, html body .site-footer {
@@ -4794,6 +4783,54 @@ html body.bc-inner-nav main section.ex-v2 .ex-v2-tabs--4 {
       font-size: 11px !important;
     }
   }
+
+  /* === BC_EX_SPECS_AND_SOLD_DOT === */
+  /* Статус "Продана · В частной коллекции" — с красной точкой и тёмным текстом, как "В наличии" */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-pill--sold {
+    font-weight: 400 !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-pill-dot--sold {
+    background: #B6452C !important;
+    border: 0 !important;
+  }
+
+  /* Характеристики под заголовком вместо текста про вываривание */
+  html body.bc-inner-nav main section.ex-v2 dl.ex-v2-specs {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px 28px !important;
+    padding: 18px 0 0 0 !important;
+    margin: 16px 0 0 0 !important;
+    border-top: 1px solid #D8D3C8 !important;
+    max-width: 560px !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 dl.ex-v2-specs dt {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    color: #625B55 !important;
+    -webkit-text-fill-color: #625B55 !important;
+    margin: 0 0 4px 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 dl.ex-v2-specs dd {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 300 !important;
+    line-height: 1.45 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  @media (max-width: 540px) {
+    html body.bc-inner-nav main section.ex-v2 dl.ex-v2-specs {
+      grid-template-columns: 1fr !important;
+      gap: 12px !important;
+    }
+  }
+/* === /BC_EX_SPECS_AND_SOLD_DOT === */
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -4994,7 +5031,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <div class="ex-v2-hero-grid">
       <div>
         <h1 id="ex-v2-h1" class="ex-v2-title">Скульптура «Основание»</h1>
-        <p class="ex-v2-lead">Вываривание в солевом растворе, многомесячная сушка, ручная доводка, обжиг огнём. Без покрытия.</p>
+        <dl class="ex-v2-specs">
+          <div><dt>Материал</dt><dd>Сувель берёзы · обжиг огнём, без покрытия</dd></div>
+          <div><dt>Габариты (В × Ш × Г)</dt><dd>В 29 × Ш 72 × Г 34 см</dd></div>
+          <div><dt>Вес</dt><dd>по запросу</dd></div>
+        </dl>
       </div>
 
       <div class="ex-v2-chronicle">
@@ -5013,24 +5054,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       </div>
     </div>
 
-    <div class="ex-v2-metrics">
-      <div>
-        <span class="ex-v2-metric-label">Материал</span>
-        <span class="ex-v2-metric-val">Сувель берёзы · обжиг огнём, без покрытия</span>
-      </div>
-      <div>
-        <span class="ex-v2-metric-label">Габариты (В × Ш × Г)</span>
-        <span class="ex-v2-metric-val">В 29 × Ш 72 × Г 34 см</span>
-      </div>
-      <div>
-        <span class="ex-v2-metric-label">Год создания</span>
-        <span class="ex-v2-metric-val">2025</span>
-      </div>
-      <div>
-        <span class="ex-v2-metric-label">Статус</span>
-        <span class="ex-v2-metric-val">Продана (в частной коллекции)</span>
-      </div>
-    </div>
   </div>
 
   <div class="ex-v2-viewer-grid">
@@ -5133,7 +5156,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   <button type="button" id="bc-ex-lightbox-close" aria-label="Закрыть">&times;</button>
   <img id="bc-ex-lightbox-img" src="" alt="">
 </div>
-
 
   </main>
                         <footer class="site-footer">
@@ -5340,9 +5362,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
 
 
-
-
-
 <script id="bycraft-lightbox-fix">
 (function() {
   function initLightboxFix() {
@@ -5424,7 +5443,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 </script>
 
 
-
 <script id="bycraft-mobile-nav-v4">
 (function () {
   function ready(fn) {
@@ -5481,13 +5499,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   });
 })();
 </script>
-
-
-
-
-
-
-
 
 
 
@@ -5804,7 +5815,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 })();
 </script>
 
-
 <script id="bc-modal-photo-patch">
 (function () {
   function findWorkImage(fromEl) {
@@ -5859,7 +5869,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 })();
 </script>
 
-
 <script id="bycraft-similar-title">
 (function () {
   var _open = window.openBycraftModal;
@@ -5884,7 +5893,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   };
 })();
 </script>
-
 
 <script id="bycraft-form-title-data">
 (function(){
