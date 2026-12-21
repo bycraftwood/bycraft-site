@@ -174,8 +174,7 @@ img {
 .bc-form-consent { margin: 12px 0 16px 0 !important; text-align: left !important; }
 .bc-consent-label {
   display: flex !important;
-  align-items: flex-end !important;
-    text-align: right !important;
+  align-items: flex-start !important;
   gap: 8px !important;
   font-size: 11px !important;
   line-height: 1.4 !important;
@@ -601,8 +600,7 @@ footer a[href^="mailto:"],
 .bc-form-consent { margin: 12px 0 16px 0 !important; text-align: left !important; }
 .bc-consent-label {
   display: flex !important;
-  align-items: flex-end !important;
-    text-align: right !important;
+  align-items: flex-start !important;
   gap: 8px !important;
   font-size: 11px !important;
   line-height: 1.4 !important;
@@ -2361,8 +2359,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       display: flex !important;
       flex-direction: column !important;
       justify-content: flex-start !important;
-      align-items: flex-end !important;
-    text-align: right !important;
+      align-items: flex-start !important;
       position: fixed !important;
       inset: 0 !important;
       top: 0 !important;
@@ -2407,8 +2404,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
       transform: none !important;
       display: flex !important;
       flex-direction: column !important;
-      align-items: flex-end !important;
-    text-align: right !important;
+      align-items: flex-start !important;
       width: 100% !important;
       gap: 8px !important;
       margin: 0 !important;
@@ -3141,8 +3137,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     html body footer.site-footer > .container .footer-bottom {
       display: flex !important;
       flex-direction: column !important;
-      align-items: flex-end !important;
-    text-align: right !important;
+      align-items: flex-start !important;
       gap: 12px !important;
       padding-top: 20px !important;
     }
@@ -3459,8 +3454,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     display: flex !important;
     flex-direction: column !important;
     justify-content: center !important;
-    align-items: flex-end !important;
-    text-align: right !important;
+    align-items: flex-start !important;
     position: fixed !important;
     inset: 0 !important;
     width: 100vw !important;
@@ -3499,8 +3493,7 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     transform: none !important;
     display: flex !important;
     flex-direction: column !important;
-    align-items: flex-end !important;
-    text-align: right !important;
+    align-items: flex-start !important;
     gap: 10px !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -4118,6 +4111,10 @@ html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
   }
 
   /* === BC_WORKS_OVERLAY_NUM === */
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-card-link {
+    display: block !important;
+    width: 100% !important;
+  }
   html body.bc-inner-nav main#bc-works-toteme .bw-v2-num-overlay {
     position: absolute !important;
     top: 12px !important;
@@ -4135,9 +4132,16 @@ html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
   }
   html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
     padding: 10px 0 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
     align-items: flex-end !important;
     text-align: right !important;
     width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-avail,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-sold-tag {
+    margin-left: auto !important;
   }
   @media (max-width: 767px) {
     html body.bc-inner-nav main#bc-works-toteme .bw-v2-num-overlay {
