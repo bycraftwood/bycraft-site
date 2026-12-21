@@ -63,7 +63,7 @@
   "name": "Волк",
   "creator": {
     "@type": "Person",
-    "name": "Валентин Атрош"
+    "name": "Атрош Валентин"
   },
   "artMedium": "Сувель берёзы, обжиг огнём",
   "artform": "Sculpture",
@@ -77,7 +77,6 @@
   </script>
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../css/style.css?v=2169">
-
 
 
 <!-- BYCRAFT 4:3 Photos & Modal Styles -->
@@ -252,8 +251,6 @@ img {
   .bc-modal__container { padding: 26px 18px 20px !important; }
 }
 </style>
-
-
 
 
 
@@ -678,9 +675,7 @@ footer a[href^="mailto:"],
 
 <!-- BYCRAFT Unified Core End -->
 
-  
 
-  
 
   
   <style id="bycraft-6-cols-enforced">
@@ -864,7 +859,6 @@ footer a[href^="mailto:"],
       clear: both !important;
     }
   </style>
-
 
 <style id="bycraft-mobile-nav-v4">
 /* Мобильное меню v4: закрыто по умолчанию, открывается только по кнопке */
@@ -4820,6 +4814,28 @@ html body.bc-inner-nav main section.ex-v2 a.ex-v2-chron-item:hover .ex-v2-chron-
     }
   }
 /* === /BC_EX_SPECS_AND_SOLD_DOT === */
+
+  /* === BC_EX_CLEANUP_V2 === */
+  /* Убираем линии над Выставочная история, О скульптуре и Статус */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-chronicle,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-box {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-collection-note {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #625B55 !important;
+    margin: 8px 0 0 0 !important;
+  }
+/* === /BC_EX_CLEANUP_V2 === */
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -5092,13 +5108,9 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <p class="ex-v2-box-kicker">О скульптуре</p>
         <p class="ex-v2-box-text">Образ волка возникает внутри природной формы сувеля, а не наносится на неё извне — здесь не нужно ничего угадывать. Это работа про характер: в ней нет агрессии, но есть тяжёлое спокойствие и настороженность зверя, который никого не подпускает слишком близко.</p>
         <div class="ex-v2-author">
-          <span>Валентин Атрош · Выставочная серия 2026</span>
+          <span>Атрош Валентин · Выставочная серия 2026</span>
         </div>
-      </div>
-
-      <div class="ex-v2-box">
-        <p class="ex-v2-box-kicker">Статус</p>
-        <p class="ex-v2-box-text" style="margin-bottom:0 !important;">Работа находится в частной коллекции.</p>
+        <p class="ex-v2-collection-note">Работа находится в частной коллекции.</p>
       </div>
 
       <a href="/works/?status=available" class="ex-v2-btn-primary">
@@ -5110,16 +5122,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <button type="button" class="ex-v2-quiet-link ex-v2-share-btn" data-copy-url="https://bycraft.by/works/volk/">Поделиться с дизайнером</button>
       </div>
 
-      <div class="ex-v2-guarantees">
-        <div class="ex-v2-guar-item">
-          <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 13l4 4L19 7"/></svg>
-          <span>Единственный экземпляр</span>
-        </div>
-        <div class="ex-v2-guar-item">
-          <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 13l4 4L19 7"/></svg>
-          <span>Не требует специального ухода</span>
-        </div>
-      </div>
     </div>
   </div>
 
@@ -5355,8 +5357,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
 
 
-
-
 <script id="bycraft-lightbox-fix">
 (function() {
   function initLightboxFix() {
@@ -5437,7 +5437,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 })();
 </script>
 
-
 <script id="bycraft-mobile-nav-v4">
 (function () {
   function ready(fn) {
@@ -5494,10 +5493,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   });
 })();
 </script>
-
-
-
-
 
 
 
