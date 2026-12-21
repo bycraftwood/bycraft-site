@@ -4413,6 +4413,59 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
       padding: 0 0 10px 0 !important;
     }
   }
+
+  /* === BC_EVENTS_V3_FIX === */
+  /* 1. Плашка "Сезон 2027 скоро" справа */
+  html body.bc-inner-nav main .ev-v2-topbar {
+    justify-content: flex-end !important;
+  }
+
+  /* 2. Красная точка у активного фильтра */
+  html body.bc-inner-nav main button.ev-v2-filter-btn.is-active::before {
+    content: "" !important;
+    display: inline-block !important;
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    margin-right: 7px !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* 3. Починка скрытия карточек при фильтрации (перебивает display: flex !important) */
+  html body.bc-inner-nav main .ev-v2-card[hidden],
+  html body.bc-inner-nav main .ev-v2-card.is-hidden,
+  html body.bc-inner-nav main .ev-v2-card[style*="none"] {
+    display: none !important;
+  }
+
+  /* 4. Контурные кнопки у карточек */
+  html body.bc-inner-nav main .ev-v2-card-foot .ev-v2-btn-light,
+  html body.bc-inner-nav main .ev-v2-card-foot a.ev-v2-btn-light,
+  html body.bc-inner-nav main .ev-v2-card-foot button.ev-v2-btn-light {
+    flex: 1 1 0 !important;
+    height: 40px !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    border: 1px solid #161616 !important;
+    border-radius: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main .ev-v2-card-foot .ev-v2-btn-light:hover,
+  html body.bc-inner-nav main .ev-v2-card-foot a.ev-v2-btn-light:hover,
+  html body.bc-inner-nav main .ev-v2-card-foot button.ev-v2-btn-light:hover {
+    background: #161616 !important;
+    background-color: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border-color: #161616 !important;
+  }
+/* === /BC_EVENTS_V3_FIX === */
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -4597,7 +4650,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <main>
     <div class="ev-v2">
   <div class="ev-v2-topbar">
-    <span class="ev-v2-live-pill"><span class="ev-v2-live-dot" aria-hidden="true"></span>Сезон 2026 скоро анонс ближайших событий</span>
+    <span class="ev-v2-live-pill"><span class="ev-v2-live-dot" aria-hidden="true"></span>Сезон 2027 скоро</span>
   </div>
 
   <div class="ev-v2-head">
@@ -4642,26 +4695,20 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         </div>
       </div>
       <div class="ev-v2-card-foot">
-        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
-          data-title="ArtFlection — Всероссийский фестиваль искусств &amp; ремёсел"
-          data-date="26–27 декабря 2026 · Москва, Амбер Плаза (ул. Краснопролетарская, 36)"
-          data-desc="Главная тема фестиваля — «Глаза». Часы работы: 12:00–20:00. Сайт: https://artflection.ru/">Подробнее</button>
-        <button type="button" class="ev-v2-ics-icon-btn ev-v2-ics-btn" title="Добавить в календарь (.ics)" aria-label="Добавить в календарь"
+        <button type="button" class="ev-v2-btn-light ev-v2-ics-btn"
           data-ics-file="bycraft-artflection-2026.ics"
           data-ics-title="BYCRAFT на фестивале ArtFlection"
           data-ics-start="20261226T120000"
           data-ics-end="20261227T200000"
           data-ics-loc="Амбер Плаза, ул. Краснопролетарская, 36, Москва"
-          data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Валентин Атрош).">
-          <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
-        </button>
+          data-ics-desc="Скульптурные арт-объекты из сувеля берёзы BYCRAFT (Валентин Атрош).">Добавить в календарь</button>
       </div>
     </article>
 
       <article class="ev-v2-card" data-cat="archive" data-city="minsk">
       <div>
         <div class="ev-v2-card-media">
-          <picture><source srcset="/images/events/event-mlyn-december.webp" type="image/webp"><img src="/images/events/event-mlyn-december.jpg" alt="Выставка изделий ручной работы «Чароўны Млын», Минск" loading="lazy"></picture>
+          <picture><source srcset="/images/events/event-mlyn-december.webp?v=2" type="image/webp"><img src="/images/events/event-mlyn-december.jpg?v=2" alt="Выставка изделий ручной работы «Чароўны Млын», Минск" loading="lazy"></picture>
         </div>
         <div class="ev-v2-card-body">
           <p class="ev-v2-card-date"><span>10–13 декабря 2026</span><span class="ev-v2-card-city">Минск</span></p>
@@ -4670,18 +4717,13 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <p class="ev-v2-card-place">Минск, БелЭкспо, пр. Победителей, 14</p>
         </div>
       </div>
-      <div class="ev-v2-card-foot">
-        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
-          data-title="Выставка изделий ручной работы «Чароўны Млын»"
-          data-date="10–13 декабря 2026 · Минск, пр. Победителей, 14"
-          data-desc="Зимний Млын проходит накануне любимых праздников — Нового года и Рождества, собирая талантливых мастеров и дизайнеров со всей Беларуси. 10 дек: 12:00–19:00 · 11, 12 дек: 11:00–19:30 · 13 дек: 11:00–18:00. Сайт: https://mill.by/">Подробнее о выставке</button>
-      </div>
+      
     </article>
 
       <article class="ev-v2-card" data-cat="archive" data-city="moscow">
       <div>
         <div class="ev-v2-card-media">
-          <picture><source srcset="/images/events/event-ceramania-november.webp" type="image/webp"><img src="/images/events/event-ceramania-november.jpg" alt="Ceramania" loading="lazy"></picture>
+          <picture><source srcset="/images/events/event-ceramania-november.webp?v=2" type="image/webp"><img src="/images/events/event-ceramania-november.jpg?v=2" alt="Ceramania" loading="lazy"></picture>
         </div>
         <div class="ev-v2-card-body">
           <p class="ev-v2-card-date"><span>21–22 ноября 2026</span><span class="ev-v2-card-city">Москва</span></p>
@@ -4690,12 +4732,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <p class="ev-v2-card-place">Москва, ЦСИ Винзавод, Цех Красного и Цех Белого</p>
         </div>
       </div>
-      <div class="ev-v2-card-foot">
-        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
-          data-title="Фестиваль-маркет «Ceramania»"
-          data-date="21–22 ноября 2026 · Москва, ЦСИ Винзавод"
-          data-desc="Главная тема выпуска — «Новогодняя». Вход на фестиваль свободный. Сайт: https://ceramania.ru/">Подробнее</button>
-      </div>
+      
     </article>
 
       <article class="ev-v2-card" data-cat="significant" data-city="moscow">
@@ -4727,12 +4764,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <p class="ev-v2-card-place">Минск, БелЭкспо, пр. Победителей, 14</p>
         </div>
       </div>
-      <div class="ev-v2-card-foot">
-        <button type="button" class="ev-v2-btn-light ev-v2-open-modal"
-          data-title="Выставка «Чароўны Млын» (осенний выпуск)"
-          data-date="25–27 сентября 2026 · Минск, пр. Победителей, 14"
-          data-desc="Осенний Млын собирает мастеров и дизайнеров со всей Беларуси. Сайт: https://mill.by/">Подробнее</button>
-      </div>
+      
     </article>
 
       <article class="ev-v2-card" data-cat="archive" data-city="moscow">
@@ -4747,9 +4779,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <p class="ev-v2-card-place">Москва, ЦСИ Винзавод, Зелёный Ангар</p>
         </div>
       </div>
-      <div class="ev-v2-card-foot">
-        <a href="/events/ceramania-autumn/" class="ev-v2-btn-light">Подробнее о событии →</a>
-      </div>
+      
     </article>
 
       <article class="ev-v2-card" data-cat="significant" data-city="moscow">
@@ -5686,7 +5716,10 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       var c = cards[i];
       var okCat = (curCat === 'all') || (c.getAttribute('data-cat') === curCat);
       var okCity = (curCity === 'all') || (c.getAttribute('data-city') === curCity);
-      c.style.display = (okCat && okCity) ? '' : 'none';
+      var show = okCat && okCity;
+      c.hidden = !show;
+      c.classList.toggle('is-hidden', !show);
+      c.style.display = show ? '' : 'none';
     }
   }
 
