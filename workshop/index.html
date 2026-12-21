@@ -4248,6 +4248,201 @@ html body.bc-inner-nav main a.bw-v2-tg-btn:hover {
     border-top: 1px solid #DDD8CE !important;
   }
 </style>
+<style id="bc-workshop-toteme-patch">
+  /* === МАСТЕРСКАЯ: ШАПКА КАК НА «РАБОТАХ», ВИДЕО 9:16 С ПЛЕЕРОМ, ФОРМА ВИЗИТА === */
+  html body.bc-inner-nav main#bc-workshop-v2 {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-container {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding-left: clamp(16px, 4vw, 64px) !important;
+    padding-right: clamp(16px, 4vw, 64px) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Шапка 1-в-1 как на странице Работы */
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-intro {
+    padding: clamp(32px, 4vw, 56px) 0 36px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-intro-head {
+    width: 100% !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 h1.ws-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(26px, 2.6vw, 34px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.01em !important;
+    color: #161616 !important;
+    margin: 0 0 10px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 p.ws-lead {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #625B55 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* Разделители в цвет палитры #EFEDE8 */
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-section {
+    border-bottom-color: #D8D3C8 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-author-meta {
+    border-top-color: #D8D3C8 !important;
+  }
+
+  /* Видео: строго 9:16 со встроенным плеером и перемоткой */
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-reel-frame {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 360px !important;
+    aspect-ratio: 9 / 16 !important;
+    background: #1A1815 !important;
+    overflow: hidden !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-reel-frame video {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+
+  /* Блок "Посмотреть работы вживую" с формой обратной связи */
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) !important;
+    gap: 32px 56px !important;
+    align-items: start !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(22px, 2.2vw, 30px) !important;
+    line-height: 1.25 !important;
+    color: #161616 !important;
+    margin: 0 0 12px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-text {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #625B55 !important;
+    margin: 0 0 18px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+    max-width: 560px !important;
+    width: 100% !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-row2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-field label {
+    display: block !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    color: #625B55 !important;
+    margin: 0 0 6px 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-field input {
+    display: block !important;
+    width: 100% !important;
+    height: 44px !important;
+    padding: 10px 14px !important;
+    background: #FFFFFF !important;
+    border: 1px solid #D8D3C8 !important;
+    border-radius: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    box-sizing: border-box !important;
+    outline: none !important;
+    transition: border-color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-field input:focus {
+    border-color: #161616 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit {
+    width: 100% !important;
+    min-height: 48px !important;
+    padding: 12px 20px !important;
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.02em !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit:hover {
+    background: #B6452C !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 button.ws-visit-submit:disabled {
+    opacity: 0.65 !important;
+    cursor: default !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-privacy {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    color: #625B55 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-privacy a {
+    color: #161616 !important;
+    border-bottom: 1px solid rgba(22, 22, 22, 0.35) !important;
+    text-decoration: none !important;
+  }
+  html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-success {
+    padding: 20px !important;
+    border: 1px solid #D8D3C8 !important;
+    background: rgba(255, 255, 255, 0.55) !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    color: #161616 !important;
+  }
+
+  @media (max-width: 899px) {
+    html body.bc-inner-nav main#bc-workshop-v2 .ws-intro {
+      padding: 24px 0 28px 0 !important;
+    }
+    html body.bc-inner-nav main#bc-workshop-v2 .ws-reel-frame {
+      max-width: 360px !important;
+      margin: 0 auto !important;
+    }
+    html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-grid {
+      grid-template-columns: 1fr !important;
+      gap: 24px !important;
+    }
+  }
+  @media (max-width: 600px) {
+    html body.bc-inner-nav main#bc-workshop-v2 .ws-visit-row2 {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 
@@ -4434,29 +4629,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <!-- 1. Верхняя журнальная шапка -->
     <section class="ws-intro">
       <div class="ws-container">
-        <nav class="ws-crumbs" aria-label="Навигация">
-          <a href="/">Главная</a>
-          <span aria-hidden="true">/</span>
-          <span>Мастерская</span>
-        </nav>
-
-        <div class="ws-intro-grid">
-          <div>
-            <span class="ws-kicker">Мастерская · Минский район</span>
-            <h1 class="ws-title">Из нароста —<br>в скульптуру</h1>
-          </div>
-          <div class="ws-intro-right">
-            <p class="ws-lead">
-              У берёзового сувеля нет правильной геометрии — его нельзя просчитать по линейке. Будущая форма открывается только в живой работе резцом и огнём.
-            </p>
-            <div class="ws-facts">
-              <span><strong>8 ч</strong> варка в соли</span>
-              <span>·</span>
-              <span><strong>50+ ч</strong> ручной работы</span>
-              <span>·</span>
-              <span><strong>1 / 1</strong> без повторов</span>
-            </div>
-          </div>
+        <div class="ws-intro-head">
+          <h1 class="ws-title">Из нароста — в скульптуру</h1>
+          <p class="ws-lead">
+            У берёзового сувеля нет правильной геометрии — его нельзя просчитать по линейке. Будущая форма открывается только в живой работе резцом и огнём.
+          </p>
         </div>
       </div>
     </section>
@@ -4499,14 +4676,10 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
           <div>
             <div class="ws-reel-frame" id="wsReelFrame">
-  <video id="wsHeroVideo" autoplay muted loop playsinline preload="metadata">
-    <source src="/images/workshop/process-video.mp4#t=0.05" type="video/mp4">
-  </video>
-  <div class="ws-reel-ui">
-    <button type="button" class="ws-reel-btn" id="wsMuteBtn" aria-label="Включить или выключить звук">Звук: выкл</button>
-    <button type="button" class="ws-reel-btn" id="wsPlayBtn" aria-label="Пауза или воспроизведение">Пауза</button>
-  </div>
-</div>
+              <video id="wsHeroVideo" controls autoplay muted loop playsinline preload="metadata" poster="/images/workshop/video-poster.jpg">
+                <source src="/images/workshop/process-video.mp4#t=0.05" type="video/mp4">
+              </video>
+            </div>
           </div>
 
           <div class="ws-col-story">
@@ -4528,48 +4701,45 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
     <!-- 4. Личный визит -->
     <section class="ws-section ws-section--last">
       <div class="ws-container">
-        <div class="ws-visit">
+        <div class="ws-visit-grid">
           <div>
             <h2 class="ws-visit-title">Посмотреть работы вживую</h2>
             <p class="ws-visit-text">20 км от Минска (с/т Рябиновка). Осмотр скульптур при дневном свете и встреча с автором по предварительной записи.</p>
+            <div>
+              <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ws-link-quiet">Telegram @bycraft</a>
+            </div>
           </div>
-          <div class="ws-visit-actions">
-            <button type="button" class="ws-btn-outline" data-form-title="Записаться на визит в мастерскую" data-form-sub="20 км от Минска · по предварительной записи" onclick="window.openBycraftModal && window.openBycraftModal(event)">Записаться</button>
-            <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ws-link-quiet">Telegram @bycraft</a>
+
+          <div>
+            <form id="wsVisitForm" class="ws-visit-form" onsubmit="return window.wsHandleVisitSubmit ? window.wsHandleVisitSubmit(event) : false;">
+              <div class="ws-visit-row2">
+                <div class="ws-field">
+                  <label for="wsVisitName">Ваше имя</label>
+                  <input id="wsVisitName" name="name" type="text" required placeholder="Как к вам обращаться">
+                </div>
+                <div class="ws-field">
+                  <label for="wsVisitContact">Телефон, WhatsApp или Telegram</label>
+                  <input id="wsVisitContact" name="contact" type="text" required placeholder="+375 29 ... или @username">
+                </div>
+              </div>
+              <div class="ws-field">
+                <label for="wsVisitTime">Удобный день / время</label>
+                <input id="wsVisitTime" name="time" type="text" placeholder="Например: среда после 16:00 или суббота днём">
+              </div>
+              <button type="submit" id="wsVisitSubmitBtn" class="ws-visit-submit">Согласовать визит</button>
+              <p class="ws-visit-privacy">
+                Отправляя заявку, вы соглашаетесь с <a href="/privacy/">политикой обработки персональных данных</a>.
+              </p>
+            </form>
+            <div id="wsVisitSuccess" class="ws-visit-success" hidden>
+              Заявка получена. Мы свяжемся с вами в течение рабочего дня для согласования даты и времени.
+            </div>
           </div>
         </div>
       </div>
     </section>
 
   </main>
-
-  <script>
-    (function() {
-      var v = document.getElementById('wsHeroVideo');
-      var muteBtn = document.getElementById('wsMuteBtn');
-      var playBtn = document.getElementById('wsPlayBtn');
-      if (!v) return;
-
-      function togglePlay() {
-        if (v.paused) {
-          v.play();
-          if (playBtn) playBtn.textContent = 'Пауза';
-        } else {
-          v.pause();
-          if (playBtn) playBtn.textContent = 'Смотреть';
-        }
-      }
-      v.addEventListener('click', togglePlay);
-      if (playBtn) playBtn.addEventListener('click', togglePlay);
-
-      if (muteBtn) {
-        muteBtn.addEventListener('click', function() {
-          v.muted = !v.muted;
-          muteBtn.textContent = v.muted ? 'Звук: выкл' : 'Звук: вкл';
-        });
-      }
-    })();
-  </script>
 
 <footer class="site-footer">
   <div class="container">
@@ -5544,6 +5714,68 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll, { passive: true });
   check();
+})();
+</script>
+<script id="bc-ws-visit-form-js">
+(function () {
+  var WORKER_URL = "https://bycraft-form-notify.bycraftwood.workers.dev";
+  window.wsHandleVisitSubmit = function (e) {
+    if (e && e.preventDefault) e.preventDefault();
+    var form = document.getElementById("wsVisitForm");
+    var successBox = document.getElementById("wsVisitSuccess");
+    var btn = document.getElementById("wsVisitSubmitBtn");
+    var nameEl = document.getElementById("wsVisitName");
+    var contactEl = document.getElementById("wsVisitContact");
+    var timeEl = document.getElementById("wsVisitTime");
+    if (!form || !nameEl || !contactEl) return false;
+
+    var name = (nameEl.value || "").trim();
+    var contact = (contactEl.value || "").trim();
+    var timeText = timeEl ? (timeEl.value || "").trim() : "";
+    if (!name || !contact) return false;
+
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = "Отправка…";
+    }
+
+    var payload = {
+      _subject: "BYCRAFT: Запись на визит в мастерскую",
+      name: name,
+      contact: contact,
+      role: "Визит в мастерскую",
+      country: "",
+      comment: timeText ? ("Удобный день / время: " + timeText) : "Уточнить удобный день и время",
+      work_number: "",
+      page_url: window.location.pathname || "/workshop/",
+      page_title: "Мастерская",
+      price: "",
+      lang: "RU",
+      submitted_at: new Date().toLocaleString("ru-RU"),
+      utm: "",
+      referrer: document.referrer || ""
+    };
+
+    var done = function () {
+      form.style.display = "none";
+      if (successBox) successBox.hidden = false;
+    };
+
+    var p1 = fetch("https://formsubmit.co/ajax/bycraftwood@mail.ru", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload)
+    }).catch(function () { return null; });
+
+    var p2 = fetch(WORKER_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    }).catch(function () { return null; });
+
+    Promise.all([p1, p2]).then(done).catch(done);
+    return false;
+  };
 })();
 </script>
 </body>
