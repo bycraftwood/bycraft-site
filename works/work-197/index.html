@@ -4921,18 +4921,35 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
   html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-meta--right {
     display: flex !important;
     flex-direction: row !important;
-    flex-wrap: wrap !important;
-    align-items: baseline !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
     justify-content: flex-end !important;
-    gap: 4px 12px !important;
     text-align: right !important;
     width: 100% !important;
   }
-  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline,
-  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline {
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-avail-line,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-avail-line {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
     font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     font-weight: 400 !important;
+    line-height: 1.35 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-status,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status,
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline,
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline .bc-price,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline .bc-price {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.35 !important;
     color: #161616 !important;
     margin: 0 !important;
   }
@@ -4943,9 +4960,19 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       right: 10px !important;
       font-size: 12px !important;
     }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-avail-line,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-avail-line,
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-status,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-status,
     html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline,
-    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline {
-      font-size: 12px !important;
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline,
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline .bc-price,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline .bc-price {
+      font-size: 11px !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-avail-line,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-avail-line {
+      gap: 5px !important;
     }
   }
 /* === /BC_PD_OTHER_AS_WORKS === */
@@ -5523,7 +5550,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
           
             <span class="pd-other-num-overlay">№&nbsp;200</span>
           </div>
-          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span><span class="pd-other-price-inline"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span></div>
+          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-avail-line"><span class="pd-other-status">В наличии</span><span class="pd-other-dot" aria-hidden="true"></span><span class="pd-other-price-inline"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span></span></div>
         </a>
         <a class="pd-other-card" href="/works/work-207/">
           <div class="pd-other-img">
@@ -5532,7 +5559,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
           
             <span class="pd-other-num-overlay">№&nbsp;207</span>
           </div>
-          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span><span class="pd-other-price-inline">По запросу</span></div>
+          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-avail-line"><span class="pd-other-status">В наличии</span><span class="pd-other-dot" aria-hidden="true"></span><span class="pd-other-price-inline">По запросу</span></span></div>
         </a>
         <a class="pd-other-card" href="/works/work-208/">
           <div class="pd-other-img">
@@ -5541,7 +5568,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
           
             <span class="pd-other-num-overlay">№&nbsp;208</span>
           </div>
-          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span><span class="pd-other-price-inline">По запросу</span></div>
+          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-avail-line"><span class="pd-other-status">В наличии</span><span class="pd-other-dot" aria-hidden="true"></span><span class="pd-other-price-inline">По запросу</span></span></div>
         </a>
       </div>
     </section>

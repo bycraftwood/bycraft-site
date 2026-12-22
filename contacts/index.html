@@ -4947,6 +4947,57 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     text-transform: none !important;
   }
 /* === /BC_CONTACTS_COMPACT_V3 === */
+
+  /* === BC_CONTACTS_SPLIT_V4 === */
+  /* Вступительный текст на всю ширину */
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-intro-lead {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  /* Блок 1: слева фото curator-portrait, справа 2 колонки контактов */
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-channels-split {
+    display: grid !important;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr) !important;
+    gap: 32px 48px !important;
+    align-items: start !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-channels-photo {
+    width: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    overflow: hidden !important;
+    background: #EAE5DB !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-channels-photo picture,
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-channels-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-grid-3 {
+    max-width: 100% !important;
+    width: 100% !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 28px 36px !important;
+  }
+  @media (max-width: 960px) {
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-channels-split {
+      grid-template-columns: 1fr !important;
+      gap: 28px !important;
+    }
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-channels-photo {
+      max-width: 420px !important;
+    }
+  }
+  @media (max-width: 639px) {
+    html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-grid-3 {
+      grid-template-columns: 1fr !important;
+      gap: 28px !important;
+    }
+  }
+/* === /BC_CONTACTS_SPLIT_V4 === */
 </style>
 <style id="bc-primary-btn-hover">
   /* === ЕДИНЫЙ СТИЛЬ ОСНОВНЫХ КНОПОК: #161616, ПРИ НАВЕДЕНИИ #B6452C === */
@@ -5186,7 +5237,14 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
       <!-- 01. Каналы связи (без белых карточек) -->
       <section class="ct-section" aria-label="Каналы связи">
-        <div class="ct-grid-3">
+        <div class="ct-channels-split">
+          <div class="ct-channels-photo">
+            <picture>
+              <source srcset="/images/curators/curator-portrait.webp" type="image/webp">
+              <img src="/images/curators/curator-portrait.jpg" alt="Атрош Валентин" loading="eager">
+            </picture>
+          </div>
+          <div class="ct-grid-3">
 
           <!-- Елена -->
           <div class="ct-channel">
@@ -5197,14 +5255,8 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               </p>
             </div>
             <div class="ct-channel-actions">
-              <a href="https://wa.me/375296815576" target="_blank" rel="noopener" class="ct-btn ct-btn-dark">
-                <span>Написать в WhatsApp</span>
-                <span class="ct-btn-sub">+375 29 681-55-76</span>
-              </a>
-              <a href="https://t.me/bycraft_by" target="_blank" rel="noopener" class="ct-btn ct-btn-outline">
-                <span>Написать в Telegram</span>
-                <span class="ct-btn-sub">@bycraft_by</span>
-              </a>
+              <a href="https://t.me/bycraft_by" target="_blank" rel="noopener" class="ct-btn ct-btn-dark">Написать в Telegram</a>
+              <a href="https://wa.me/375296815576" target="_blank" rel="noopener" class="ct-btn ct-btn-outline">Написать в WhatsApp</a>
               <a href="viber://chat?number=%2B375296815576" class="ct-btn ct-btn-outline">Написать в Viber</a>
               <div class="ct-btn-row-2">
                 <a href="tel:+375296815576" class="ct-btn ct-btn-outline">Позвонить</a>
@@ -5237,6 +5289,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           </div>
 
         </div>
+        </div>
       </section>
 
       <!-- 02. Мастерская под Минском -->
@@ -5245,7 +5298,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <div class="ct-grid-12 ct-ws-with-form">
           <div class="ct-col-7">
             <div class="ct-ws-media">
-              <picture><source srcset="/images/workshop/process-01.webp?v=7" type="image/webp"><img src="/images/workshop/process-01.jpg?v=7" alt="Мастерская BYCRAFT под Минском" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-01.jpg?v=3'"></picture>
+              <picture><source srcset="/images/workshop/workshop-valentin-02.webp" type="image/webp"><img src="/images/workshop/workshop-valentin-02.jpg" alt="Атрош Валентин в мастерской BYCRAFT" loading="lazy" decoding="async"></picture>
             </div>
           </div>
 

@@ -4157,31 +4157,47 @@ html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
     padding: 10px 0 0 !important;
     display: flex !important;
     flex-direction: row !important;
-    flex-wrap: wrap !important;
-    align-items: baseline !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
     justify-content: flex-end !important;
-    gap: 4px 12px !important;
     text-align: right !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-avail,
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-sold-tag {
-    margin-left: 0 !important;
-  }
-  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price {
-    margin: 0 !important;
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail-line {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
     font-family: 'Manrope', sans-serif !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     font-weight: 400 !important;
+    line-height: 1.35 !important;
     color: #161616 !important;
   }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-avail,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price .bc-price {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.35 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-sold-tag {
+    margin-left: auto !important;
+  }
   @media (max-width: 767px) {
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
-      gap: 3px 8px !important;
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail-line,
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-avail,
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price,
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price .bc-price {
+      font-size: 11px !important;
     }
-    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price {
-      font-size: 12px !important;
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-avail-line {
+      gap: 5px !important;
     }
   }
 /* === /BC_WORKS_CAPTION_PRICE === */
@@ -4599,8 +4615,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               <span class="bw-v2-num-overlay">№&nbsp;200</span>
             </div>
             <div class="bw-v2-caption">
-              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              <span class="bw-v2-price"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span>
+              <span class="bw-v2-avail-line"><span class="bw-v2-avail">В наличии</span><span class="bw-v2-avail-dot" aria-hidden="true"></span><span class="bw-v2-price"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span></span>
             </div>
           </a>
         </article>
@@ -4628,8 +4643,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               <span class="bw-v2-num-overlay">№&nbsp;207</span>
             </div>
             <div class="bw-v2-caption">
-              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              <span class="bw-v2-price">По запросу</span>
+              <span class="bw-v2-avail-line"><span class="bw-v2-avail">В наличии</span><span class="bw-v2-avail-dot" aria-hidden="true"></span><span class="bw-v2-price">По запросу</span></span>
             </div>
           </a>
         </article>
@@ -4644,8 +4658,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               <span class="bw-v2-num-overlay">№&nbsp;208</span>
             </div>
             <div class="bw-v2-caption">
-              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              <span class="bw-v2-price">По запросу</span>
+              <span class="bw-v2-avail-line"><span class="bw-v2-avail">В наличии</span><span class="bw-v2-avail-dot" aria-hidden="true"></span><span class="bw-v2-price">По запросу</span></span>
             </div>
           </a>
         </article>
@@ -4659,8 +4672,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               <span class="bw-v2-num-overlay">№&nbsp;212</span>
             </div>
             <div class="bw-v2-caption">
-              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              <span class="bw-v2-price">По запросу</span>
+              <span class="bw-v2-avail-line"><span class="bw-v2-avail">В наличии</span><span class="bw-v2-avail-dot" aria-hidden="true"></span><span class="bw-v2-price">По запросу</span></span>
             </div>
           </a>
         </article>
@@ -4702,8 +4714,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               <span class="bw-v2-num-overlay">№&nbsp;211</span>
             </div>
             <div class="bw-v2-caption">
-              <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
-              <span class="bw-v2-price">По запросу</span>
+              <span class="bw-v2-avail-line"><span class="bw-v2-avail">В наличии</span><span class="bw-v2-avail-dot" aria-hidden="true"></span><span class="bw-v2-price">По запросу</span></span>
             </div>
           </a>
         </article>
