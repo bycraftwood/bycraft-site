@@ -4806,6 +4806,49 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     border-top: 1px solid #DDD8CE !important;
   }
 </style>
+<style id="bc-contacts-toteme-patch">
+  /* === СТРАНИЦА «КОНТАКТЫ»: УБРАТЬ ЛИНИИ СВЕРХУ В 3 КОЛОНКАХ, ВЫРОВНЯТЬ ОТСТУПЫ === */
+  html body.bc-inner-nav main#bc-contacts-v2 {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-container {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: clamp(32px, 4vw, 56px) clamp(16px, 4vw, 64px) clamp(56px, 6vw, 88px) !important;
+    box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-intro {
+    border-bottom-color: #D8D3C8 !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-section--divided {
+    border-top-color: #D8D3C8 !important;
+  }
+  /* Убираем линии сверху у блока из 3 колонок ("Каналы связи") */
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-channel {
+    border-top: 0 !important;
+    padding-top: 0 !important;
+  }
+  /* Выравниваем колонки в блоке Мастерская + Форма (6 + 6) */
+  @media (min-width: 961px) {
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-with-form {
+      grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+      gap: 32px 48px !important;
+      align-items: start !important;
+    }
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-with-form > .ct-col-7,
+    html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-with-form > .ct-col-5 {
+      grid-column: span 6 !important;
+    }
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-form-col .ct-sec-title {
+    margin-bottom: 10px !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-form-col .ct-text {
+    margin-bottom: 22px !important;
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 
@@ -4990,18 +5033,8 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   <main id="bc-contacts-v2">
     <div class="ct-container">
 
-      <!-- Хлебные крошки и статус -->
-      <div class="ct-topbar">
-        <nav class="ct-crumbs" aria-label="Навигация">
-          <a href="/">Главная</a>
-          <span aria-hidden="true">/</span>
-          <span>Контакты и приобретение</span>
-        </nav>
-      </div>
-
       <!-- Вступление -->
       <div class="ct-intro">
-        <h1 class="ct-page-h1">Контакты</h1>
         <p class="ct-intro-lead">
           Каждая скульптура из сувеля берёзы создаётся в единственном экземпляре. Поможем выбрать работу из наличия, снимем видеообзор, рассчитаем доставку в любую точку мира или согласуем визит в мастерскую под Минском.
         </p>
@@ -5014,7 +5047,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <!-- Елена -->
           <div class="ct-channel">
             <div>
-              <span class="ct-kicker">Покупка, доставка и заказы</span>
               <h3 class="ct-col-title">Атрош Елена</h3>
               <p class="ct-text">
                 Бронирование скульптур, дополнительные фото и видеообзоры, расчёт доставки и сотрудничество с дизайнерами и кураторами.
@@ -5035,7 +5067,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <!-- Валентин -->
           <div class="ct-channel">
             <div>
-              <span class="ct-kicker ct-kicker--muted">Скульптор · основатель мастерской</span>
               <h3 class="ct-col-title">Атрош Валентин</h3>
               <p class="ct-text">
                 Обсуждение замысла и индивидуальных скульптурных форм, особенности работы с сувелем берёзы и согласование личного визита в мастерскую.
@@ -5084,7 +5115,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <h2 class="ct-sec-title">Мастерская под Минском</h2>
         </div>
 
-        <div class="ct-grid-12">
+        <div class="ct-grid-12 ct-ws-with-form">
           <div class="ct-col-7">
             <div class="ct-ws-media">
               <picture><source srcset="/images/workshop/process-01.webp?v=7" type="image/webp"><img src="/images/workshop/process-01.jpg?v=7" alt="Мастерская BYCRAFT под Минском" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-01.jpg?v=3'"></picture>
@@ -5099,45 +5130,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </button>
           </div>
 
-          <div class="ct-col-5 ct-stack">
-            <div class="ct-points">
-              <p class="ct-point ct-point--strong">Каждая скульптура маркируется индивидуальным номером, клеймом и подписью мастера</p>
-              <p class="ct-point ct-point--strong">Индивидуальный расчёт стоимости и сроков доставки в любую страну мира</p>
-              <p class="ct-point" style="border-bottom:0;padding-bottom:0;">Стоимость и сроки доставки рассчитываются индивидуально в зависимости от страны назначения, веса и габаритов скульптуры.</p>
-
-              <div class="ct-links-inline" style="padding-top:12px;border-top:1px solid #E5E2DC;">
-                <a href="/events/" style="color:#B6452C;">События и выставки →</a>
-                <span style="color:#D5CEC0;">·</span>
-                <a href="/curators/">Кураторам →</a>
-                <span style="color:#D5CEC0;">·</span>
-                <a href="/designers/">Дизайнерам →</a>
-              </div>
-            </div>
-
-            <div class="ct-dark-box">
-              <p>
-                Если вы сомневаетесь, подойдёт ли форма по размеру или рисунку волокон — мы снимем видеообзор объекта со всех ракурсов при разном освещении и поможем оценить масштаб по фото вашего интерьера.
-              </p>
-              <button type="button" onclick="ctOpenModal('ctFittingModal')" class="ct-btn ct-btn-light-outline">
-                Запросить видеообзор или подбор
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 03. Форма прямого обращения -->
-      <section class="ct-section ct-section--divided">
-        <div class="ct-grid-12">
-
-          <div class="ct-col-5">
+          <div class="ct-col-5 ct-ws-form-col">
             <h2 class="ct-sec-title">Написать в мастерскую BYCRAFT</h2>
             <p class="ct-text" style="max-width:42ch;">
               Укажите тему вопроса и контакт — обращение сразу подготовится для отправки в WhatsApp или на почту info@bycraft.by (и скопируется в буфер обмена).
             </p>
-          </div>
-
-          <div class="ct-col-7">
             <form id="ctMainInquiryForm" onsubmit="ctHandleInquirySubmit(event)" class="ct-form">
               <div>
                 <label class="ct-label" for="ctInqTopic">Тема обращения</label>
@@ -5186,7 +5183,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               </div>
             </form>
           </div>
-
         </div>
       </section>
 
