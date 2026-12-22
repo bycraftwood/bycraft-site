@@ -4848,6 +4848,65 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
   html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-form-col .ct-text {
     margin-bottom: 22px !important;
   }
+
+  /* === BC_CONTACTS_V2_CLEAN === */
+  /* 2 колонки каналов связи (после удаления колонки Валентина) */
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  @media (max-width: 899px) {
+    html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-grid-3 {
+      grid-template-columns: 1fr !important;
+    }
+  }
+  /* Убираем лишний нижний отступ у фото мастерской (под ним нет текста/кнопки) */
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-ws-media {
+    margin-bottom: 0 !important;
+  }
+  /* Чекбокс согласия в форме Контактов */
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-consent-row {
+    width: 100% !important;
+    margin: 2px 0 0 0 !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-consent-label {
+    display: grid !important;
+    grid-template-columns: 18px 1fr !important;
+    column-gap: 10px !important;
+    align-items: start !important;
+    width: 100% !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
+    color: #1A1918 !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-consent-label input[type="checkbox"] {
+    width: 16px !important;
+    height: 16px !important;
+    min-width: 16px !important;
+    min-height: 16px !important;
+    margin: 2px 0 0 0 !important;
+    padding: 0 !important;
+    accent-color: #1A1918 !important;
+    cursor: pointer !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-consent-label a {
+    color: #1A1918 !important;
+    text-decoration: underline !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-consent-hint {
+    margin: 6px 0 0 28px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-consent-hint.is-error {
+    color: #B6452C !important;
+  }
+/* === /BC_CONTACTS_V2_CLEAN === */
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -5049,7 +5108,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div>
               <h3 class="ct-col-title">Атрош Елена</h3>
               <p class="ct-text">
-                Бронирование скульптур, дополнительные фото и видеообзоры, расчёт доставки и сотрудничество с дизайнерами и кураторами.
+                Бронирование работ, дополнительные фото и видеообзоры, расчёт доставки и сотрудничество с дизайнерами и кураторами.
               </p>
             </div>
             <div class="ct-channel-actions">
@@ -5057,6 +5116,11 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
                 <span>Написать в WhatsApp</span>
                 <span class="ct-btn-sub">+375 29 681-55-76</span>
               </a>
+              <a href="https://t.me/bycraft_by" target="_blank" rel="noopener" class="ct-btn ct-btn-outline">
+                <span>Написать в Telegram</span>
+                <span class="ct-btn-sub">@bycraft_by</span>
+              </a>
+              <a href="viber://chat?number=%2B375296815576" class="ct-btn ct-btn-outline">Написать в Viber</a>
               <div class="ct-btn-row-2">
                 <a href="tel:+375296815576" class="ct-btn ct-btn-outline">Позвонить</a>
                 <button type="button" onclick="ctCopyToClipboard('+375 (29) 681-55-76', 'Номер Елены скопирован')" class="ct-btn ct-btn-soft">Копировать</button>
@@ -5064,25 +5128,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
           </div>
 
-          <!-- Валентин -->
-          <div class="ct-channel">
-            <div>
-              <h3 class="ct-col-title">Атрош Валентин</h3>
-              <p class="ct-text">
-                Обсуждение замысла и индивидуальных скульптурных форм, особенности работы с сувелем берёзы и согласование личного визита в мастерскую.
-              </p>
-            </div>
-            <div class="ct-channel-actions">
-              <a href="tel:+375295507250" class="ct-btn ct-btn-soft ct-btn-split">
-                <span class="ct-btn-sub">Беларусь</span>
-                <span>+375 (29) 550-72-50</span>
-              </a>
-              <a href="tel:+79525311270" class="ct-btn ct-btn-soft ct-btn-split">
-                <span class="ct-btn-sub">Россия</span>
-                <span>+7 (952) 531-12-70</span>
-              </a>
-            </div>
-          </div>
+          
 
           <!-- Онлайн-витрина -->
           <div class="ct-channel">
@@ -5095,8 +5141,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
             <div class="ct-channel-actions">
               <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ct-btn ct-btn-dark">
-                <span>Открыть Telegram-канал</span>
-                <span class="ct-btn-sub">@bycraft</span>
+                <span>Telegram-канал</span>
               </a>
               <div class="ct-btn-row-2">
                 <a href="mailto:info@bycraft.by" class="ct-btn ct-btn-soft">Написать email</a>
@@ -5111,23 +5156,12 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
       <!-- 02. Мастерская под Минском -->
       <section class="ct-section ct-section--divided">
-        <div class="ct-sec-head">
-          <h2 class="ct-sec-title">Мастерская под Минском</h2>
-        </div>
 
         <div class="ct-grid-12 ct-ws-with-form">
           <div class="ct-col-7">
             <div class="ct-ws-media">
               <picture><source srcset="/images/workshop/process-01.webp?v=7" type="image/webp"><img src="/images/workshop/process-01.jpg?v=7" alt="Мастерская BYCRAFT под Минском" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/images/home/grid-01.jpg?v=3'"></picture>
             </div>
-            <div class="ct-ws-info">
-              <span class="ct-kicker">Расположение</span>
-              <p class="ct-ws-place">20 км от Минска (с/т Рябиновка)</p>
-              <p class="ct-text">Точная геолокация и детали проезда отправляются после согласования удобного времени визита.</p>
-            </div>
-            <button type="button" onclick="ctOpenModal('ctVisitModal')" class="ct-btn ct-btn-dark">
-              Согласовать время визита в мастерскую
-            </button>
           </div>
 
           <div class="ct-col-5 ct-ws-form-col">
@@ -5162,9 +5196,15 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
                 <textarea id="ctInqMessage" rows="3" placeholder="Укажите номер работы (например, № 200) или опишите задачу..." class="ct-textarea"></textarea>
               </div>
 
-              <button type="submit" class="ct-btn ct-btn-dark">
-                Сформировать и отправить запрос
-              </button>
+              <div class="ct-consent-row">
+                <label for="ctInqConsent" class="ct-consent-label">
+                  <input type="checkbox" id="ctInqConsent" name="consent">
+                  <span>Согласен(на) на <a href="/privacy/" target="_blank" rel="noopener">обработку персональных данных</a></span>
+                </label>
+                <p id="ctInqConsentHint" class="ct-consent-hint">Отметьте согласие, чтобы отправить заявку</p>
+              </div>
+
+              <button type="submit" id="ctInqSubmitBtn" class="ct-btn ct-btn-dark">Отправить</button>
 
               <div id="ctInquiryResultBox" class="ct-result-box ct-hidden">
                 <div class="ct-text" style="color:#1A1918;">
@@ -5176,10 +5216,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
                   <a id="ctInqMailLink" href="mailto:info@bycraft.by" class="ct-btn ct-btn-terracotta">Отправить на Email</a>
                   <a href="https://t.me/bycraft" target="_blank" rel="noopener" class="ct-btn ct-btn-outline">Открыть Telegram</a>
                 </div>
-              </div>
-
-              <div class="ct-privacy-note">
-                Отправляя обращение, вы соглашаетесь с <a href="/privacy/">политикой обработки персональных данных</a>.
               </div>
             </form>
           </div>
@@ -5246,9 +5282,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   <!-- Модальное окно 1: Визит в мастерскую -->
   <div id="ctVisitModal" class="ct-modal-backdrop" onclick="if(event.target===this)ctCloseModal('ctVisitModal')">
     <div class="ct-modal-card">
-      <button type="button" onclick="ctCloseModal('ctVisitModal')" aria-label="Закрыть" class="ct-modal-close">
-        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
-      </button>
       <span class="ct-kicker">20 км от Минска · По записи</span>
       <h3>Согласовать визит в мастерскую</h3>
       <p>Осмотр скульптур в естественном свете, знакомство с материалом и личная беседа с Валентином Атрошем.</p>
@@ -5374,6 +5407,14 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
     function ctHandleInquirySubmit(e) {
       e.preventDefault();
+      var consentEl = document.getElementById('ctInqConsent');
+      var hintEl = document.getElementById('ctInqConsentHint');
+      if (consentEl && !consentEl.checked) {
+        if (hintEl) { hintEl.style.display = 'block'; hintEl.classList.add('is-error'); }
+        consentEl.focus();
+        return false;
+      }
+      if (hintEl) { hintEl.classList.remove('is-error'); }
       var topicEl = document.getElementById('ctInqTopic');
       var topic = (topicEl ? topicEl.value.trim() : '') || 'Запрос BYCRAFT';
       var name = document.getElementById('ctInqName').value.trim();
@@ -6472,5 +6513,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
   check();
 })();
 </script>
+<script id="bc-ct-consent-listener">(function(){var c=document.getElementById("ctInqConsent"),h=document.getElementById("ctInqConsentHint");if(!c||!h)return;c.addEventListener("change",function(){if(c.checked){h.classList.remove("is-error");h.style.display="none";}else{h.style.display="block";}});})();</script>
 </body>
 </html>
