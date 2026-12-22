@@ -3625,6 +3625,365 @@ html body.page-contacts a.btn-tg-solid {
     opacity: 1 !important;
   }
 </style>
+<style id="bc-curators-toteme-style">
+  /* === СТРАНИЦА «КУРАТОРАМ» В СТИЛЕ ОБЩЕГО ДИЗАЙНА САЙТА (#EFEDE8, MANROPE, 4:5) === */
+  html body.bc-inner-nav main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main .cu-wrap {
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: clamp(32px, 4vw, 56px) clamp(16px, 4vw, 64px) clamp(56px, 6vw, 88px) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* 1. Верхний блок автора */
+  html body.bc-inner-nav main .cu-hero {
+    display: grid !important;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) !important;
+    gap: 32px 56px !important;
+    align-items: start !important;
+    padding-bottom: 48px !important;
+  }
+  html body.bc-inner-nav main .cu-portrait {
+    width: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+  }
+  html body.bc-inner-nav main .cu-portrait img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+  html body.bc-inner-nav main h1.cu-name {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(28px, 3vw, 40px) !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.01em !important;
+    color: #161616 !important;
+    margin: 0 0 8px 0 !important;
+  }
+  html body.bc-inner-nav main .cu-role {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #625B55 !important;
+    margin: 0 0 4px 0 !important;
+  }
+  html body.bc-inner-nav main .cu-loc {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    color: #625B55 !important;
+    margin: 0 0 24px 0 !important;
+  }
+  html body.bc-inner-nav main blockquote.cu-quote {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-style: italic !important;
+    font-weight: 400 !important;
+    font-size: clamp(22px, 2.2vw, 30px) !important;
+    line-height: 1.3 !important;
+    color: #161616 !important;
+    margin: 0 0 24px 0 !important;
+    padding: 0 0 20px 0 !important;
+    border: 0 !important;
+    border-bottom: 1px solid #D8D3C8 !important;
+  }
+  html body.bc-inner-nav main .cu-bio p {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 300 !important;
+    line-height: 1.65 !important;
+    color: #161616 !important;
+    margin: 0 0 14px 0 !important;
+  }
+  html body.bc-inner-nav main .cu-bio p:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* 2. Секции с верхней линией */
+  html body.bc-inner-nav main .cu-section {
+    border-top: 1px solid #D8D3C8 !important;
+    padding-top: 40px !important;
+    margin-top: 48px !important;
+  }
+
+  /* 3. Блок выставочных работ (как на /works/exhibitions/ и в "Все выставочные работы") */
+  html body.bc-inner-nav main .cu-works-head {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    margin: 0 0 20px 0 !important;
+  }
+  html body.bc-inner-nav main a.cu-works-all {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.04em !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid #B6452C !important;
+    padding-bottom: 3px !important;
+  }
+  html body.bc-inner-nav main .cu-works-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px 4px !important;
+  }
+  html body.bc-inner-nav main .cu-work-card {
+    display: block !important;
+    text-decoration: none !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main .cu-work-media {
+    position: relative !important;
+    width: 100% !important;
+    aspect-ratio: 4 / 5 !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+    margin: 0 0 10px 0 !important;
+  }
+  html body.bc-inner-nav main .cu-work-media picture,
+  html body.bc-inner-nav main .cu-work-media img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+  html body.bc-inner-nav main .cu-work-media .bw-v2-pic-hover {
+    opacity: 0 !important;
+    z-index: 2 !important;
+    transition: opacity 380ms ease !important;
+    pointer-events: none !important;
+  }
+  @media (hover: hover) {
+    html body.bc-inner-nav main .cu-work-card:hover .cu-work-media .bw-v2-pic-hover {
+      opacity: 1 !important;
+    }
+  }
+  html body.bc-inner-nav main .cu-work-meta {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    text-align: right !important;
+    gap: 3px !important;
+    width: 100% !important;
+  }
+  html body.bc-inner-nav main .cu-work-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main .cu-work-status {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main .cu-work-dot {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* 4. Награды и конкурсы / CV и Выставки в стиле сайта */
+  html body.bc-inner-nav main .cu-two-col {
+    display: grid !important;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr) !important;
+    gap: 24px 56px !important;
+    align-items: start !important;
+  }
+  html body.bc-inner-nav main h2.cu-sec-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(22px, 2.2vw, 28px) !important;
+    line-height: 1.25 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main .cu-list {
+    display: flex !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+  html body.bc-inner-nav main .cu-row {
+    display: grid !important;
+    grid-template-columns: 72px minmax(0, 1fr) !important;
+    gap: 16px !important;
+    padding: 14px 0 !important;
+    border-bottom: 1px solid #D8D3C8 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 300 !important;
+    line-height: 1.6 !important;
+    color: #161616 !important;
+  }
+  html body.bc-inner-nav main .cu-row:first-child {
+    padding-top: 2px !important;
+  }
+  html body.bc-inner-nav main .cu-row:last-child {
+    border-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  html body.bc-inner-nav main .cu-year {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    color: #625B55 !important;
+    font-variant-numeric: lining-nums !important;
+  }
+  html body.bc-inner-nav main .cu-accent {
+    color: #B6452C !important;
+    font-weight: 500 !important;
+  }
+  html body.bc-inner-nav main .cu-cv-group {
+    margin-bottom: 28px !important;
+  }
+  html body.bc-inner-nav main .cu-cv-group:last-child {
+    margin-bottom: 0 !important;
+  }
+  html body.bc-inner-nav main .cu-cv-kicker {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #625B55 !important;
+    margin: 0 0 8px 0 !important;
+    padding-bottom: 8px !important;
+    border-bottom: 1px solid #D8D3C8 !important;
+  }
+
+  /* 5. Блок Запросить PDF */
+  html body.bc-inner-nav main .cu-pdf-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 20px 32px !important;
+  }
+  html body.bc-inner-nav main .cu-pdf-text {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 300 !important;
+    line-height: 1.55 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  html body.bc-inner-nav main a.cu-pdf-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 46px !important;
+    padding: 12px 28px !important;
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0.02em !important;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main a.cu-pdf-btn:hover {
+    background: #B6452C !important;
+  }
+
+  /* 6. Дипломы и сертификаты */
+  html body.bc-inner-nav main .cu-diplomas-head {
+    margin: 0 0 24px 0 !important;
+  }
+  html body.bc-inner-nav main .cu-diplomas-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 24px 16px !important;
+  }
+  html body.bc-inner-nav main .cu-diploma-img {
+    width: 100% !important;
+    background: #E5E1D9 !important;
+    margin: 0 0 10px 0 !important;
+    overflow: hidden !important;
+  }
+  html body.bc-inner-nav main .cu-diploma-img img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+  html body.bc-inner-nav main .cu-diploma-cap {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    line-height: 1.5 !important;
+    color: #625B55 !important;
+  }
+  html body.bc-inner-nav main .cu-diploma-cap strong {
+    display: block !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin-bottom: 2px !important;
+  }
+
+  @media (max-width: 1024px) {
+    html body.bc-inner-nav main .cu-works-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 16px 4px !important;
+    }
+  }
+  @media (max-width: 899px) {
+    html body.bc-inner-nav main .cu-wrap {
+      padding: 24px 16px 48px !important;
+    }
+    html body.bc-inner-nav main .cu-hero,
+    html body.bc-inner-nav main .cu-two-col {
+      grid-template-columns: 1fr !important;
+      gap: 24px !important;
+    }
+    html body.bc-inner-nav main .cu-portrait {
+      max-width: 420px !important;
+    }
+    html body.bc-inner-nav main .cu-diplomas-grid {
+      grid-template-columns: 1fr !important;
+      gap: 24px !important;
+    }
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main .cu-work-title {
+      font-size: 13px !important;
+    }
+    html body.bc-inner-nav main .cu-work-status {
+      font-size: 11px !important;
+    }
+    html body.bc-inner-nav main .cu-row {
+      grid-template-columns: 56px minmax(0, 1fr) !important;
+      gap: 10px !important;
+      font-size: 13px !important;
+    }
+  }
+</style>
 </head>
 <body class="bc-inner-nav">
 <header class="bc-nav bc-home-header">
@@ -3806,173 +4165,201 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 </header>
 
       <main>
-    <div class="container">
-      <div class="curator-hero-grid">
-        <div class="curator-photo">
-          <img src="../images/curators/curator-portrait.jpg" alt="Валентин Атрош">
+    <div class="cu-wrap">
+
+      <!-- 1. Автор -->
+      <section class="cu-hero">
+        <div class="cu-portrait">
+          <picture>
+            <source srcset="/images/curators/curator-portrait.webp" type="image/webp">
+            <img src="/images/curators/curator-portrait.jpg" alt="Атрош Валентин">
+          </picture>
         </div>
-        <div class="curator-text">
-          <h1 class="curators-page-h1">Атрош Валентин</h1>
-      <p class="curators-name-sub" style="font-family:\'Manrope\',sans-serif !important;font-size:15px !important;font-weight:400 !important;color:#625B55 !important;margin:8px 0 6px !important;">скульптор, автор арт‑объектов из сувеля берёзы</p>
-          <p class="curators-location" style="font-size:18px;font-family:'Cormorant Garamond',Georgia,serif;color:#625B55;">Минск, Беларусь</p>
-          <blockquote class="artist-quote">Я узнаю в природной форме то, чего буквально в ней нет</blockquote>
-
-          <p class="lead-text" style="margin-bottom:16px;color:#1A1918;font-size:16px;font-weight:400;">
-            Моя практика — работа с берёзовым сувелем. Материал сложный и непредсказуемый: у него нет правильной геометрии, его нельзя просчитать или выстроить по линейке. Текстура накручивается годами, и моя задача — увидеть в этой бесформенной массе будущую форму.
-          </p>
-          <p class="lead-text" style="margin-bottom:16px;color:#1A1918;font-size:16px;font-weight:400;">
-            Каждый объект проходит восьмичасовую варку в солевом растворе и многоэтапную ручную шлифовку. Поверхность становится необычайно гладкой и неожиданной на ощупь. Завершающий авторский обжиг огнём создаёт глубокую тёмную фактуру без краски, подчёркивает характер дерева и превращает его в произведение современного искусства.
-          </p>
-          <p class="lead-text" style="margin-bottom:16px;color:#1A1918;font-size:16px;font-weight:400;">
-            Каждая работа единична и не повторяется.
-          </p>
-</div>
-      </div>
-    </div>
-
-        <!-- РАБОТЫ: 2 ряда (3 в первом, 2 во втором), формат 4:3 -->
-    <section class="container">
-      <div class="curator-works-grid-2rows">
-        <!-- 1. Перед лицом -->
-        <div class="work-card">
-          <a href="../works/pered-licom/">
-            <div class="work-img-wrap">
-              <img src="../images/curators/curator-work-01.jpg" alt="Перед лицом" loading="lazy">
-            </div>
-            <div class="work-info museum-label" style="margin-top:10px;"><div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">«Перед лицом», <span class="cv-year">2026</span></div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Сувель берёзы, обжиг огнём</div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">В продаже с 2027 года</div></div>
-          </a>
-        </div>
-
-        <!-- 2. Волк -->
-        <div class="work-card">
-          <a href="../works/volk/">
-            <div class="work-img-wrap">
-              <img src="../images/curators/curator-work-02.jpg" alt="Волк" loading="lazy">
-            </div>
-            <div class="work-info museum-label" style="margin-top:10px;"><div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">«Волк», <span class="cv-year">2026</span></div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Сувель берёзы, обжиг огнём</div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Продана</div></div>
-          </a>
-        </div>
-
-        <!-- 3. Исповедь -->
-        <div class="work-card">
-          <a href="../works/ispoved/">
-            <div class="work-img-wrap">
-              <img src="../images/works/work-exhibit-03.jpg" onerror="this.onerror=null;this.src='../images/curators/curator-work-03.JPG'" onerror="this.onerror=null;this.src='../images/curators/curator-work-03.JPG'" alt="Исповедь" loading="lazy">
-            </div>
-            <div class="work-info museum-label" style="margin-top:10px;"><div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">«Исповедь», <span class="cv-year">2026</span></div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Сувель берёзы, обжиг огнём</div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Продана</div></div>
-          </a>
-        </div>
-
-        <!-- 4. Обида -->
-        <div class="work-card">
-          <a href="../works/obida/">
-            <div class="work-img-wrap">
-              <img src="../images/curators/curator-work-04.jpg" alt="Обида" loading="lazy">
-            </div>
-            <div class="work-info museum-label" style="margin-top:10px;"><div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">«Обида», <span class="cv-year">2026</span></div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Сувель берёзы, обжиг огнём</div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Продана</div></div>
-          </a>
-        </div>
-
-        <!-- 5. Основание -->
-        <div class="work-card">
-          <a href="../works/osnovanie/">
-            <div class="work-img-wrap">
-              <img src="../images/curators/curator-work-05.jpg" alt="Основание" loading="lazy">
-            </div>
-            <div class="work-info museum-label" style="margin-top:10px;"><div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">«Основание», <span class="cv-year">2025</span></div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Сувель берёзы, обжиг огнём</div><div class="caption-meta" style="font-family:Manrope,sans-serif;font-size:14px;font-weight:400;color:#625B55;line-height:1.7;">Продана</div></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 1. ДИПЛОМЫ -->
-    <section class="container">
-      <div class="curator-row-grid">
-        <div><h2 class="curators-section-title">Награды и конкурсы</h2></div>
         <div>
-          <ul class="curators-list" style="list-style:none;padding-left:0;">
-            <li style="margin-bottom: 14px; color:#1A1918;" color:var(--color-primary);" color: var(--color-primary);"><strong><span class="cv-year" style="color:#B6452C !important;">2026</span></strong> — Международная выставка-конкурс современного искусства «UNITED BY ART» / <strong style="color:#B6452C !important;font-weight:600;">3-е место</strong> в номинации «Человек и его мир», раздел: скульптура</li>
-            <li style="margin-bottom: 14px; color:#1A1918;" color:var(--color-primary);" color: var(--color-primary);"><strong><span class="cv-year" style="color:#B6452C !important;">2026</span></strong> — Участник Российской премии искусств, Москва, «Гоголь Арт». Раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</li>
-            <li style="margin-bottom: 14px; color:#1A1918;" color:var(--color-primary);" color: var(--color-primary);"><strong><span class="cv-year" style="color:#B6452C !important;">2025</span></strong> — Полуфиналист Всероссийского конкурса народных художественных промыслов «Полотно» с международным участием в номинации «Декоративно-прикладное искусство», категория «Мастер»</li>
+          <h1 class="cu-name">Атрош Валентин</h1>
+          <p class="cu-role">скульптор, автор арт-объектов из сувеля берёзы</p>
+          <p class="cu-loc">Минск, Беларусь</p>
+          <blockquote class="cu-quote">«Я узнаю в природной форме то, чего буквально в ней нет»</blockquote>
+          <div class="cu-bio">
+            <p>Моя практика — работа с берёзовым сувелем. Материал сложный и непредсказуемый: у него нет правильной геометрии, его нельзя просчитать или выстроить по линейке. Текстура накручивается годами, и моя задача — увидеть в этой бесформенной массе будущую форму.</p>
+            <p>Каждый объект проходит восьмичасовую варку в солевом растворе и многоэтапную ручную шлифовку. Поверхность становится необычайно гладкой и неожиданной на ощупь. Завершающий авторский обжиг огнём создаёт глубокую тёмную фактуру без краски, подчёркивает характер дерева и превращает его в произведение современного искусства.</p>
+            <p>Каждая работа единична и не повторяется.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Выставочные работы (фото из images/works/) -->
+      <section class="cu-section" aria-label="Выставочные работы">
+        <div class="cu-works-head">
+          <a href="/works/exhibitions/" class="cu-works-all">Все выставочные работы</a>
+        </div>
+        <div class="cu-works-grid">
+          <a class="cu-work-card" href="/works/pered-licom/">
+            <div class="cu-work-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-exhibit-02.webp?v=2" type="image/webp"><img src="/images/works/work-exhibit-02.jpg?v=2" alt="«Перед лицом», 2026" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-exhibit-02-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-02-detail.jpg" alt="" loading="lazy"></picture>
+            </div>
+            <div class="cu-work-meta">
+              <p class="cu-work-title">«Перед лицом», 2026</p>
+              <p class="cu-work-status"><span class="cu-work-dot" aria-hidden="true"></span>В продаже с 2027 года</p>
+            </div>
+          </a>
+
+          <a class="cu-work-card" href="/works/volk/">
+            <div class="cu-work-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-exhibit-05.webp?v=2" type="image/webp"><img src="/images/works/work-exhibit-05.jpg?v=2" alt="«Волк», 2026" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-exhibit-05-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-05-detail.jpg" alt="" loading="lazy"></picture>
+            </div>
+            <div class="cu-work-meta">
+              <p class="cu-work-title">«Волк», 2026</p>
+              <p class="cu-work-status"><span class="cu-work-dot" aria-hidden="true"></span>Продана</p>
+            </div>
+          </a>
+
+          <a class="cu-work-card" href="/works/ispoved/">
+            <div class="cu-work-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-exhibit-03.webp" type="image/webp"><img src="/images/works/work-exhibit-03.jpg" alt="«Исповедь», 2026" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-exhibit-03-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-03-detail.jpg" alt="" loading="lazy"></picture>
+            </div>
+            <div class="cu-work-meta">
+              <p class="cu-work-title">«Исповедь», 2026</p>
+              <p class="cu-work-status"><span class="cu-work-dot" aria-hidden="true"></span>Продана</p>
+            </div>
+          </a>
+
+          <a class="cu-work-card" href="/works/obida/">
+            <div class="cu-work-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-exhibit-04.webp" type="image/webp"><img src="/images/works/work-exhibit-04.jpg" alt="«Обида», 2026" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-exhibit-04-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-04-detail.jpg" alt="" loading="lazy"></picture>
+            </div>
+            <div class="cu-work-meta">
+              <p class="cu-work-title">«Обида», 2026</p>
+              <p class="cu-work-status"><span class="cu-work-dot" aria-hidden="true"></span>Продана</p>
+            </div>
+          </a>
+
+          <a class="cu-work-card" href="/works/osnovanie/">
+            <div class="cu-work-media">
+              <picture class="bw-v2-pic-main"><source srcset="/images/works/work-exhibit-01.webp" type="image/webp"><img src="/images/works/work-exhibit-01.jpg" alt="«Основание», 2025" loading="lazy"></picture>
+              <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-exhibit-01-detail.webp" type="image/webp"><img src="/images/works/work-exhibit-01-detail.jpg" alt="" loading="lazy"></picture>
+            </div>
+            <div class="cu-work-meta">
+              <p class="cu-work-title">«Основание», 2025</p>
+              <p class="cu-work-status"><span class="cu-work-dot" aria-hidden="true"></span>Продана</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. Награды и конкурсы -->
+      <section class="cu-section">
+        <div class="cu-two-col">
+          <div><h2 class="cu-sec-title">Награды и конкурсы</h2></div>
+          <ul class="cu-list">
+            <li class="cu-row">
+              <span class="cu-year">2026</span>
+              <span>Международная выставка-конкурс современного искусства «UNITED BY ART» · <span class="cu-accent">3-е место</span> в номинации «Человек и его мир», раздел: скульптура</span>
+            </li>
+            <li class="cu-row">
+              <span class="cu-year">2026</span>
+              <span>Участник Российской премии искусств, Москва, «Гоголь Арт». Раздел «Скульптура»: Российская премия в области скульптуры малых форм и мелкой пластики</span>
+            </li>
+            <li class="cu-row">
+              <span class="cu-year">2025</span>
+              <span>Полуфиналист Всероссийского конкурса народных художественных промыслов «Полотно» с международным участием в номинации «Декоративно-прикладное искусство», категория «Мастер»</span>
+            </li>
           </ul>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 2. CV / ВЫСТАВКИ -->
-    <section class="container">
-      <div class="curator-row-grid">
-        <div><h2 class="curators-section-title">CV / Выставки</h2></div>
-        <div>
-          <div style="margin-bottom: 24px;">
-            <p style="font-weight:500;margin-bottom:6px;color:#625B55;"><span class="cv-label" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;color:#625B55;font-weight:500;">Членство в союзах</span></p>
-            <p style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:4px;">2026 — член Евразийского Художественного Союза</p>
-            <p style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;">2022 — член Белорусского союза мастеров</p>
-          </div>
+      <!-- 4. CV / Выставки -->
+      <section class="cu-section">
+        <div class="cu-two-col">
+          <div><h2 class="cu-sec-title">CV / Выставки</h2></div>
+          <div>
+            <div class="cu-cv-group">
+              <p class="cu-cv-kicker">Членство в союзах</p>
+              <ul class="cu-list">
+                <li class="cu-row"><span class="cu-year">2026</span><span>Член Евразийского Художественного Союза</span></li>
+                <li class="cu-row"><span class="cu-year">2022</span><span>Член Белорусского союза мастеров</span></li>
+              </ul>
+            </div>
 
-          <div style="margin-bottom: 24px;">
-            <p style="font-weight:500;margin-bottom:6px;color:#625B55;"><span class="cv-label" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;color:#625B55;font-weight:500;">Образование</span></p>
-            <p style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;">2019 — Минская духовная семинария, бакалавр богословия</p>
-            <p style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;">2003 — Белорусский национальный технический университет, инженер</p>
-          </div>
+            <div class="cu-cv-group">
+              <p class="cu-cv-kicker">Образование</p>
+              <ul class="cu-list">
+                <li class="cu-row"><span class="cu-year">2019</span><span>Минская духовная семинария, бакалавр богословия</span></li>
+                <li class="cu-row"><span class="cu-year">2003</span><span>Белорусский национальный технический университет, инженер</span></li>
+              </ul>
+            </div>
 
-                    <div class="cv-year-block">
-            <p class="cv-year-title" style="font-family:\'Cormorant Garamond\',Georgia,serif;font-size:18px;color:#625B55;font-weight:500;margin-bottom:8px;">2026</p>
-            <ul class="curators-list" class="cv-list" style="color:#1A1918;" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color: var(--color-primary);">
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">9-я выставка «Трын*Трава. Современный русский стиль», Москва</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">Международная выставка-конкурс современного искусства «UNITED BY ART», Москва</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">XXVII Международный фестиваль культуры и искусств, Стамбул</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">«Ад каранёў да сучаснасці», Художественная галерея, Минск</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">OFF MUSEUM, Минск</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">Российская премия искусств, Москва, «Гоголь Арт»</li>
-            </ul>
-          </div>
+            <div class="cu-cv-group">
+              <p class="cu-cv-kicker">Выставки · 2026</p>
+              <ul class="cu-list">
+                <li class="cu-row"><span class="cu-year">2026</span><span>9-я выставка «Трын*Трава. Современный русский стиль», Москва</span></li>
+                <li class="cu-row"><span class="cu-year">2026</span><span>Международная выставка-конкурс современного искусства «UNITED BY ART», Москва</span></li>
+                <li class="cu-row"><span class="cu-year">2026</span><span>XXVII Международный фестиваль культуры и искусств, Стамбул</span></li>
+                <li class="cu-row"><span class="cu-year">2026</span><span>«Ад каранёў да сучаснасці», Дворец Республики, Минск</span></li>
+                <li class="cu-row"><span class="cu-year">2026</span><span>OFF MUSEUM ART FAIR, Минск</span></li>
+                <li class="cu-row"><span class="cu-year">2026</span><span>Российская премия искусств, Москва, «Гоголь Арт»</span></li>
+              </ul>
+            </div>
 
-          <div class="cv-year-block">
-            <p class="cv-year-title" style="font-family:\'Cormorant Garamond\',Georgia,serif;font-size:18px;color:#625B55;font-weight:500;margin-bottom:8px;">2025</p>
-            <ul class="curators-list" class="cv-list" style="color:#1A1918;" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color:var(--color-primary);" style="color: var(--color-primary);">
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">Международный фестиваль «Секреты мастеров», Нижний Новгород</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">Московская неделя интерьера и дизайна, ЦВЗ «Манеж», Москва</li>
-              <li style="font-family:Manrope,sans-serif;font-size:16px;font-weight:400;color:#1A1918;margin-bottom:6px;list-style:none;">BRICS RUSSIA, Нижний Новгород</li>
-            </ul>
+            <div class="cu-cv-group">
+              <p class="cu-cv-kicker">Выставки · 2025</p>
+              <ul class="cu-list">
+                <li class="cu-row"><span class="cu-year">2025</span><span>Международный фестиваль «Секреты мастеров», Нижний Новгород</span></li>
+                <li class="cu-row"><span class="cu-year">2025</span><span>Московская неделя интерьера и дизайна, ЦВЗ «Манеж», Москва</span></li>
+                <li class="cu-row"><span class="cu-year">2025</span><span>BRICS RUSSIA, Нижний Новгород</span></li>
+              </ul>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 3. БЛОК ЗАПРОСА PDF -->
-    <section class="container"><div class="curators-request-row" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px;"><p class="lead-text" style="color:#1A1918;font-size:16px;font-weight:400;margin:0;flex:1 1 280px;">Artist Statement, CV, портфолио, технические характеристики работ — по запросу</p><a href="javascript:void(0);" onclick="window.openBycraftModal(event); return false;" class="btn-telegram" data-form-title="Запросить полное портфолио (PDF)" data-form-sub="" role="button">Запросить PDF</a></div></section>
+      <!-- 5. Запрос PDF -->
+      <section class="cu-section">
+        <div class="cu-pdf-row">
+          <p class="cu-pdf-text">Artist Statement, CV, портфолио, технические характеристики работ — по запросу</p>
+          <a href="javascript:void(0);" onclick="window.openBycraftModal(event); return false;" class="cu-pdf-btn btn-telegram" data-form-title="Запросить полное портфолио (PDF)" data-form-sub="" role="button">Запросить PDF</a>
+        </div>
+      </section>
 
-    
-    <!-- 5. ДИПЛОМЫ И СЕРТИФИКАТЫ: 3 штуки с подписями -->
-    <section class="container">
-      <h2 class="curators-section-title">Дипломы и сертификаты</h2>
-      <div class="curator-diplomas-three-grid">
-        <div>
-          <picture><source srcset="../images/curators/diploma-01.webp" type="image/webp"><img src="../images/curators/diploma-01.jpg" alt="UNITED BY ART" loading="lazy"></picture>
-          <div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">
-            <strong>Международная выставка-конкурс современного искусства «UNITED BY ART»</strong><br>
-            3-е место, 2026
+      <!-- 6. Дипломы и сертификаты -->
+      <section class="cu-section">
+        <div class="cu-diplomas-head"><h2 class="cu-sec-title">Дипломы и сертификаты</h2></div>
+        <div class="cu-diplomas-grid">
+          <div>
+            <div class="cu-diploma-img">
+              <picture><source srcset="/images/curators/diploma-01.webp" type="image/webp"><img src="/images/curators/diploma-01.jpg" alt="UNITED BY ART" loading="lazy"></picture>
+            </div>
+            <div class="cu-diploma-cap">
+              <strong>Международная выставка-конкурс современного искусства «UNITED BY ART»</strong>
+              3-е место, 2026
+            </div>
+          </div>
+          <div>
+            <div class="cu-diploma-img">
+              <picture><source srcset="/images/curators/diploma-02.webp" type="image/webp"><img src="/images/curators/diploma-02.jpg" alt="Российская премия искусств" loading="lazy"></picture>
+            </div>
+            <div class="cu-diploma-cap">
+              <strong>Российская премия искусств</strong>
+              Диплом участника, 2026 · Работа: «Основание»
+            </div>
+          </div>
+          <div>
+            <div class="cu-diploma-img">
+              <picture><source srcset="/images/curators/diploma-03.webp" type="image/webp"><img src="/images/curators/diploma-03.jpg" alt="Конкурс Полотно" loading="lazy"></picture>
+            </div>
+            <div class="cu-diploma-cap">
+              <strong>Всероссийский конкурс «Полотно»</strong>
+              Полуфиналист, 2025 · Категория «Мастер»
+            </div>
           </div>
         </div>
-        <div>
-          <picture><source srcset="../images/curators/diploma-02.webp" type="image/webp"><img src="../images/curators/diploma-02.jpg" alt="Российская премия искусств" loading="lazy"></picture>
-          <div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">
-            <strong>Российская премия искусств</strong><br>
-            Диплом участника, 2026<br>
-            Работа: «Основание»
-          </div>
-        </div>
-        <div>
-          <picture><source srcset="../images/curators/diploma-03.webp" type="image/webp"><img src="../images/curators/diploma-03.jpg" alt="Конкурс Полотно" loading="lazy"></picture>
-          <div class="caption" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:18px;color:#625B55;line-height:1.7;">
-            <strong>Всероссийский конкурс «Полотно»</strong><br>
-            Полуфиналист, 2025<br>
-            Категория «Мастер»
-          </div>
-        </div>
-      </div>
-    </section>
+      </section>
+
+    </div>
   </main>
                         <footer class="site-footer">
   <div class="container">
