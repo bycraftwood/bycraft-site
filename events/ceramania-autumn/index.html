@@ -2672,13 +2672,21 @@ html body.page-contacts a.btn-tg-solid {
   }
 </style>
 <style id="bc-event-detail-toteme">
-  /* === ЕДИНЫЙ СТИЛЬ СТРАНИЦ ОТДЕЛЬНЫХ СОБЫТИЙ === */
+  /* === ЕДИНЫЙ СТИЛЬ СТРАНИЦ СОБЫТИЙ: НА ВСЮ ШИРИНУ, «ВСЕ СОБЫТИЯ» СПРАВА, СЛЕВА 3 ФОТО, СПРАВА ТЕКСТ === */
   html body.bc-inner-nav main .ev-detail-wrap {
     width: 100% !important;
-    max-width: 1040px !important;
+    max-width: 1440px !important;
     margin: 0 auto !important;
     padding: clamp(32px, 4vw, 56px) clamp(16px, 4vw, 64px) clamp(56px, 6vw, 88px) !important;
     box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav main .ev-detail-topbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    margin: 0 0 24px 0 !important;
+    padding-bottom: 14px !important;
+    border-bottom: 1px solid #D8D3C8 !important;
   }
   html body.bc-inner-nav main a.ev-detail-back {
     display: inline-block !important;
@@ -2691,27 +2699,79 @@ html body.page-contacts a.btn-tg-solid {
     text-decoration: none !important;
     border-bottom: 1px solid #B6452C !important;
     padding-bottom: 3px !important;
-    margin: 0 0 24px 0 !important;
+    margin: 0 !important;
   }
   html body.bc-inner-nav main a.ev-detail-back:hover {
     color: #B6452C !important;
     -webkit-text-fill-color: #B6452C !important;
   }
+
+  /* 2 колонки: слева фото, справа текст */
+  html body.bc-inner-nav main .ev-detail-split {
+    display: grid !important;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr) !important;
+    gap: 32px 52px !important;
+    align-items: start !important;
+  }
+  html body.bc-inner-nav main .ev-detail-media-col {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    min-width: 0 !important;
+  }
+  html body.bc-inner-nav main .ev-detail-photo-main {
+    width: 100% !important;
+    aspect-ratio: 4 / 3 !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+  }
+  html body.bc-inner-nav main .ev-detail-photo-subgrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  html body.bc-inner-nav main .ev-detail-photo-sub {
+    width: 100% !important;
+    aspect-ratio: 4 / 3 !important;
+    overflow: hidden !important;
+    background: #E5E1D9 !important;
+  }
+  html body.bc-inner-nav main .ev-detail-media-col picture,
+  html body.bc-inner-nav main .ev-detail-media-col img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  html body.bc-inner-nav main .ev-detail-text-col {
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 22px !important;
+  }
+  @media (min-width: 900px) {
+    html body.bc-inner-nav main .ev-detail-text-col {
+      position: sticky !important;
+      top: 28px !important;
+    }
+  }
   html body.bc-inner-nav main h1.ev-detail-title {
     font-family: 'Manrope', sans-serif !important;
     font-weight: 300 !important;
-    font-size: clamp(26px, 2.8vw, 36px) !important;
-    line-height: 1.2 !important;
+    font-size: clamp(24px, 2.4vw, 34px) !important;
+    line-height: 1.22 !important;
     letter-spacing: -0.01em !important;
     color: #161616 !important;
-    margin: 0 0 20px 0 !important;
+    margin: 0 !important;
   }
   html body.bc-inner-nav main dl.ev-detail-meta {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 16px 32px !important;
+    gap: 14px 24px !important;
     padding: 16px 0 !important;
-    margin: 0 0 28px 0 !important;
+    margin: 0 !important;
     border-top: 1px solid #D8D3C8 !important;
     border-bottom: 1px solid #D8D3C8 !important;
   }
@@ -2732,27 +2792,6 @@ html body.page-contacts a.btn-tg-solid {
     color: #161616 !important;
     margin: 0 !important;
   }
-  html body.bc-inner-nav main .ev-detail-photo {
-    width: 100% !important;
-    aspect-ratio: 16 / 10 !important;
-    max-height: 580px !important;
-    overflow: hidden !important;
-    background: #E5E1D9 !important;
-    margin: 0 0 32px 0 !important;
-  }
-  html body.bc-inner-nav main .ev-detail-photo picture,
-  html body.bc-inner-nav main .ev-detail-photo img {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center !important;
-  }
-  html body.bc-inner-nav main .ev-detail-sections {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 28px 40px !important;
-  }
   html body.bc-inner-nav main .ev-detail-kicker {
     font-family: 'Manrope', sans-serif !important;
     font-size: 11px !important;
@@ -2764,20 +2803,27 @@ html body.page-contacts a.btn-tg-solid {
   }
   html body.bc-inner-nav main .ev-detail-text {
     font-family: 'Manrope', sans-serif !important;
-    font-size: 15px !important;
+    font-size: 14px !important;
     font-weight: 300 !important;
     line-height: 1.65 !important;
     color: #161616 !important;
-    margin: 0 !important;
+    margin: 0 0 10px 0 !important;
   }
-  @media (max-width: 767px) {
+  html body.bc-inner-nav main .ev-detail-text:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  @media (max-width: 899px) {
     html body.bc-inner-nav main .ev-detail-wrap {
       padding: 24px 16px 48px !important;
     }
-    html body.bc-inner-nav main dl.ev-detail-meta,
-    html body.bc-inner-nav main .ev-detail-sections {
+    html body.bc-inner-nav main .ev-detail-split {
       grid-template-columns: 1fr !important;
-      gap: 18px !important;
+      gap: 24px !important;
+    }
+    html body.bc-inner-nav main dl.ev-detail-meta {
+      grid-template-columns: 1fr !important;
+      gap: 12px !important;
     }
   }
 </style>
@@ -2963,23 +3009,32 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
     <main>
     <div class="ev-detail-wrap">
-      <a href="/events/" class="ev-detail-back">Все события</a>
-      <h1 class="ev-detail-title">Ceramania в Москве</h1>
-      <dl class="ev-detail-meta">
-        <div><dt>Дата</dt><dd>19–20 сентября 2026</dd></div>
-        <div><dt>Место</dt><dd>Москва, ЦСИ Винзавод, Зелёный Ангар</dd></div>
-      </dl>
-      <div class="ev-detail-photo">
-        <picture><source srcset="/images/events/event-ceramania-september.webp" type="image/webp"><img src="/images/events/event-ceramania-september.jpg" alt="Ceramania в Москве" loading="eager"></picture>
+      <div class="ev-detail-topbar">
+        <a href="/events/" class="ev-detail-back">Все события</a>
       </div>
-      <div class="ev-detail-sections">
-        <div class="ev-detail-block">
-          <h2 class="ev-detail-kicker">О событии</h2>
-          <p class="ev-detail-text">Фестиваль-маркет керамики и авторских ремёсел в Центре современного искусства «Винзавод» (Зелёный Ангар). Более 130 участников из разных регионов России. Главная тема осеннего выпуска — «Чёрно-белое»: акцент на форме, фактуре и характере натуральных материалов.</p>
+      <div class="ev-detail-split">
+        <div class="ev-detail-media-col">
+          <div class="ev-detail-photo-main"><picture><source srcset="/images/events/event-ceramania-september.webp" type="image/webp"><img src="/images/events/event-ceramania-september.jpg" alt="Ceramania в Москве" loading="eager"></picture></div>
+          <div class="ev-detail-photo-subgrid">
+            <div class="ev-detail-photo-sub"><picture><img src="/images/events/ceramania-2.jpg" alt="Ceramania в Москве" loading="eager"></picture></div>
+            <div class="ev-detail-photo-sub"><picture><img src="/images/events/ceramania-3.jpg" alt="Ceramania в Москве" loading="eager"></picture></div>
+          </div>
         </div>
-        <div class="ev-detail-block">
-          <h2 class="ev-detail-kicker">Результаты</h2>
-          <p class="ev-detail-text">Участие BYCRAFT в основной экспозиции фестиваля.</p>
+        <div class="ev-detail-text-col">
+          <h1 class="ev-detail-title">Ceramania в Москве</h1>
+          <dl class="ev-detail-meta">
+            <div><dt>Дата</dt><dd>19–20 сентября 2026</dd></div>
+            <div><dt>Место</dt><dd>Москва, ЦСИ Винзавод, Зелёный Ангар</dd></div>
+          </dl>
+          <div class="ev-detail-block">
+            <h2 class="ev-detail-kicker">О событии</h2>
+            <p class="ev-detail-text">Крупнейший в России фестиваль-маркет керамики и авторских ремёсел в Центре современного искусства «Винзавод» (более 130 участников из разных регионов страны).</p>
+            <p class="ev-detail-text">Главная тема осеннего выпуска — «Чёрно-белое»: отказ от цвета, чтобы сосредоточиться на форме, фактуре и характере натуральных материалов — керамики, стекла, дерева и металла.</p>
+          </div>
+          <div class="ev-detail-block">
+            <h2 class="ev-detail-kicker">Результаты</h2>
+            <p class="ev-detail-text">Участие BYCRAFT в основной экспозиции фестиваля.</p>
+          </div>
         </div>
       </div>
     </div>
