@@ -4855,6 +4855,36 @@ html body.bc-inner-nav main section.ex-v2 .ex-v2-tabs--4 {
     font-weight: 400 !important;
   }
 /* === /BC_EX_SPEC_NOTE === */
+
+  /* === BC_EX_PATCH_V3 === */
+  /* 1. Красная точка у всех карточек в "Все выставочные работы" + подписи в столбик справа */
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-meta {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    text-align: right !important;
+    gap: 3px !important;
+    width: 100% !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-title {
+    text-align: right !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-status {
+    color: #161616 !important;
+    justify-content: flex-end !important;
+  }
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-dot,
+  html body.bc-inner-nav main section.ex-v2 .ex-v2-other-status--avail .ex-v2-other-dot {
+    width: 5px !important;
+    height: 5px !important;
+    min-width: 5px !important;
+    min-height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    border: 0 !important;
+    flex-shrink: 0 !important;
+  }
+/* === /BC_EX_PATCH_V3 === */
 </style>
 <style id="bc-primary-btn-hover">
   /* === ЕДИНЫЙ СТИЛЬ ОСНОВНЫХ КНОПОК: #161616, ПРИ НАВЕДЕНИИ #B6452C === */
@@ -5092,7 +5122,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       <span class="ex-v2-crumb-cur">«Обида»</span>
     </nav>
     <div class="ex-v2-top-actions">
-      <span class="ex-v2-pill ex-v2-pill--sold"><span class="ex-v2-pill-dot ex-v2-pill-dot--sold" aria-hidden="true"></span>Продана · В частной коллекции</span>
+      <span class="ex-v2-pill ex-v2-pill--sold"><span>Продана</span><span class="ex-v2-pill-dot ex-v2-pill-dot--sold" aria-hidden="true"></span><span>В частной коллекции</span></span>
     </div>
   </div>
 
@@ -5103,6 +5133,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
         <dl class="ex-v2-specs">
           <div><dt>Материал</dt><dd>Сувель берёзы · обжиг огнём</dd></div>
           <div><dt>Габариты <span class="bc-spec-note">(по выступающим точкам)</span></dt><dd>В 42 × Ш 35 × Г 35 см</dd></div>
+          <div><dt>Год</dt><dd>2026</dd></div>
         </dl>
       </div>
 
@@ -5174,11 +5205,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
           <span>Атрош Валентин · Выставочная серия 2026</span>
         </div>
       </div>
-
-      <a href="/works/?status=available" class="ex-v2-btn-primary">
-        <span>Смотреть доступные работы</span>
-        <span aria-hidden="true">→</span>
-      </a>
 
       <div class="ex-v2-quiet-row">
         <button type="button" class="ex-v2-quiet-link ex-v2-share-btn" data-copy-url="https://bycraft.by/works/obida/">Поделиться с дизайнером</button>

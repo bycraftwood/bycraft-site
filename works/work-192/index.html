@@ -4989,6 +4989,53 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     flex-shrink: 0 !important;
   }
 /* === /BC_PD_DOT_5PX === */
+
+  /* === BC_PD_SOLD_TG_AND_DOT === */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-status-pill--sold,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-pill--sold {
+    font-weight: 400 !important;
+    color: #161616 !important;
+    -webkit-text-fill-color: #161616 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-v2-status-dot--sold,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-v2-status-dot--sold {
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background: #B6452C !important;
+    border: 0 !important;
+    flex-shrink: 0 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-primary,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-primary {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 50px !important;
+    padding: 14px 24px !important;
+    box-sizing: border-box !important;
+    text-decoration: none !important;
+    border-radius: 0 !important;
+    background: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    letter-spacing: 0.02em !important;
+    text-transform: none !important;
+    border: 0 !important;
+    transition: background-color 0.2s ease !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 a.pd-v2-btn-primary:hover,
+  html body.bc-inner-nav section.product-detail.pd-v2 a.pd-v2-btn-primary:hover {
+    background: #B6452C !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    opacity: 1 !important;
+  }
+/* === /BC_PD_SOLD_TG_AND_DOT === */
 </style>
 <style id="bc-footer-unified-patch">
   /* Единый подвал на всех страницах: заголовки #B6452C (перебивает bc-footer-v2-style) + рукописный Bycraft */
@@ -5414,7 +5461,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
     <div class="pd-v2-info">
       <div>
-        <div class="pd-v2-status-row"><span class="pd-v2-status-pill pd-v2-status-pill--sold"><span class="pd-v2-status-dot pd-v2-status-dot--sold" aria-hidden="true"></span>Продана · В частной коллекции</span></div>
+        <div class="pd-v2-status-row"><span class="pd-v2-status-pill pd-v2-status-pill--sold"><span>Продана</span><span class="pd-v2-status-dot pd-v2-status-dot--sold" aria-hidden="true"></span><span>В частной коллекции</span></span></div>
         <h1 class="pd-v2-title">Скульптурный арт-объект №&nbsp;192</h1>
       </div>
 
