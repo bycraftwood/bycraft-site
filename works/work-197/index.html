@@ -4893,6 +4893,62 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
     }
   }
 /* === /BC_PD_UX_UPGRADE === */
+
+  /* === BC_PD_OTHER_AS_WORKS === */
+  html body.bc-inner-nav main section.product-detail.pd-v2 .bc-spec-note,
+  html body.bc-inner-nav section.product-detail.pd-v2 .bc-spec-note {
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    font-weight: 400 !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-num-overlay,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-num-overlay {
+    position: absolute !important;
+    top: 12px !important;
+    right: 14px !important;
+    z-index: 3 !important;
+    pointer-events: none !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    letter-spacing: 0.04em !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45) !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-meta--right,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-meta--right {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: flex-end !important;
+    gap: 4px 12px !important;
+    text-align: right !important;
+    width: 100% !important;
+  }
+  html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline,
+  html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+    margin: 0 !important;
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-num-overlay,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-num-overlay {
+      top: 10px !important;
+      right: 10px !important;
+      font-size: 12px !important;
+    }
+    html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price-inline,
+    html body.bc-inner-nav section.product-detail.pd-v2 .pd-other-price-inline {
+      font-size: 12px !important;
+    }
+  }
+/* === /BC_PD_OTHER_AS_WORKS === */
 </style>
 <style id="bc-footer-unified-patch">
   /* Единый подвал на всех страницах: заголовки #B6452C (перебивает bc-footer-v2-style) + рукописный Bycraft */
@@ -5039,6 +5095,51 @@ html body.bc-inner-nav main section.product-detail.pd-v2 .pd-other-price {
       border-bottom: 1px solid #B6452C !important;
       padding: 6px 0 !important;
     }
+  }
+</style>
+<style id="bc-primary-btn-hover">
+  /* === ЕДИНЫЙ СТИЛЬ ОСНОВНЫХ КНОПОК: #161616, ПРИ НАВЕДЕНИИ #B6452C === */
+  html body button.pd-v2-btn-primary,
+  html body .ex-v2-btn-primary,
+  html body a.ex-v2-btn-primary,
+  html body button.ws-visit-submit,
+  html body .ct-btn-dark,
+  html body a.ct-btn-dark,
+  html body button.ct-btn-dark,
+  html body .bc-submit-btn,
+  html body button.bc-submit-btn,
+  html body a.btn-telegram,
+  html body .btn-telegram,
+  html body a.bc-cta,
+  html body .ev-v2-btn-dark {
+    background: #161616 !important;
+    background-color: #161616 !important;
+    border-color: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border-radius: 0 !important;
+    text-transform: none !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
+  }
+  html body button.pd-v2-btn-primary:hover,
+  html body .ex-v2-btn-primary:hover,
+  html body a.ex-v2-btn-primary:hover,
+  html body button.ws-visit-submit:hover,
+  html body .ct-btn-dark:hover,
+  html body a.ct-btn-dark:hover,
+  html body button.ct-btn-dark:hover,
+  html body .bc-submit-btn:hover,
+  html body button.bc-submit-btn:hover,
+  html body a.btn-telegram:hover,
+  html body .btn-telegram:hover,
+  html body a.bc-cta:hover,
+  html body .ev-v2-btn-dark:hover {
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+    border-color: #B6452C !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    opacity: 1 !important;
   }
 </style>
 </head>
@@ -5385,7 +5486,7 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
       
 
       <dl class="pd-v2-specs">
-        <div><dt>Габариты (В × Ш × Г)</dt><dd>В 24 × Ш 37 × Г 33&nbsp;см</dd></div>
+        <div><dt>Габариты <span class="bc-spec-note">(по выступающим точкам)</span></dt><dd>В 24 × Ш 37 × Г 33&nbsp;см</dd></div>
         <div><dt>Вес</dt><dd>2,6 кг</dd></div>
         <div><dt>Материал</dt><dd>Сувель берёзы · Обжиг огнём</dd></div> <div><dt>Год</dt><dd>2026</dd></div>
       </dl>
@@ -5419,23 +5520,28 @@ m140 -240 c12 -11 26 -32 31 -46 6 -15 15 -42 22 -59 7 -19 20 -33 29 -33 13
           <div class="pd-other-img">
             <picture class="bw-v2-pic-main"><source srcset="/images/works/work-200.webp?v=3" type="image/webp"><img src="/images/works/work-200.jpg?v=3" alt="№ 200" loading="lazy"></picture>
             <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-200-detail.webp" type="image/webp"><img src="/images/works/work-200-detail.jpg" alt="" loading="lazy"></picture>
+          
+            <span class="pd-other-num-overlay">№&nbsp;200</span>
           </div>
-          <div class="pd-other-meta"><span>Работа №&nbsp;200</span><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span></div>
-          <p class="pd-other-price"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></p>
+          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span><span class="pd-other-price-inline"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span></div>
         </a>
         <a class="pd-other-card" href="/works/work-207/">
           <div class="pd-other-img">
             <picture class="bw-v2-pic-main"><source srcset="/images/works/work-207.webp?v=3" type="image/webp"><img src="/images/works/work-207.jpg?v=3" alt="№ 207" loading="lazy"></picture>
             <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-207-detail.webp" type="image/webp"><img src="/images/works/work-207-detail.jpg" alt="" loading="lazy"></picture>
+          
+            <span class="pd-other-num-overlay">№&nbsp;207</span>
           </div>
-          <div class="pd-other-meta"><span>Работа №&nbsp;207</span><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span></div>
+          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span><span class="pd-other-price-inline">По запросу</span></div>
         </a>
         <a class="pd-other-card" href="/works/work-208/">
           <div class="pd-other-img">
             <picture class="bw-v2-pic-main"><source srcset="/images/works/work-208.webp?v=2" type="image/webp"><img src="/images/works/work-208.jpg?v=2" alt="№ 208" loading="lazy"></picture>
             <picture class="bw-v2-pic-hover" aria-hidden="true"><source srcset="/images/works/work-208-detail.webp" type="image/webp"><img src="/images/works/work-208-detail.jpg" alt="" loading="lazy"></picture>
+          
+            <span class="pd-other-num-overlay">№&nbsp;208</span>
           </div>
-          <div class="pd-other-meta"><span>Работа №&nbsp;208</span><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span></div>
+          <div class="pd-other-meta pd-other-meta--right"><span class="pd-other-status"><span class="pd-other-dot" aria-hidden="true"></span>В наличии</span><span class="pd-other-price-inline">По запросу</span></div>
         </a>
       </div>
     </section>

@@ -4151,6 +4151,40 @@ html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
     }
   }
 /* === /BC_WORKS_OVERLAY_NUM === */
+
+  /* === BC_WORKS_CAPTION_PRICE === */
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
+    padding: 10px 0 0 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: flex-end !important;
+    gap: 4px 12px !important;
+    text-align: right !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-avail,
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-sold-tag {
+    margin-left: 0 !important;
+  }
+  html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price {
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    color: #161616 !important;
+  }
+  @media (max-width: 767px) {
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption {
+      gap: 3px 8px !important;
+    }
+    html body.bc-inner-nav main#bc-works-toteme .bw-v2-caption .bw-v2-price {
+      font-size: 12px !important;
+    }
+  }
+/* === /BC_WORKS_CAPTION_PRICE === */
 </style>
 
 <style id="bc-footer-unified-patch">
@@ -4298,6 +4332,51 @@ html body.bc-inner-nav main#bc-works-toteme .bc-curr-btn.is-active {
       border-bottom: 1px solid #B6452C !important;
       padding: 6px 0 !important;
     }
+  }
+</style>
+<style id="bc-primary-btn-hover">
+  /* === ЕДИНЫЙ СТИЛЬ ОСНОВНЫХ КНОПОК: #161616, ПРИ НАВЕДЕНИИ #B6452C === */
+  html body button.pd-v2-btn-primary,
+  html body .ex-v2-btn-primary,
+  html body a.ex-v2-btn-primary,
+  html body button.ws-visit-submit,
+  html body .ct-btn-dark,
+  html body a.ct-btn-dark,
+  html body button.ct-btn-dark,
+  html body .bc-submit-btn,
+  html body button.bc-submit-btn,
+  html body a.btn-telegram,
+  html body .btn-telegram,
+  html body a.bc-cta,
+  html body .ev-v2-btn-dark {
+    background: #161616 !important;
+    background-color: #161616 !important;
+    border-color: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border-radius: 0 !important;
+    text-transform: none !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
+  }
+  html body button.pd-v2-btn-primary:hover,
+  html body .ex-v2-btn-primary:hover,
+  html body a.ex-v2-btn-primary:hover,
+  html body button.ws-visit-submit:hover,
+  html body .ct-btn-dark:hover,
+  html body a.ct-btn-dark:hover,
+  html body button.ct-btn-dark:hover,
+  html body .bc-submit-btn:hover,
+  html body button.bc-submit-btn:hover,
+  html body a.btn-telegram:hover,
+  html body .btn-telegram:hover,
+  html body a.bc-cta:hover,
+  html body .ev-v2-btn-dark:hover {
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+    border-color: #B6452C !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    opacity: 1 !important;
   }
 </style>
 </head>
@@ -4521,6 +4600,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
+              <span class="bw-v2-price"><span class="bc-price" data-byn="1&nbsp;800&nbsp;BYN" data-rub="≈ 51&nbsp;620&nbsp;₽">1&nbsp;800&nbsp;BYN</span></span>
             </div>
           </a>
         </article>
@@ -4549,6 +4629,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
+              <span class="bw-v2-price">По запросу</span>
             </div>
           </a>
         </article>
@@ -4564,6 +4645,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
+              <span class="bw-v2-price">По запросу</span>
             </div>
           </a>
         </article>
@@ -4578,6 +4660,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
+              <span class="bw-v2-price">По запросу</span>
             </div>
           </a>
         </article>
@@ -4620,6 +4703,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             </div>
             <div class="bw-v2-caption">
               <span class="bw-v2-avail"><span class="bw-v2-avail-dot" aria-hidden="true"></span>В наличии</span>
+              <span class="bw-v2-price">По запросу</span>
             </div>
           </a>
         </article>

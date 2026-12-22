@@ -4907,6 +4907,91 @@ html body.bc-inner-nav main .ev-v2-curators-actions {
     color: #B6452C !important;
   }
 /* === /BC_CONTACTS_V2_CLEAN === */
+
+  /* === BC_CONTACTS_COMPACT_V3 === */
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-grid-3 {
+    max-width: 820px !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 32px 56px !important;
+  }
+  @media (max-width: 899px) {
+    html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-grid-3 {
+      max-width: 100% !important;
+      grid-template-columns: 1fr !important;
+      gap: 28px !important;
+    }
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-channel {
+    justify-content: flex-start !important;
+    gap: 16px !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-channel-actions {
+    max-width: 320px !important;
+    width: 100% !important;
+    gap: 7px !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-btn {
+    min-height: 36px !important;
+    height: auto !important;
+    padding: 8px 12px !important;
+    font-size: 12.5px !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 section[aria-label="Каналы связи"] .ct-btn-sub {
+    font-size: 11.5px !important;
+  }
+  html body.bc-inner-nav main#bc-contacts-v2 .ct-btn,
+  .ct-modal-card .ct-btn {
+    min-height: 40px !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+  }
+/* === /BC_CONTACTS_COMPACT_V3 === */
+</style>
+<style id="bc-primary-btn-hover">
+  /* === ЕДИНЫЙ СТИЛЬ ОСНОВНЫХ КНОПОК: #161616, ПРИ НАВЕДЕНИИ #B6452C === */
+  html body button.pd-v2-btn-primary,
+  html body .ex-v2-btn-primary,
+  html body a.ex-v2-btn-primary,
+  html body button.ws-visit-submit,
+  html body .ct-btn-dark,
+  html body a.ct-btn-dark,
+  html body button.ct-btn-dark,
+  html body .bc-submit-btn,
+  html body button.bc-submit-btn,
+  html body a.btn-telegram,
+  html body .btn-telegram,
+  html body a.bc-cta,
+  html body .ev-v2-btn-dark {
+    background: #161616 !important;
+    background-color: #161616 !important;
+    border-color: #161616 !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    border-radius: 0 !important;
+    text-transform: none !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
+  }
+  html body button.pd-v2-btn-primary:hover,
+  html body .ex-v2-btn-primary:hover,
+  html body a.ex-v2-btn-primary:hover,
+  html body button.ws-visit-submit:hover,
+  html body .ct-btn-dark:hover,
+  html body a.ct-btn-dark:hover,
+  html body button.ct-btn-dark:hover,
+  html body .bc-submit-btn:hover,
+  html body button.bc-submit-btn:hover,
+  html body a.btn-telegram:hover,
+  html body .btn-telegram:hover,
+  html body a.bc-cta:hover,
+  html body .ev-v2-btn-dark:hover {
+    background: #B6452C !important;
+    background-color: #B6452C !important;
+    border-color: #B6452C !important;
+    color: #F6F5F3 !important;
+    -webkit-text-fill-color: #F6F5F3 !important;
+    opacity: 1 !important;
+  }
 </style>
 </head>
 <body class="bc-inner-nav">
@@ -5166,9 +5251,6 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
 
           <div class="ct-col-5 ct-ws-form-col">
             <h2 class="ct-sec-title">Написать в мастерскую BYCRAFT</h2>
-            <p class="ct-text" style="max-width:42ch;">
-              Укажите тему вопроса и контакт — обращение сразу подготовится для отправки в WhatsApp или на почту info@bycraft.by (и скопируется в буфер обмена).
-            </p>
             <form id="ctMainInquiryForm" onsubmit="ctHandleInquirySubmit(event)" class="ct-form">
               <div>
                 <label class="ct-label" for="ctInqTopic">Тема обращения</label>
@@ -5187,13 +5269,8 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
               </div>
 
               <div>
-                <label class="ct-label" for="ctInqLocation">Город / страна доставки или ваш Email</label>
-                <input id="ctInqLocation" type="text" placeholder="Например: Минск / Москва / Варшава · email@example.com" class="ct-input">
-              </div>
-
-              <div>
-                <label class="ct-label" for="ctInqMessage">Комментарий или номер работы</label>
-                <textarea id="ctInqMessage" rows="3" placeholder="Укажите номер работы (например, № 200) или опишите задачу..." class="ct-textarea"></textarea>
+                <label class="ct-label" for="ctInqMessage">Комментарий</label>
+                <textarea id="ctInqMessage" rows="3" placeholder="Напишите ваш вопрос или пожелания..." class="ct-textarea"></textarea>
               </div>
 
               <div class="ct-consent-row">
@@ -5239,7 +5316,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div>
               <h3 class="ct-col-title">Минск и Беларусь</h3>
               <p class="ct-text">
-                Актуальные работы, размеры и цены публикуются в нашем Telegram-канале. В Минске возможен личный осмотр в мастерской и передача из рук в руки либо курьерская доставка.
+                Актуальные работы, размеры и цены публикуются в нашем Telegram-канале. В Минске возможен личный осмотр в мастерской либо курьерская доставка.
               </p>
             </div>
             <div class="ct-ship-foot">
@@ -5252,7 +5329,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
             <div>
               <h3 class="ct-col-title">Москва, Санкт-Петербург и РФ</h3>
               <p class="ct-text">
-                Бережная курьерская доставка «до двери» с надёжной защитной упаковкой. Для связи из России действует прямой российский номер и мессенджеры.
+                Бережная курьерская доставка «до двери» с надёжной защитной упаковкой.
               </p>
             </div>
             <div class="ct-ship-foot">
@@ -5419,7 +5496,7 @@ c94 0 132 16 248 105 44 33 94 68 110 76 45 24 108 76 233 196 102 96 171 147
       var topic = (topicEl ? topicEl.value.trim() : '') || 'Запрос BYCRAFT';
       var name = document.getElementById('ctInqName').value.trim();
       var contact = document.getElementById('ctInqContact').value.trim();
-      var loc = document.getElementById('ctInqLocation').value.trim();
+      var locEl = document.getElementById('ctInqLocation'); var loc = locEl ? locEl.value.trim() : '';
       var msg = document.getElementById('ctInqMessage').value.trim();
 
       var lines = [
